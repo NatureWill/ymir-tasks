@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "dv-cook4-tuna-in-hob-pot",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "hob_pot",
+        "positionM": [
+          0.55,
+          -0.02,
+          0.5
+        ],
+        "jitterXYM": 0.015,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "pot_lid",
+        "positionM": [
+          0.55,
+          -0.02,
+          0.6715
+        ],
+        "jitterWith": "hob_pot",
+        "jitterYawRad": 0.4
+      },
+      {
+        "name": "ycb_tuna_can",
+        "positionM": [
+          0.45,
+          -0.28,
+          0.5005
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      }
+    ]
+  },
+  "prompt": "Cook the small round blue tuna can in the pot on the hob: lift the dark red lid off the pot by its handle and set it aside, put the small round blue tuna can into the pot, place the lid back squarely on top of the pot, and then press the green start button at the front of the hob once. Withdraw both hands.",
+  "success": {
+    "type": "sequence@1",
+    "steps": [
+      {
+        "kind": "off",
+        "object": "pot_lid",
+        "container": "hob_pot"
+      },
+      {
+        "kind": "inside",
+        "object": "ycb_tuna_can",
+        "container": "hob_pot",
+        "keep": true
+      },
+      {
+        "kind": "on",
+        "object": "pot_lid",
+        "container": "hob_pot",
+        "toleranceM": 0.025,
+        "keep": true
+      },
+      {
+        "kind": "joint",
+        "object": "hob_pot",
+        "joint": "start",
+        "max": -0.005
+      }
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

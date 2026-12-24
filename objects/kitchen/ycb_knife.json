@@ -1,0 +1,32 @@
+{
+  "massKg": 0.055,
+  "friction": [
+    0.65,
+    0.005,
+    0.0002
+  ],
+  "color": "#a8afb8",
+  "credit": "032_knife from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.01949,
+        0.02739,
+        0.00734
+      ],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/032_knife/google_16k/textured.glb.orig",
+        "sha256": "12e058435011b5b9a3e4f5e54b992e468337b19c883334b22afbeed8be504779",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          3,
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

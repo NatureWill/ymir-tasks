@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-tower-three-colored-discs",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "disc_large",
+        "positionM": [
+          0.51,
+          0.0,
+          0.513
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "disc_medium",
+        "positionM": [
+          0.47,
+          -0.15,
+          0.513
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "disc_small",
+        "positionM": [
+          0.47,
+          0.15,
+          0.513
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      }
+    ]
+  },
+  "prompt": "Leave the large red disc on the table as the base. Stack the medium yellow disc centered on top of the large red disc, then stack the small blue disc on top of the yellow disc to form a three-layer tower. Release and withdraw both hands.",
+  "success": {
+    "type": "stack@1",
+    "objects": [
+      "disc_large",
+      "disc_medium",
+      "disc_small"
+    ],
+    "ordered": true,
+    "maxOffsetM": 0.03,
+    "uprightRad": 0.35
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 14400
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-bimanual-lift-silver-skillet",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "ycb_skillet",
+        "positionM": [
+          0.49,
+          0.0,
+          0.50001
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.15
+      }
+    ]
+  },
+  "prompt": "Lift the silver skillet with a black handle off the table with both hands, one hand on each side, raise it at least eight centimeters above the table, and hold it steady in the air.",
+  "success": {
+    "type": "lift@1",
+    "object": "ycb_skillet",
+    "bothHands": true,
+    "minRiseM": 0.08,
+    "anytime": true
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 9600
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-artic-close-drawer-cabinet",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "drawer_cabinet",
+        "positionM": [
+          0.68,
+          0.0,
+          0.5005
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.12,
+        "joints": {
+          "drawer": 0.13
+        }
+      }
+    ]
+  },
+  "prompt": "Push the open drawer of the white cabinet all the way shut, then take your hand away.",
+  "success": {
+    "type": "joint@1",
+    "joint": "drawer",
+    "max": 0.015,
+    "released": true
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 10800
+}

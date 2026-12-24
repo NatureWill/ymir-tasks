@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-uncover-pot-insert-apple-clutter",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "enamel_pot",
+        "positionM": [
+          0.55,
+          0.0911,
+          0.5005
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "pot_lid",
+        "positionM": [
+          0.55,
+          0.0911,
+          0.6317
+        ],
+        "jitterWith": "enamel_pot",
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "apple",
+        "positionM": [
+          0.43,
+          -0.1248,
+          0.5419
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      },
+      {
+        "name": "lime",
+        "positionM": [
+          0.59,
+          -0.2,
+          0.5252
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.2
+      }
+    ]
+  },
+  "prompt": "Lift the dark red pot lid off the dark red pot by its handle and set the lid aside on the table. Then pick up the dark red apple and place it inside the dark red pot. Leave the small green lime untouched on the table. Move both hands clear.",
+  "success": {
+    "type": "sequence@1",
+    "steps": [
+      {
+        "kind": "off",
+        "object": "pot_lid",
+        "container": "enamel_pot"
+      },
+      {
+        "kind": "inside",
+        "object": "apple",
+        "container": "enamel_pot",
+        "keep": true
+      }
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 14400
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-scene-two-cubes-pink-dish-leave-yellow",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "pink_dish",
+        "positionM": [
+          0.5788,
+          0.0,
+          0.5005
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "blue_cube",
+        "positionM": [
+          0.4211,
+          -0.12,
+          0.5155
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      },
+      {
+        "name": "pink_cube",
+        "positionM": [
+          0.4138,
+          0.12,
+          0.5255
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      },
+      {
+        "name": "foam_block",
+        "positionM": [
+          0.59,
+          -0.19,
+          0.5205
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.2
+      }
+    ]
+  },
+  "prompt": "Put both the small blue cube and the small pink cube into the pink dish, leaving the yellow foam block untouched on the table.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "blue_cube",
+      "pink_cube"
+    ],
+    "container": "pink_dish",
+    "restSpeedMS": 0.05,
+    "restTurnRadS": 0.6,
+    "leave": [
+      "foam_block"
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 14400
+}

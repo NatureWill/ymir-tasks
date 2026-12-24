@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-builtin-pour-ice",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "purple_cup",
+        "positionM": [
+          0.5,
+          0.17,
+          0.53611
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "red_bowl",
+        "positionM": [
+          0.4,
+          0.0,
+          0.52751
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "ice_1",
+        "positionM": [
+          0.491,
+          0.163,
+          0.5189
+        ],
+        "jitterWith": "purple_cup"
+      },
+      {
+        "name": "ice_2",
+        "positionM": [
+          0.491,
+          0.183,
+          0.5189
+        ],
+        "jitterWith": "purple_cup"
+      },
+      {
+        "name": "ice_3",
+        "positionM": [
+          0.511,
+          0.163,
+          0.5189
+        ],
+        "jitterWith": "purple_cup"
+      },
+      {
+        "name": "ice_4",
+        "positionM": [
+          0.511,
+          0.183,
+          0.5189
+        ],
+        "jitterWith": "purple_cup"
+      },
+      {
+        "name": "ice_5",
+        "positionM": [
+          0.491,
+          0.163,
+          0.5399
+        ],
+        "jitterWith": "purple_cup"
+      },
+      {
+        "name": "ice_6",
+        "positionM": [
+          0.491,
+          0.183,
+          0.5399
+        ],
+        "jitterWith": "purple_cup"
+      },
+      {
+        "name": "ice_7",
+        "positionM": [
+          0.511,
+          0.163,
+          0.5399
+        ],
+        "jitterWith": "purple_cup"
+      },
+      {
+        "name": "ice_8",
+        "positionM": [
+          0.511,
+          0.183,
+          0.5399
+        ],
+        "jitterWith": "purple_cup"
+      }
+    ]
+  },
+  "prompt": "Pour the ice cubes from the purple plastic cup into the red bowl. Take the cup from above, lift it, hold it beside and above the bowl and tip it until every cube has slid out into the bowl. Then set the cup back down upright on the table and let go, and leave the bowl where it is.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "ice_1",
+      "ice_2",
+      "ice_3",
+      "ice_4",
+      "ice_5",
+      "ice_6",
+      "ice_7",
+      "ice_8"
+    ],
+    "container": "red_bowl",
+    "from": "purple_cup",
+    "minCount": 8,
+    "maxShiftM": 0.02
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

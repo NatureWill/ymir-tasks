@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-pack-pear-then-soap-pump",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "enamel_bowl",
+        "positionM": [
+          0.55,
+          0.1466,
+          0.49965
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "pear",
+        "positionM": [
+          0.43,
+          -0.0232,
+          0.5004
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "amber_wash",
+        "positionM": [
+          0.52,
+          -0.1773,
+          0.5005
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      }
+    ]
+  },
+  "prompt": "First pick up the yellow pear and place it inside the red enamel bowl on the left; then press down on the black pump head of the brown soap bottle on the right. Move both hands clear.",
+  "success": {
+    "type": "sequence@1",
+    "steps": [
+      {
+        "kind": "inside",
+        "object": "pear",
+        "container": "enamel_bowl",
+        "keep": true
+      },
+      {
+        "kind": "joint",
+        "object": "amber_wash",
+        "joint": "pump",
+        "max": -0.004
+      }
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 14400
+}

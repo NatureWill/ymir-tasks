@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-upright-shaker-inverted",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "seasoning_shaker",
+        "positionM": [
+          0.48,
+          -0.06,
+          0.546
+        ],
+        "yawRad": 0.2,
+        "rollRad": 3.1416,
+        "jitterXYM": 0.015,
+        "jitterYawRad": 0.25
+      }
+    ]
+  },
+  "prompt": "The small silver seasoning shaker stands upside down on the table. Pick it up, turn it over and stand it right side up on its base with its top facing up, then let go of it.",
+  "success": {
+    "type": "upright@1",
+    "object": "seasoning_shaker",
+    "liftM": 0.025,
+    "toleranceRad": 0.45
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 10800
+}

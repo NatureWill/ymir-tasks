@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "stand-cup-upright",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "cup",
+        "positionM": [
+          0.52,
+          0.2,
+          0.5247
+        ],
+        "yawRad": -0.1394,
+        "pitchRad": 0.0359,
+        "rollRad": 1.4717,
+        "jitterXYM": 0.02
+      }
+    ]
+  },
+  "prompt": "The orange cup lies on its side on the table. Pick it up, turn it so that its opening points up, stand it on its base on the table, then let go of it.",
+  "success": {
+    "type": "upright@1",
+    "liftM": 0.03
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

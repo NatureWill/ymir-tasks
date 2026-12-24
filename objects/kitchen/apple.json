@@ -1,0 +1,31 @@
+{
+  "massKg": 0.17,
+  "friction": [0.7, 0.004, 0.0001],
+  "color": "#8e1a22",
+  "finish": {"roughness": 0.28, "metallic": 0},
+  "credit": "food_produce_apple_redDelicous_a01, a dark red Red Delicious apple standing on its base, from nvidia/simready-assets on Hugging Face (NVIDIA SimReady), CC-BY-4.0, drawn from its USD meshes and albedo textures at 90% of its size",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [0.001512, 0.000384, -0.041411],
+      "collision": {"cells": [[-0.008, 0.001], [-0.003, 0.006], 1]},
+      "scale": 0.9,
+      "visual": {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_apple_redDelicous_a01/simready_usd/sm_food_produce_apple_redDelicous_a01_01.usd", "sha256": "e340006608966d7ddb77a917bc942aacf3656ad4e83fae0527cd11125445826f", "license": "CC-BY-4.0"},
+      "layers": [
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_apple_redDelicous_a01/simready_usd/payloads/MuJoCo/disabled.usda", "sha256": "edfb887dd535d1857afa98f34cbd679bbab6efe29c8cfb6b20bf0c364c4d759b", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_apple_redDelicous_a01/simready_usd/payloads/Newton/disabled.usda", "sha256": "edfb887dd535d1857afa98f34cbd679bbab6efe29c8cfb6b20bf0c364c4d759b", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_apple_redDelicous_a01/simready_usd/payloads/PhysX/enabled.usda", "sha256": "9a12f052f3affba275c86861772b10d652532b506d1d6fa4303cddfc864341d6", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_apple_redDelicous_a01/simready_usd/payloads/Physics/physics.usda", "sha256": "f45d69c7397014554a990eb2d2f1ae1b0213f9e4c03d275f5bc9189b546f198f", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_apple_redDelicous_a01/simready_usd/payloads/base.usda", "sha256": "793b8cdc1c904cf868764daf46959544d7e704f3538d12d4dce0c696f2c136d3", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_apple_redDelicous_a01/simready_usd/payloads/geometries.usd", "sha256": "a075edfc85eb705ce49f99f5e7a89d0743d825b49fd3fa9217069b9b63c3bc05", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_apple_redDelicous_a01/simready_usd/payloads/instances.usda", "sha256": "7fbcd3ef9e6a2056a27ebaf54e2adbc072fb6ae3f2174299dadfe74f55cb7d35", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_apple_redDelicous_a01/simready_usd/payloads/instances_physx.usda", "sha256": "2e633f2ec215c2688c9062f40223404ddcc46174a1ad6da2208e66f3fa43f411", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_apple_redDelicous_a01/simready_usd/payloads/materials.usda", "sha256": "a68e710a457ada7452cb3a58242fb948aa284fcd99c7ad2bb1658d29be3bf616", "license": "CC-BY-4.0"}
+      ],
+      "textures": [
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_apple_redDelicous_a01/simready_usd/Textures/t_appleRedDelicous_red_a01_alb.png", "sha256": "b11d1d13a7f9751e05af05ea5c8453d2098662ee347777ed6fda2802fbab28e7", "license": "CC-BY-4.0"}
+      ],
+      "triangles": 3000
+    }
+  ]
+}

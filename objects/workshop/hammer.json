@@ -1,0 +1,25 @@
+{
+  "massKg": 0.665,
+  "friction": [0.7, 0.004, 0.0001],
+  "color": "#75542f",
+  "finish": {"roughness": 0.34, "metallic": 0.35},
+  "credit": "048_hammer from the YCB Object and Model Set (Calli et al., ycbbenchmarks.com), as post-processed for habitat-sim in the Hugging Face dataset ai-habitat/ycb",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [0.0376, 0.0219, -0.0155],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/048_hammer/google_16k/textured.glb.orig",
+        "sha256": "8b236334df7f1bf7a561a249cd0cb98c63216e5cd838fa66069c3cde7f009f06",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          [-0.093, -0.083, -0.054, -0.042, 0.0, 0.02],
+          [-0.15, -0.11, -0.07, -0.03, 0.01, 0.045, 0.072, 0.097, 0.112, 0.126],
+          1
+        ]
+      }
+    }
+  ]
+}

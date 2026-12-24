@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-scene-three-fruits-basket",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "basket",
+        "positionM": [
+          0.6429,
+          0.2284,
+          0.5005
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "apple",
+        "positionM": [
+          0.44,
+          -0.1782,
+          0.5419
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.3
+      },
+      {
+        "name": "peach",
+        "positionM": [
+          0.42,
+          -0.0592,
+          0.53345
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.3
+      },
+      {
+        "name": "pear",
+        "positionM": [
+          0.3895,
+          0.1031,
+          0.5004
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.3
+      }
+    ]
+  },
+  "prompt": "Gather all three fruits — the dark red apple, the pink and yellow peach, and the yellow pear — and place all of them into the brown wicker basket. Withdraw both hands.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "apple",
+      "peach",
+      "pear"
+    ],
+    "container": "basket",
+    "restSpeedMS": 0.05,
+    "restTurnRadS": 0.6
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 14400
+}

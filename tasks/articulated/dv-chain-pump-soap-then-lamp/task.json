@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "dv-chain-pump-soap-then-lamp",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "amber_wash",
+        "positionM": [
+          0.49,
+          0.16,
+          0.5005
+        ],
+        "jitterXYM": 0.015,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "desk_lamp",
+        "positionM": [
+          0.53,
+          -0.17,
+          0.5
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.05
+      }
+    ]
+  },
+  "prompt": "First press down on the black pump head of the brown soap bottle on the left; then press the small black switch on the round base of the red desk lamp on the right. Move both hands clear.",
+  "success": {
+    "type": "sequence@1",
+    "steps": [
+      {
+        "kind": "joint",
+        "object": "amber_wash",
+        "joint": "pump",
+        "max": -0.006
+      },
+      {
+        "kind": "joint",
+        "object": "desk_lamp",
+        "joint": "switch",
+        "max": -0.0025
+      }
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 12000
+}

@@ -1,0 +1,53 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "objects",
+    "zones"
+  ],
+  "properties": {
+    "type": {
+      "const": "place@1"
+    },
+    "anytime": {
+      "$ref": "#/definitions/anytime"
+    },
+    "objects": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/definitions/name"
+      }
+    },
+    "zones": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/name"
+      },
+      "description": "The fixed marker each object must end on, one per object in the order of objects. A zone is the horizontal extent of its marker's bounds."
+    },
+    "faceUp": {
+      "type": "boolean",
+      "default": false,
+      "description": "Each object must also lie with its own +z axis within toleranceRad of the world vertical."
+    },
+    "toleranceRad": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "default": 0.2617993877991494
+    },
+    "keepOff": {
+      "type": "array",
+      "uniqueItems": true,
+      "default": [],
+      "items": {
+        "$ref": "#/definitions/name"
+      },
+      "description": "Declared objects, other than the objects to place, whose centers must not end over any of the zones."
+    }
+  },
+  "description": "Each object rests on the table with its center over its zone, face up if faceUp is set, and the robot touches none of them. They have rested for 0.1 s together, and no keepOff object has its center over a zone."
+}

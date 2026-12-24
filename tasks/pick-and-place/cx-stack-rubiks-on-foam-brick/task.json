@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-stack-rubiks-on-foam-brick",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "ycb_foam_brick",
+        "positionM": [
+          0.5,
+          0.13,
+          0.5005
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.15
+      },
+      {
+        "name": "ycb_rubiks_cube",
+        "positionM": [
+          0.47,
+          -0.12,
+          0.5005
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      }
+    ]
+  },
+  "prompt": "Leave the red foam brick on the table as the base. Pick up the Rubik's cube and stack it centered on top of the red foam brick. Release it and move your hand clear.",
+  "success": {
+    "type": "stack@1",
+    "objects": [
+      "ycb_foam_brick",
+      "ycb_rubiks_cube"
+    ],
+    "ordered": true,
+    "maxOffsetM": 0.04,
+    "uprightRad": 0.35
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 12000
+}

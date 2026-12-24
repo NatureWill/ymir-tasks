@@ -1,0 +1,14 @@
+{
+  "files": [
+    {
+      "file": "amber_wash.glb",
+      "sha256": "78fb5928adc4ccdffaa91da714a62f6644784ec230f843fa0e96c44117ad957f",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "file": "oat_mug.glb",
+      "sha256": "6fe7a7b74d5ae4de96442595f623fa24fdc72b545bbc7cdc58f56a72e75cd53d",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

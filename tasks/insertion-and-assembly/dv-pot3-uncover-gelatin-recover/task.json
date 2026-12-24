@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "dv-pot3-uncover-gelatin-recover",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "enamel_pot",
+        "positionM": [
+          0.54,
+          0.06,
+          0.5
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "pot_lid",
+        "positionM": [
+          0.54,
+          0.06,
+          0.6316
+        ],
+        "jitterWith": "enamel_pot",
+        "jitterYawRad": 0.4
+      },
+      {
+        "name": "ycb_gelatin_box",
+        "positionM": [
+          0.44,
+          -0.22,
+          0.5005
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      }
+    ]
+  },
+  "prompt": "Lift the dark red lid off the dark red pot by its handle and set it aside on the table. Place the red gelatin box inside the pot, then pick up the lid and set it back level on top of the pot. Move both hands clear.",
+  "success": {
+    "type": "sequence@1",
+    "steps": [
+      {
+        "kind": "off",
+        "object": "pot_lid",
+        "container": "enamel_pot"
+      },
+      {
+        "kind": "inside",
+        "object": "ycb_gelatin_box",
+        "container": "enamel_pot",
+        "keep": true
+      },
+      {
+        "kind": "on",
+        "object": "pot_lid",
+        "container": "enamel_pot",
+        "toleranceM": 0.025,
+        "keep": true
+      }
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 16000
+}

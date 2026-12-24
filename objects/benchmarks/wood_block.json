@@ -1,0 +1,64 @@
+{
+  "massKg": 1.48662,
+  "inertial": {
+    "comM": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "inertiaKgM2": [
+      0.00589509,
+      0.00183516,
+      0.00592415,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "friction": [
+    1.4,
+    0.005,
+    0.0001
+  ],
+  "color": "#69543c",
+  "finish": {"roughness": 0.56, "metallic": 0},
+  "credit": "036_wood_block of the HandsOn benchmark's t44_stack_blocks scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7)",
+  "linearDampingPerS": 0.25,
+  "angularDampingPerS": 1.0,
+  "angularSpeedLimitRadS": 0.523599,
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visual": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/lightwheel_ycb/wood_block/visuals/wood_block.obj",
+        "sha256": "0cbe9fa2e7775d0afeb41ce652fea174525a670cfa884a725c7beee228827aae",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "texture": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/lightwheel_ycb/wood_block/visuals/T_wood_block_BC001.png",
+        "sha256": "51bdd223d0ab8d74fe5a82af4162e06c67aa7cdaf7c8d581590ef09f3d04cd71",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "collides": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        -0.0003,
+        -0.00025,
+        -0.0003
+      ],
+      "halfSizeM": [
+        0.0419,
+        0.09975,
+        0.0415
+      ],
+      "drawn": false
+    }
+  ]
+}

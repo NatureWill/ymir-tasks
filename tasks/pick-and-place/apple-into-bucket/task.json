@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "apple-into-bucket",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "bucket",
+        "positionM": [
+          0.62,
+          0.0,
+          0.5805
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "apple",
+        "positionM": [
+          0.46,
+          -0.42,
+          0.5424
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "banana",
+        "positionM": [
+          0.44,
+          0.44,
+          0.5185
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "orange",
+        "positionM": [
+          0.6,
+          0.42,
+          0.5375
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "pear",
+        "positionM": [
+          0.6,
+          -0.4,
+          0.5005
+        ],
+        "jitterXYM": 0.02
+      }
+    ]
+  },
+  "prompt": "Pick the apple and place it into the bucket.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "apple"
+    ],
+    "container": "bucket",
+    "restSpeedMS": 0.025,
+    "restTurnRadS": 0.35
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

@@ -1,0 +1,32 @@
+{
+  "massKg": 0.41,
+  "friction": [
+    0.65,
+    0.005,
+    0.0002
+  ],
+  "color": "#2b5aa0",
+  "credit": "002_master_chef_can from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.01703,
+        0.00972,
+        4e-05
+      ],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/002_master_chef_can/google_16k/textured.glb.orig",
+        "sha256": "1bca26b33811e9a6019a1f15a19ee9d834f3d72840e0ac321c82639b647a0c6f",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          2,
+          2,
+          3
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "massKg": 0.032,
+  "friction": [
+    0.65,
+    0.005,
+    0.0002
+  ],
+  "color": "#c4382c",
+  "credit": "061_foam_brick from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.01824,
+        -0.01718,
+        0.00032
+      ],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/061_foam_brick/google_16k/textured.glb.orig",
+        "sha256": "d30c4ca38a4892800158c7dcc0d725cf5bf6b8b248cfedc0cfe144fefb08c9ea",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          2,
+          3,
+          2
+        ]
+      }
+    }
+  ]
+}

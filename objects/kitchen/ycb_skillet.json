@@ -1,0 +1,51 @@
+{
+  "massKg": 0.65,
+  "friction": [
+    0.65,
+    0.005,
+    0.0002
+  ],
+  "color": "#33363b",
+  "credit": "027_skillet from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
+  "interiorM": [
+    [
+      -0.0906,
+      -0.0906,
+      0.01709
+    ],
+    [
+      0.0906,
+      0.0906,
+      0.13102
+    ]
+  ],
+  "interiorRadiusM": 0.0906,
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.03313,
+        0.03396,
+        0.00951
+      ],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/027_skillet/google_16k/textured.glb.orig",
+        "sha256": "182c3ecd97236e9a982c03ab1745d77e99e618801c5b90cd92797133a6dfff07",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          1,
+          1,
+          4
+        ],
+        "sectors": 12,
+        "throughM": [
+          -0.03313,
+          -0.03396,
+          0.0
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "dv-bcarry-wooden-box-to-pad",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "wooden_box",
+        "positionM": [
+          0.41,
+          0.0,
+          0.5355
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.06
+      },
+      {
+        "name": "pot_pad",
+        "positionM": [
+          0.59,
+          0.0,
+          0.5005
+        ]
+      }
+    ]
+  },
+  "prompt": "Pick up the wooden storage box with both hands, lift it at least three centimeters off the table, carry it forward level to the gray pad, set it down cleanly on the pad, and let go.",
+  "success": {
+    "type": "carry@1",
+    "object": "wooden_box",
+    "target": "pot_pad",
+    "toleranceM": 0.06,
+    "toleranceRad": 0.6,
+    "minRiseM": 0.03,
+    "maxTiltRad": 0.35
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 13000
+}

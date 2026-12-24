@@ -1,0 +1,26 @@
+{
+  "massKg": 2.0,
+  "friction": [0.7, 0.004, 0.0001],
+  "color": "#8a9096",
+  "fixed": true,
+  "geoms": [
+    { "type": "box", "posM": [0, 0, -0.085], "halfSizeM": [0.12, 0.13, 0.005] },
+    { "type": "box", "posM": [0, 0, 0.085], "halfSizeM": [0.12, 0.13, 0.005] },
+    { "type": "box", "posM": [0.115, 0, 0], "halfSizeM": [0.005, 0.13, 0.08] },
+    { "type": "box", "posM": [0, 0.125, 0], "halfSizeM": [0.11, 0.005, 0.08] },
+    { "type": "box", "posM": [0, -0.125, 0], "halfSizeM": [0.11, 0.005, 0.08] }
+  ],
+  "parts": [
+    {
+      "name": "door",
+      "massKg": 0.3,
+      "color": "#3c5a78",
+      "posM": [-0.126, -0.13, 0],
+      "geoms": [
+        { "type": "box", "posM": [0, 0.13, 0], "halfSizeM": [0.005, 0.13, 0.085] },
+        { "type": "box", "posM": [-0.015, 0.235, 0], "halfSizeM": [0.01, 0.008, 0.035] }
+      ],
+      "joint": { "type": "hinge", "axis": [0, 0, 1], "range": [0, 1.92], "damping": 0.05, "frictionLoss": 0.02 }
+    }
+  ]
+}

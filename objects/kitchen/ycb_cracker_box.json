@@ -1,0 +1,32 @@
+{
+  "massKg": 0.41,
+  "friction": [
+    0.65,
+    0.005,
+    0.0002
+  ],
+  "color": "#c8382c",
+  "credit": "003_cracker_box from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.01289,
+        0.01415,
+        0.00319
+      ],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/003_cracker_box/google_16k/textured.glb.orig",
+        "sha256": "41e628b5d4e393e8b7cadbc43ba2165e02ad82cf81f2b09ea6d77495b4abe43e",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  ]
+}

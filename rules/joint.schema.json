@@ -1,0 +1,75 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "joint"
+  ],
+  "anyOf": [
+    {
+      "required": [
+        "min"
+      ]
+    },
+    {
+      "required": [
+        "max"
+      ]
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "joint@1"
+    },
+    "anytime": {
+      "$ref": "#/definitions/anytime"
+    },
+    "object": {
+      "$ref": "#/definitions/name"
+    },
+    "joint": {
+      "$ref": "#/definitions/name",
+      "description": "A joint of the object, as `sim inspect` lists them under the object's joints."
+    },
+    "min": {
+      "type": "number",
+      "description": "Lowest goal position, in radians for a hinge and meters for a slide. Omit it to leave the range open below."
+    },
+    "max": {
+      "type": "number",
+      "description": "Highest goal position, in the same units. Omit it to leave the range open above."
+    },
+    "when": {
+      "enum": [
+        "end",
+        "ever"
+      ],
+      "default": "end",
+      "description": "end: the joint lies in the range and has rested for 0.1 s below 0.1 rad/s or 10 mm/s when scored. ever: the joint lay in the range at some tick up to then, as for a button that springs back."
+    },
+    "released": {
+      "type": "boolean",
+      "default": false,
+      "description": "The robot touches no part of the object when scored, nor the tool if the goal names one."
+    },
+    "tool": {
+      "$ref": "#/definitions/name",
+      "description": "Another declared object, free to move, that must do the work, as a hammer drives a nail: it touches the object, and the robot never touches the joint's part. The result then reports blows, the times the tool came into contact with the object after 0.05 s apart."
+    },
+    "fingertip": {
+      "type": "boolean",
+      "description": "At every tick the robot touches the object with one fingertip at most, on the joint's part, as a switch pressed with one fingertip and nothing else of the lamp touched. A palm, another link of a finger, a second fingertip at the same tick or a touch on another part fails as touched_elsewhere. No default: a goal without it scores as before."
+    },
+    "maxShiftM": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "At every tick the object's origin lies within this distance of where it started, in meters, so an object pushed along the table or tipped over while its part is worked fails as object_moved. The result then reports peakShiftM, the farthest it went. No default: a goal without it scores as before."
+    },
+    "maxSpeed": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "At every tick the joint moves no faster than this, in radians per second for a hinge and meters per second for a slide, so a lid let fall shut fails as moved_too_fast. The result then reports peakSpeed, the fastest it moved. No default: a goal without it scores as before."
+    }
+  },
+  "description": "A joint of an object with moving parts reaches the range from min to max. Failures are never_reached, left_range, still_held and joint_moving, with a tool also touched_by_robot, tool_never_touched and tool_held, with fingertip touched_elsewhere, with maxShiftM object_moved and with maxSpeed moved_too_fast, these four checked first in that order. The result reports jointPosition when scored, peakPosition, the farthest the joint went toward the range, and reachTick, the first tick in the range. The object defaults to the first declared object."
+}

@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type"
+  ],
+  "properties": {
+    "type": {
+      "const": "upright@1"
+    },
+    "anytime": {
+      "$ref": "#/definitions/anytime"
+    },
+    "object": {
+      "$ref": "#/definitions/name"
+    },
+    "toleranceRad": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "exclusiveMaximum": 1.5707963267948966,
+      "default": 0.4363323129985824
+    },
+    "up": {
+      "enum": [
+        "+x",
+        "-x",
+        "+y",
+        "-y",
+        "+z",
+        "-z"
+      ],
+      "description": "The object's own axis that must point up, as the face of a block that must end on top. Without it, +z. The tolerance, the lean before and the resting height all follow this axis: standing, the origin is the object's extent along the opposite direction above the table."
+    },
+    "liftM": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "How far above its start height the object's origin must have risen at some tick, so that an object picked up and turned passes and one tumbled over on the table fails as not_picked_up. Without it, any way to the end counts."
+    }
+  },
+  "description": "An object that lay tipped over stands upright: its own +z axis within toleranceRad of the world vertical and its origin within 10 mm of its resting height above the table, with no robot contact, at rest on the table for 0.1 s. It must have leaned further than toleranceRad at some tick before. Failures are never_tipped, not_picked_up, not_upright, upright_but_held and upright_not_at_rest. The result reports tiltRad when scored and peakTiltRad, the furthest it leaned. It defaults to the first declared object. With up, another of the object's axes takes the place of +z throughout. With liftM, the object must also have risen that far above where it started at some tick."
+}

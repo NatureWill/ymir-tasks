@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-plate-oat-mug-coffee-service",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "plate",
+        "positionM": [
+          0.573,
+          0.14,
+          0.5125
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "oat_mug",
+        "positionM": [
+          0.442,
+          -0.127,
+          0.5005
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "apple",
+        "positionM": [
+          0.5907,
+          -0.16,
+          0.5419
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.15
+      },
+      {
+        "name": "ycb_spoon",
+        "positionM": [
+          0.346,
+          0.056,
+          0.5005
+        ],
+        "yawRad": 1.57,
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.15
+      }
+    ]
+  },
+  "prompt": "Pick up the cream ceramic mug and set it upright in the center of the red plate on the left, leaving the dark red apple and the silver spoon where it lies. Release and withdraw your hands.",
+  "success": {
+    "type": "stack@1",
+    "objects": [
+      "plate",
+      "oat_mug"
+    ],
+    "ordered": true,
+    "maxOffsetM": 0.06,
+    "uprightRad": 0.35
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 12000
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-artic-press-amber-pump-left",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "amber_wash",
+        "positionM": [
+          0.5,
+          0.08,
+          0.5005
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.12
+      }
+    ]
+  },
+  "prompt": "Use your left hand to press down on the black pump head on top of the brown soap dispenser bottle once, then withdraw.",
+  "success": {
+    "type": "joint@1",
+    "joint": "pump",
+    "max": -0.004,
+    "when": "ever",
+    "released": true
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 10800
+}

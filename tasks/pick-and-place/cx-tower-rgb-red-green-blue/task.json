@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-tower-rgb-red-green-blue",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "red_block",
+        "positionM": [
+          0.5,
+          0.0,
+          0.5255
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.15
+      },
+      {
+        "name": "green_block",
+        "positionM": [
+          0.47,
+          -0.14,
+          0.5255
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "blue_block",
+        "positionM": [
+          0.47,
+          0.14,
+          0.5255
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.2
+      }
+    ]
+  },
+  "prompt": "Leave the red block on the table as the base. First stack the green block centered on the red block, then stack the blue block on top of the green block to build a three-block tower. Move both hands clear.",
+  "success": {
+    "type": "stack@1",
+    "objects": [
+      "red_block",
+      "green_block",
+      "blue_block"
+    ],
+    "ordered": true,
+    "maxOffsetM": 0.03,
+    "uprightRad": 0.35
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 14400
+}

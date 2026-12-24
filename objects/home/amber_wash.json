@@ -1,0 +1,260 @@
+{
+  "massKg": 0.376,
+  "friction": [
+    0.62,
+    0.002,
+    8e-05
+  ],
+  "color": "#68645e",
+  "credit": "Original parametric model and surface artwork by Nature Will (CC-BY-4.0).",
+  "geoms": [
+    {
+      "type": "mesh",
+      "visual": {
+        "url": "https://raw.githubusercontent.com/NatureWill/ymir-tasks/main/assets/local/amber_wash.glb",
+        "sha256": "78fb5928adc4ccdffaa91da714a62f6644784ec230f843fa0e96c44117ad957f",
+        "license": "CC-BY-4.0"
+      },
+      "node": "base",
+      "quat": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0.0,
+        0.0
+      ],
+      "posM": [
+        0,
+        0,
+        0
+      ],
+      "collides": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.003
+      ],
+      "drawn": false,
+      "radiusM": 0.034,
+      "halfHeightM": 0.003,
+      "friction": [
+        0.84,
+        0.002,
+        7e-05
+      ]
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.053
+      ],
+      "drawn": false,
+      "radiusM": 0.0351,
+      "halfHeightM": 0.047,
+      "affordance": "handle"
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.1035
+      ],
+      "drawn": false,
+      "radiusM": 0.0343,
+      "halfHeightM": 0.0035
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.109
+      ],
+      "drawn": false,
+      "radiusM": 0.030600000000000002,
+      "halfHeightM": 0.002
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.1125
+      ],
+      "drawn": false,
+      "radiusM": 0.024,
+      "halfHeightM": 0.0015
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.1175
+      ],
+      "drawn": false,
+      "radiusM": 0.0148,
+      "halfHeightM": 0.0035
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.1295
+      ],
+      "drawn": false,
+      "radiusM": 0.0165,
+      "halfHeightM": 0.0085
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.1395
+      ],
+      "drawn": false,
+      "radiusM": 0.012400000000000001,
+      "halfHeightM": 0.0015
+    }
+  ],
+  "parts": [
+    {
+      "name": "pump",
+      "posM": [
+        0.0,
+        0.0,
+        0.141
+      ],
+      "massKg": 0.021,
+      "joint": {
+        "type": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "range": [
+          -0.01,
+          0
+        ],
+        "stiffness": 345,
+        "damping": 2.7,
+        "springRef": 0.0005971304347826088
+      },
+      "geoms": [
+        {
+          "type": "mesh",
+          "visual": {
+            "url": "https://raw.githubusercontent.com/NatureWill/ymir-tasks/main/assets/local/amber_wash.glb",
+            "sha256": "78fb5928adc4ccdffaa91da714a62f6644784ec230f843fa0e96c44117ad957f",
+            "license": "CC-BY-4.0"
+          },
+          "node": "pump",
+          "quat": [
+            0.7071067811865476,
+            0.7071067811865475,
+            0.0,
+            0.0
+          ],
+          "posM": [
+            -0.0,
+            -0.0,
+            -0.141
+          ],
+          "collides": false
+        },
+        {
+          "type": "cylinder",
+          "posM": [
+            0.0,
+            0.0,
+            0.007
+          ],
+          "drawn": false,
+          "radiusM": 0.0068,
+          "halfHeightM": 0.007
+        },
+        {
+          "type": "cylinder",
+          "posM": [
+            0.0,
+            0.0,
+            0.02
+          ],
+          "drawn": false,
+          "radiusM": 0.01375,
+          "halfHeightM": 0.0055
+        },
+        {
+          "type": "box",
+          "posM": [
+            0.021,
+            0.0,
+            0.02
+          ],
+          "drawn": false,
+          "halfSizeM": [
+            0.011,
+            0.006,
+            0.0043
+          ]
+        },
+        {
+          "type": "box",
+          "posM": [
+            0.0383,
+            0.0,
+            0.0158
+          ],
+          "drawn": false,
+          "halfSizeM": [
+            0.0105,
+            0.0053,
+            0.0042
+          ],
+          "quat": [
+            0.963630453208623,
+            0.0,
+            0.26723837607825685,
+            0.0
+          ]
+        }
+      ]
+    }
+  ],
+  "sites": [
+    {
+      "name": "waist",
+      "posM": [
+        0.0,
+        0.0,
+        0.058
+      ]
+    },
+    {
+      "name": "press",
+      "posM": [
+        0.0,
+        0.0,
+        0.0257
+      ],
+      "part": "pump"
+    },
+    {
+      "name": "outlet",
+      "posM": [
+        0.047,
+        0.0,
+        0.01
+      ],
+      "part": "pump"
+    }
+  ]
+}

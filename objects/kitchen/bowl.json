@@ -1,0 +1,77 @@
+{
+  "massKg": 0.207122,
+  "inertial": {
+    "comM": [
+      1.5e-06,
+      -1.4e-06,
+      0.0263104
+    ],
+    "inertiaKgM2": [
+      0.000456745,
+      0.000456756,
+      0.00079562,
+      1.49006e-08,
+      1.47041e-08,
+      -5.88966e-09
+    ]
+  },
+  "friction": [
+    0.8,
+    0.005,
+    0.0001
+  ],
+  "color": "#842929",
+  "finish": {"roughness": 0.14, "metallic": 0},
+  "credit": "024_bowl of the HandsOn benchmark's t24_place_ball_in_bowl scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7)",
+  "interiorM": [
+    [
+      -0.075,
+      -0.075,
+      0.01
+    ],
+    [
+      0.075,
+      0.075,
+      0.053
+    ]
+  ],
+  "interiorRadiusM": 0.075,
+  "angularSpeedLimitRadS": 0.523599,
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.0,
+        0.0,
+        0.027397
+      ],
+      "visual": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/lightwheel_ycb/bowl/visuals/bowl.obj",
+        "sha256": "7fd921859e7ae65fde9b5a9198cde72e74f3cc48af54aac6d1e01436eaa396e4",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "texture": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/lightwheel_ycb/bowl/visuals/T_bowl_BC001.png",
+        "sha256": "5746e67e57a794baedc5cb178812ec1725af40bb20d7de7e09b0c1898892f7f5",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "collision": {
+        "cells": [
+          1,
+          1,
+          [
+            -0.025,
+            -0.002,
+            0.021
+          ]
+        ],
+        "sectors": 16,
+        "throughM": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

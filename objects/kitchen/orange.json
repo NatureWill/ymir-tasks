@@ -1,0 +1,60 @@
+{
+  "massKg": 0.11,
+  "inertial": {
+    "comM": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "inertiaKgM2": [
+      6.0236e-05,
+      6.0236e-05,
+      6.0236e-05,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "friction": [
+    0.8,
+    0.005,
+    0.0001
+  ],
+  "color": "#391705",
+  "finish": {"roughness": 0.28, "metallic": 0},
+  "credit": "orange of the HandsOn benchmark's t26_place_fruit_in_bucket scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7)",
+  "linearDampingPerS": 0.4,
+  "angularDampingPerS": 2.0,
+  "angularSpeedLimitRadS": 0.523599,
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visual": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/lightwheel_ycb/orange/visuals/orange.obj",
+        "sha256": "82e3d4495e3e913833e0f482328e1cc98f72d9914b4dd217b94d04850e59eaca",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "texture": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/lightwheel_ycb/orange/visuals/T_orange_BC001.png",
+        "sha256": "db2b8185ac6c89b0c7c237d15d64902f30e29dca645d61544533a5cd42842e0f",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "collides": false
+    },
+    {
+      "type": "sphere",
+      "posM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radiusM": 0.037,
+      "drawn": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "massKg": 0.1,
+  "friction": [0.7, 0.004, 0.0001],
+  "color": "#4f7cac",
+  "geoms": [
+    { "type": "box", "posM": [-0.0125, 0, 0], "halfSizeM": [0.0575, 0.03, 0.016] },
+    { "type": "box", "posM": [0.0575, 0, 0], "halfSizeM": [0.0125, 0.03, 0.016], "color": "#c8102e" }
+  ]
+}

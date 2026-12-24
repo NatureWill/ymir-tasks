@@ -1,0 +1,62 @@
+{
+  "massKg": 0.06,
+  "inertial": {
+    "comM": [
+      0.0001357,
+      0.0001108,
+      -0.0113048
+    ],
+    "inertiaKgM2": [
+      3.3081e-05,
+      3.30963e-05,
+      2.36141e-05,
+      2.09406e-07,
+      -8.79051e-09,
+      -5.20053e-09
+    ]
+  },
+  "friction": [
+    0.8,
+    0.005,
+    0.0001
+  ],
+  "color": "#eb803e",
+  "finish": {"roughness": 0.3, "metallic": 0},
+  "credit": "a_cup of the HandsOn benchmark's t19_orient_cup_upright scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7)",
+  "linearDampingPerS": 0.4,
+  "angularDampingPerS": 2.0,
+  "angularSpeedLimitRadS": 0.523599,
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visual": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/lightwheel_ycb/a_cups/visuals/a_cups.obj",
+        "sha256": "407c2c8dc3de42132ba301d40dc74bef629978edc0db5680623592b843796f82",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "texture": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/lightwheel_ycb/a_cups/visuals/T_a_cups_BC001.png",
+        "sha256": "84e53b1c296099aeb1a67c294e5f23fc64ade272446f4bf34d1727385f53324b",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "collision": {
+        "cells": [
+          1,
+          1,
+          [
+            -0.0245,
+            -0.0205,
+            0.0245,
+            0.028
+          ]
+        ],
+        "sectors": 12
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-scene-clutter-baseball-from-toys",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "basket",
+        "positionM": [
+          0.5967,
+          0.23,
+          0.5005
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "ycb_baseball",
+        "positionM": [
+          0.44,
+          -0.1,
+          0.5005
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      },
+      {
+        "name": "ycb_rubiks_cube",
+        "positionM": [
+          0.59,
+          -0.13,
+          0.5005
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.25
+      },
+      {
+        "name": "ycb_foam_brick",
+        "positionM": [
+          0.3678,
+          0.03,
+          0.5005
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.25
+      }
+    ]
+  },
+  "prompt": "Among the white baseball, the Rubik's cube, and the red foam brick, pick up only the white baseball and put it into the brown wicker basket. Leave the other two toys untouched.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "ycb_baseball"
+    ],
+    "container": "basket",
+    "restSpeedMS": 0.05,
+    "restTurnRadS": 0.6,
+    "leave": [
+      "ycb_rubiks_cube",
+      "ycb_foam_brick"
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 12000
+}

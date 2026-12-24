@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "dv-chain-drawer-open-then-button",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "drawer_cabinet",
+        "positionM": [
+          0.7,
+          0.14,
+          0.5
+        ],
+        "jitterXYM": 0.012
+      },
+      {
+        "name": "push_button",
+        "positionM": [
+          0.46,
+          -0.18,
+          0.52
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.05
+      }
+    ]
+  },
+  "prompt": "First pull the drawer of the white cabinet on the left open by its dark handle; then press the red button on top of the small dark box on the right once. Withdraw both hands.",
+  "success": {
+    "type": "sequence@1",
+    "steps": [
+      {
+        "kind": "joint",
+        "object": "drawer_cabinet",
+        "joint": "drawer",
+        "min": 0.075,
+        "keep": true
+      },
+      {
+        "kind": "joint",
+        "object": "push_button",
+        "joint": "button",
+        "max": -0.005
+      }
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 14000
+}

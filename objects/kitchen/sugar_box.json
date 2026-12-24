@@ -1,0 +1,25 @@
+{
+  "massKg": 0.514,
+  "friction": [0.7, 0.004, 0.0001],
+  "color": "#cec414",
+  "finish": {"roughness": 0.68, "metallic": 0},
+  "credit": "004_sugar_box from the YCB Object and Model Set (Calli et al., ycbbenchmarks.com), as post-processed for habitat-sim in the Hugging Face dataset ai-habitat/ycb",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [0.0071, 0.0169, -0.088],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/004_sugar_box/google_16k/textured.glb.orig",
+        "sha256": "dfbf4f33d0f53e4a6b09b74e7448198bcfd39fc531ec30e84f38f0495cdef2bc",
+        "license": "CC-BY-4.0"
+      },
+      "collision": [
+        {
+          "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/004_sugar_box/google_16k/textured.glb",
+          "sha256": "d7b5ad5950739d2cc102745de7d8f4cccd297296fdf31a2b6714e3163dac51d4",
+          "license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ]
+}

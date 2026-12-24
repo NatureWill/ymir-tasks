@@ -1,0 +1,32 @@
+{
+  "massKg": 0.1,
+  "friction": [
+    0.65,
+    0.005,
+    0.0002
+  ],
+  "color": "#c72838",
+  "credit": "009_gelatin_box from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.02278,
+        0.00825,
+        0.00052
+      ],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/009_gelatin_box/google_16k/textured.glb.orig",
+        "sha256": "84e5c3ce1cc26092927d3e42717e287191f90a275bd1358da5c39126613ebe57",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          3,
+          3,
+          1
+        ]
+      }
+    }
+  ]
+}

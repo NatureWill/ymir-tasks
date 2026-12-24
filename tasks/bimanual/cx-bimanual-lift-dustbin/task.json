@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-bimanual-lift-dustbin",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "dustbin",
+        "positionM": [
+          0.49,
+          0.0,
+          0.5905
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.15
+      }
+    ]
+  },
+  "prompt": "Lift the green dustbin off the table with both hands, one hand on each side, raise it at least eight centimeters above the table, and hold it steady in the air.",
+  "success": {
+    "type": "lift@1",
+    "object": "dustbin",
+    "bothHands": true,
+    "minRiseM": 0.08,
+    "anytime": true
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 9600
+}

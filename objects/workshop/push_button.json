@@ -1,0 +1,22 @@
+{
+  "massKg": 0.3,
+  "friction": [0.7, 0.004, 0.0001],
+  "color": "#3b3f44",
+  "geoms": [{ "type": "box", "halfSizeM": [0.04, 0.04, 0.02] }],
+  "parts": [
+    {
+      "name": "button",
+      "massKg": 0.01,
+      "color": "#c8102e",
+      "posM": [0, 0, 0.02],
+      "geoms": [{ "type": "cylinder", "posM": [0, 0, 0.006], "radiusM": 0.015, "halfHeightM": 0.006 }],
+      "joint": {
+        "type": "slide",
+        "axis": [0, 0, 1],
+        "range": [-0.008, 0],
+        "damping": 2,
+        "stiffness": 300
+      }
+    }
+  ]
+}

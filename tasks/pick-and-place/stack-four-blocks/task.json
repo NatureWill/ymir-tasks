@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "stack-four-blocks",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "wood_block",
+        "positionM": [
+          0.56,
+          0.0,
+          0.5423
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "building_block_17",
+        "positionM": [
+          0.44,
+          -0.18,
+          0.5154
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "building_block_18",
+        "positionM": [
+          0.44,
+          0.18,
+          0.5155
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "building_block_19",
+        "positionM": [
+          0.5,
+          -0.42,
+          0.5155
+        ],
+        "jitterXYM": 0.02
+      }
+    ]
+  },
+  "prompt": "Arrange the four blocks into four distinct height layers with the large wood block on the bottom layer, then take the hand away and leave them standing.",
+  "success": {
+    "type": "stack@1",
+    "objects": [
+      "wood_block",
+      "building_block_17",
+      "building_block_18",
+      "building_block_19"
+    ],
+    "bottom": "wood_block"
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 36000
+}

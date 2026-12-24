@@ -1,0 +1,32 @@
+{
+  "massKg": 0.095,
+  "friction": [
+    0.65,
+    0.005,
+    0.0002
+  ],
+  "color": "#d44234",
+  "credit": "077_rubiks_cube from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.01609,
+        0.00048,
+        0.0003
+      ],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/077_rubiks_cube/google_16k/textured.glb.orig",
+        "sha256": "970811f51729a49d74ef0563b2067381ff4ea625f8564576d40651316e983189",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          3,
+          3,
+          2
+        ]
+      }
+    }
+  ]
+}

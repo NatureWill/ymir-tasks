@@ -1,0 +1,60 @@
+{
+  "massKg": 0.164636,
+  "inertial": {
+    "comM": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "inertiaKgM2": [
+      7.61278e-05,
+      7.61278e-05,
+      7.61278e-05,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "friction": [
+    0.8,
+    0.005,
+    0.0001
+  ],
+  "color": "#c6df4a",
+  "finish": {"roughness": 0.88, "metallic": 0},
+  "credit": "tennis_ball of the HandsOn benchmark's t24_place_ball_in_bowl scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7)",
+  "linearDampingPerS": 0.12,
+  "angularDampingPerS": 0.8,
+  "angularSpeedLimitRadS": 0.523599,
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visual": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/lightwheel_ycb/tennis_ball/visuals/tennis_ball.obj",
+        "sha256": "3380efbea9088353197862081b85b35548b5ccd5ae5a59d3e09901cc15f6535f",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "texture": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/lightwheel_ycb/tennis_ball/visuals/T_tennis_ball_BC001.png",
+        "sha256": "1a26466619da3b6d4b8d8065e3ac6e00db10a3b52c145ef9ae51db56bdbdaf39",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "collides": false
+    },
+    {
+      "type": "sphere",
+      "posM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radiusM": 0.034,
+      "drawn": false
+    }
+  ]
+}

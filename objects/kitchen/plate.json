@@ -1,0 +1,40 @@
+{
+  "massKg": 1.27423,
+  "inertial": {
+    "comM": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "inertiaKgM2": [
+      0.00544478,
+      0.00544478,
+      0.0107672,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "friction": [
+    0.8,
+    0.005,
+    0.0001
+  ],
+  "color": "#db0a0f",
+  "finish": {"roughness": 0.14, "metallic": 0},
+  "credit": "plate of the HandsOn benchmark's t25_place_cup_on_plate scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7)",
+  "angularSpeedLimitRadS": 0.523599,
+  "geoms": [
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radiusM": 0.13,
+      "halfHeightM": 0.012,
+      "color": "#db0a0f"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "steps"
+  ],
+  "properties": {
+    "type": {
+      "const": "sequence@1"
+    },
+    "anytime": {
+      "$ref": "#/definitions/anytime"
+    },
+    "objects": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/definitions/name"
+      },
+      "description": "The objects the robot must leave released and at rest at the end. They default to every declared object that is not a marker."
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 16,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "object",
+              "joint"
+            ],
+            "anyOf": [
+              {
+                "required": [
+                  "min"
+                ]
+              },
+              {
+                "required": [
+                  "max"
+                ]
+              }
+            ],
+            "properties": {
+              "kind": {
+                "const": "joint"
+              },
+              "object": {
+                "$ref": "#/definitions/name"
+              },
+              "joint": {
+                "$ref": "#/definitions/name",
+                "description": "A joint of the object, as `sim inspect` lists them under the object's joints."
+              },
+              "min": {
+                "type": "number",
+                "description": "Lowest position, in radians for a hinge and meters for a slide. Omit it to leave the range open below."
+              },
+              "max": {
+                "type": "number",
+                "description": "Highest position, in the same units. Omit it to leave the range open above."
+              },
+              "keep": {
+                "type": "boolean",
+                "default": false,
+                "description": "Once reached, the joint must stay in the range to the end."
+              }
+            },
+            "description": "A joint of the object lies within min to max."
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "object",
+              "container"
+            ],
+            "properties": {
+              "kind": {
+                "const": "inside"
+              },
+              "object": {
+                "$ref": "#/definitions/name"
+              },
+              "container": {
+                "$ref": "#/definitions/name",
+                "description": "A declared object that the workcell lists with interiorM."
+              },
+              "keep": {
+                "type": "boolean",
+                "default": false,
+                "description": "Once reached, the object must stay inside to the end."
+              }
+            },
+            "description": "The object's center lies in the container's interior, the object is off the table and the robot does not touch it. A container that is not fixed must stand upright on the table."
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "object",
+              "container"
+            ],
+            "properties": {
+              "kind": {
+                "const": "off"
+              },
+              "object": {
+                "$ref": "#/definitions/name",
+                "description": "A declared object that is not fixed."
+              },
+              "container": {
+                "$ref": "#/definitions/name",
+                "description": "A declared object that the workcell lists with interiorM."
+              },
+              "keep": {
+                "type": "boolean",
+                "default": false,
+                "description": "Once reached, the object must stay off the container to the end."
+              }
+            },
+            "description": "The object touches no part of the container, as a lid taken off a pot, whether held or set down elsewhere."
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "object",
+              "container"
+            ],
+            "properties": {
+              "kind": {
+                "const": "on"
+              },
+              "object": {
+                "$ref": "#/definitions/name",
+                "description": "A declared object that is not fixed."
+              },
+              "container": {
+                "$ref": "#/definitions/name",
+                "description": "A declared object that the workcell lists with interiorM."
+              },
+              "toleranceM": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 0.1,
+                "default": 0.01,
+                "description": "How far the object's center may lie horizontally from the middle of the container's interior."
+              },
+              "maxShiftM": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 0.1,
+                "description": "The container must also stand upright on the table at its resting height, within this horizontal distance of where it started, as a loose pot that must not be pushed away. Without it, where the container stands is not checked."
+              },
+              "keep": {
+                "type": "boolean",
+                "default": false,
+                "description": "Once reached, the object must stay on the container, released and at rest, to the end."
+              }
+            },
+            "description": "The object rests on the container's opening, as a lid put back on a pot: it touches the container and not the table, the robot does not touch it, it moves slower than 10 mm/s and 0.1 rad/s, its vertical axis lies within about 5.7 degrees of the container's, its center lies within toleranceM horizontally of the middle of the container's interior, and its bottom lies no lower than 5 mm below the interior's top."
+          }
+        ]
+      },
+      "description": "The conditions to reach, in order."
+    }
+  },
+  "description": "The steps are reached in order. A step is reached once its condition has held for 0.1 s after the step before it was reached; a condition that holds before its turn counts for nothing. A step with keep must go on holding: if its condition fails for 0.1 s, it and every step after it are lost and must be reached again. The goal passes once every step is reached and the robot has touched none of the objects and all of them have rested for 0.1 s. Failures say where the run stands: joint_step_not_reached, inside_step_not_reached, off_step_not_reached or on_step_not_reached for the next step, step_undone when that step was reached and then lost, and sequence_done_but_held or sequence_done_but_moving after the last. The result reports stepsReached, the steps reached in order, mostStepsReached, the most reached at once, and completeTick, the tick the last step's stay began."
+}

@@ -1,0 +1,363 @@
+{
+  "massKg": 0.45,
+  "friction": [
+    0.7,
+    0.004,
+    0.0001
+  ],
+  "color": "#5a1c1e",
+  "credit": "WaterBottle by Microsoft from the Khronos glTF Sample Assets (github.com/KhronosGroup/glTF-Sample-Assets), turned from glTF Y-up to Z-up",
+  "geoms": [
+    {
+      "type": "mesh",
+      "quat": [
+        0.7071067811865476,
+        0.7071067811865476,
+        0,
+        0
+      ],
+      "visual": {
+        "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/WaterBottle/glTF-Binary/WaterBottle.glb",
+        "sha256": "b337e526fd6a162013c2984aeec163f5fbb4f717252724dfc3f3458bd51df94b",
+        "license": "CC0-1.0"
+      },
+      "collides": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        -0.1281
+      ],
+      "radiusM": 0.05347,
+      "halfHeightM": 0.0021,
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        0.0,
+        0.0,
+        -0.1293
+      ],
+      "halfSizeM": [
+        0.0371,
+        0.0371,
+        0.001
+      ],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        -0.11875
+      ],
+      "radiusM": 0.0543,
+      "halfHeightM": 0.00725,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        -0.08225
+      ],
+      "radiusM": 0.0499,
+      "halfHeightM": 0.02925,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        -0.0425
+      ],
+      "radiusM": 0.0543,
+      "halfHeightM": 0.0105,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.0044
+      ],
+      "radiusM": 0.05,
+      "halfHeightM": 0.0364,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.04955
+      ],
+      "radiusM": 0.04822,
+      "halfHeightM": 0.00875,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.0618
+      ],
+      "radiusM": 0.04468,
+      "halfHeightM": 0.0035,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.0678
+      ],
+      "radiusM": 0.04111,
+      "halfHeightM": 0.0025,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.0723
+      ],
+      "radiusM": 0.03755,
+      "halfHeightM": 0.002,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.07605
+      ],
+      "radiusM": 0.03414,
+      "halfHeightM": 0.00175,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.07955
+      ],
+      "radiusM": 0.03089,
+      "halfHeightM": 0.00175,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.08365
+      ],
+      "radiusM": 0.02746,
+      "halfHeightM": 0.00235,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.093
+      ],
+      "radiusM": 0.0257,
+      "halfHeightM": 0.007,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.09095
+      ],
+      "radiusM": 0.0287,
+      "halfHeightM": 0.00035,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.11175
+      ],
+      "radiusM": 0.0287,
+      "halfHeightM": 0.01175,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.12525
+      ],
+      "radiusM": 0.02713,
+      "halfHeightM": 0.00175,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.1275
+      ],
+      "radiusM": 0.02426,
+      "halfHeightM": 0.0005,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.12825
+      ],
+      "radiusM": 0.02219,
+      "halfHeightM": 0.00025,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.12875
+      ],
+      "radiusM": 0.02026,
+      "halfHeightM": 0.00025,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.12925
+      ],
+      "radiusM": 0.01715,
+      "halfHeightM": 0.00025,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.12975
+      ],
+      "radiusM": 0.01011,
+      "halfHeightM": 0.00025,
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0.0,
+        0.0,
+        0.13025
+      ],
+      "radiusM": 0.00295,
+      "halfHeightM": 0.00025,
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        0.03576,
+        -0.03576,
+        -0.082
+      ],
+      "halfSizeM": [
+        0.0025,
+        0.01681,
+        0.026
+      ],
+      "quat": [
+        0.9238795,
+        0,
+        0,
+        -0.3826834
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        -0.03576,
+        -0.03576,
+        -0.082
+      ],
+      "halfSizeM": [
+        0.0025,
+        0.01681,
+        0.026
+      ],
+      "quat": [
+        0.3826834,
+        0,
+        0,
+        -0.9238795
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        -0.03576,
+        0.03576,
+        -0.082
+      ],
+      "halfSizeM": [
+        0.0025,
+        0.01681,
+        0.026
+      ],
+      "quat": [
+        -0.3826834,
+        0,
+        0,
+        -0.9238795
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        0.03576,
+        0.03576,
+        -0.082
+      ],
+      "halfSizeM": [
+        0.0025,
+        0.01681,
+        0.026
+      ],
+      "quat": [
+        -0.9238795,
+        0,
+        0,
+        -0.3826834
+      ],
+      "drawn": false
+    }
+  ]
+}

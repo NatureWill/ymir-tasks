@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "dv-mech-open-door-box",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "door_box",
+        "positionM": [
+          0.66,
+          0.0,
+          0.59
+        ],
+        "jitterXYM": 0.015
+      }
+    ]
+  },
+  "prompt": "Open the front door of the gray cabinet box past 50 degrees: grasp the dark handle on the left edge of the door, pull it toward you and swing the door open, then let go.",
+  "success": {
+    "type": "joint@1",
+    "object": "door_box",
+    "joint": "door",
+    "min": 0.87,
+    "released": true
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 12000
+}

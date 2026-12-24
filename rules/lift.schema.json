@@ -1,0 +1,35 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type"
+  ],
+  "properties": {
+    "type": {
+      "const": "lift@1"
+    },
+    "anytime": {
+      "$ref": "#/definitions/anytime"
+    },
+    "object": {
+      "$ref": "#/definitions/name"
+    },
+    "minRiseM": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "default": 0.1
+    },
+    "bothHands": {
+      "type": "boolean",
+      "default": false,
+      "description": "Geoms of both hands touch the object throughout the hold. A carried object touched by one hand only fails as held_by_one_hand."
+    },
+    "maxTiltRad": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "exclusiveMaximum": 1.5707963267948966,
+      "description": "The object's vertical axis stays within this angle of the world vertical throughout the hold. A carried object tilted further fails as tilted_while_held, and the result reports peakTiltRad, the largest tilt while carried at height."
+    }
+  },
+  "description": "The robot holds the object at least minRiseM above the height at which it first rested on the table, clear of the table and of every other object, for the final 0.5 s. It defaults to the first declared object."
+}

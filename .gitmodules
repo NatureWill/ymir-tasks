@@ -1,0 +1,3 @@
+[submodule "ymir"]
+	path = ymir
+	url = ../Ymir.git

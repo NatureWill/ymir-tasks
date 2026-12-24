@@ -1,0 +1,26 @@
+{
+  "massKg": 0.007,
+  "friction": [0.1, 0.004, 0.0001],
+  "color": "#d4ecf7",
+  "credit": "IceCube006 from the NVIDIA PhysicalAI-Robotics-Manipulation-Objects-Kitchen-MJCF dataset (objects_lightwheel/ice_cube.zip), made by Lightwheel",
+  "geoms": [
+    { "type": "box", "halfSizeM": [0.01, 0.01, 0.01], "drawn": false },
+    {
+      "type": "mesh",
+      "collides": false,
+      "scale": 0.9090909,
+      "visual": {
+        "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-Manipulation-Objects-Kitchen-MJCF/resolve/420a04af939c34873e6839a586b70844baf28aab/objects_lightwheel/ice_cube.zip",
+        "member": "ice_cube/IceCube006/visual/IceCube006.obj",
+        "sha256": "93e348a74d3fed4674d454c0063232557c4c6edc2c68422cf7ee08a50b85984a",
+        "license": "CC-BY-4.0"
+      },
+      "texture": {
+        "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-Manipulation-Objects-Kitchen-MJCF/resolve/420a04af939c34873e6839a586b70844baf28aab/objects_lightwheel/ice_cube.zip",
+        "member": "ice_cube/IceCube006/visual/T_BC001.png",
+        "sha256": "a141311266d67f980c4c2f3616250e182ff3d761ddd0e9366029e3ef764ac438",
+        "license": "CC-BY-4.0"
+      }
+    }
+  ]
+}

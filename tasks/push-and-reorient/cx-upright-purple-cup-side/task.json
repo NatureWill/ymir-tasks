@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-upright-purple-cup-side",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "purple_cup",
+        "positionM": [
+          0.48,
+          0.08,
+          0.5369
+        ],
+        "yawRad": 0.25,
+        "rollRad": 1.5708,
+        "jitterXYM": 0.015,
+        "jitterYawRad": 0.25
+      }
+    ]
+  },
+  "prompt": "The purple plastic cup lies on its side on the table. Pick it up, turn it so that its top points up, stand it upright on its base on the table, and let go of it.",
+  "success": {
+    "type": "upright@1",
+    "object": "purple_cup",
+    "liftM": 0.025,
+    "toleranceRad": 0.45
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 10800
+}

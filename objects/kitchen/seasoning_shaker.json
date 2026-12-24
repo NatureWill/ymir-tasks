@@ -1,0 +1,17 @@
+{
+  "massKg": 0.12,
+  "friction": [0.8, 0.004, 0.0001],
+  "color": "#c4c8cd",
+  "geoms": [
+    {"type": "cylinder", "posM": [0, 0, -0.0105], "radiusM": 0.0225, "halfHeightM": 0.0345},
+    {"type": "cylinder", "posM": [0, 0, 0.0335], "radiusM": 0.0232, "halfHeightM": 0.0095, "color": "#7f858c"},
+    {"type": "cylinder", "posM": [0, 0, 0.044], "radiusM": 0.019, "halfHeightM": 0.001, "color": "#7f858c"},
+    {"type": "cylinder", "posM": [0, 0, 0.0451], "radiusM": 0.0013, "halfHeightM": 0.0002, "color": "#1f2225", "collides": false},
+    {"type": "cylinder", "posM": [0.0085, 0, 0.0451], "radiusM": 0.0013, "halfHeightM": 0.0002, "color": "#1f2225", "collides": false},
+    {"type": "cylinder", "posM": [0.00425, 0.007361, 0.0451], "radiusM": 0.0013, "halfHeightM": 0.0002, "color": "#1f2225", "collides": false},
+    {"type": "cylinder", "posM": [-0.00425, 0.007361, 0.0451], "radiusM": 0.0013, "halfHeightM": 0.0002, "color": "#1f2225", "collides": false},
+    {"type": "cylinder", "posM": [-0.0085, 0, 0.0451], "radiusM": 0.0013, "halfHeightM": 0.0002, "color": "#1f2225", "collides": false},
+    {"type": "cylinder", "posM": [-0.00425, -0.007361, 0.0451], "radiusM": 0.0013, "halfHeightM": 0.0002, "color": "#1f2225", "collides": false},
+    {"type": "cylinder", "posM": [0.00425, -0.007361, 0.0451], "radiusM": 0.0013, "halfHeightM": 0.0002, "color": "#1f2225", "collides": false}
+  ]
+}

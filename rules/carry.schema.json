@@ -1,0 +1,49 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "target"
+  ],
+  "properties": {
+    "type": {
+      "const": "carry@1"
+    },
+    "anytime": {
+      "$ref": "#/definitions/anytime"
+    },
+    "object": {
+      "$ref": "#/definitions/name"
+    },
+    "target": {
+      "$ref": "#/definitions/name",
+      "description": "A fixed marker the task places, where the object is set down."
+    },
+    "toleranceM": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "default": 0.02,
+      "description": "How far the object's planar position may end from the marker's. Beyond it the goal fails as out_of_position."
+    },
+    "toleranceRad": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "default": 0.15,
+      "description": "How far the object's heading may end from the marker's, counted to the nearest half turn, as for a pot with a handle on either side. Beyond it the goal fails as wrong_orientation."
+    },
+    "minRiseM": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "default": 0.03,
+      "description": "How far above its resting height both hands lift the object for a carry to count. Without such a lift the goal fails as never_lifted."
+    },
+    "maxTiltRad": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "exclusiveMaximum": 1.5707963267948966,
+      "default": 0.2617993877991494,
+      "description": "The object's vertical axis stays within this angle of the world vertical whenever it is off the table. Tilted further it fails as tilted_while_carried."
+    }
+  },
+  "description": "Both hands lift the object off the table, carry it level and set it down on the target marker. At the horizon it rests upright on the table for 0.1 s without robot contact, within toleranceM and toleranceRad of the marker. Whenever it is off the table it stays within maxTiltRad of upright and never hangs from one hand or from none for 0.05 s (carried_by_one_hand, dropped). After the last carry that rose minRiseM with both hands set it down, it moves at most 10 mm on the table (slid_after_set_down), so an object pushed onto the marker does not pass. Contact counts by hand from the l_ and r_ prefixes of the robot geoms. It defaults to the first declared object that is not a marker."
+}

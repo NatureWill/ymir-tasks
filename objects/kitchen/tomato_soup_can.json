@@ -1,0 +1,26 @@
+{
+  "massKg": 0.349,
+  "friction": [0.7, 0.004, 0.0001],
+  "color": "#cacbc6",
+  "finish": {"roughness": 0.26, "metallic": 0.22},
+  "credit": "005_tomato_soup_can from the YCB Object and Model Set (Calli et al., ycbbenchmarks.com), as post-processed for habitat-sim in the Hugging Face dataset ai-habitat/ycb",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [0.0092, -0.0841, -0.051],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/005_tomato_soup_can/google_16k/textured.glb.orig",
+        "sha256": "f77b023d25a4ae5163ad27c10bd9e69b31f3bcf8fc406a286e5cce20c2857cfc",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          1,
+          1,
+          [0.0995]
+        ],
+        "sectors": 12
+      }
+    }
+  ]
+}

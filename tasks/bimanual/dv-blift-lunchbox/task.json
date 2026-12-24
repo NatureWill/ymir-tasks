@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "dv-blift-lunchbox",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "ho_lunchbox",
+        "positionM": [
+          0.47,
+          0.0,
+          0.5005
+        ],
+        "jitterXYM": 0.015,
+        "jitterYawRad": 0.1
+      }
+    ]
+  },
+  "prompt": "Grasp the light blue rectangular lunchbox with both hands, one hand on each side, lift it straight up at least eight centimeters off the table, and hold it steady in the air.",
+  "success": {
+    "type": "lift@1",
+    "object": "ho_lunchbox",
+    "minRiseM": 0.08,
+    "bothHands": true,
+    "maxTiltRad": 0.45
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 10000
+}

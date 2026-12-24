@@ -1,0 +1,281 @@
+{
+  "massKg": 0.6,
+  "friction": [0.7, 0.004, 0.0001],
+  "color": "#e8731c",
+  "credit": "handTool_hammer_rubberMallet_a01, a rubber mallet with a black head and an orange handle, from nvidia/simready-assets on Hugging Face (NVIDIA SimReady), CC-BY-4.0, drawn from its USD meshes and albedo textures",
+  "geoms": [
+    {
+      "type": "cylinder",
+      "posM": [-0.169, 0.05515, 0.0355],
+      "radiusM": 0.0326,
+      "halfHeightM": 0.01015,
+      "quat": [0.7071068, -0.7071068, 0, 0],
+      "drawn": false,
+      "affordance": "head"
+    },
+    {
+      "type": "cylinder",
+      "posM": [-0.169, -0.05515, 0.0355],
+      "radiusM": 0.0326,
+      "halfHeightM": 0.01015,
+      "quat": [0.7071068, -0.7071068, 0, 0],
+      "drawn": false,
+      "affordance": "head"
+    },
+    {
+      "type": "cylinder",
+      "posM": [-0.0565, -0.004, 0.0355],
+      "radiusM": 0.00933,
+      "halfHeightM": 0.0765,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false,
+      "affordance": "handle"
+    },
+    {
+      "type": "cylinder",
+      "posM": [-0.0565, 0.004, 0.0355],
+      "radiusM": 0.00933,
+      "halfHeightM": 0.0765,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false,
+      "affordance": "handle"
+    },
+    {
+      "type": "mesh",
+      "collides": false,
+      "visual": {
+        "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/handTool_hammer_rubberMallet_a01/simready_usd/sm_handTool_hammer_rubberMallet_a01_01.usd",
+        "sha256": "a35528eb727dd0c057fac5f0ed59187679de5597723956f286e75083a3e91da6",
+        "license": "CC-BY-4.0"
+      },
+      "layers": [
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/handTool_hammer_rubberMallet_a01/simready_usd/payloads/MuJoCo/disabled.usda",
+          "sha256": "863fbda8985040941ae41364fdaf313faef3bae8c4205d5f962fee140ca11774",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/handTool_hammer_rubberMallet_a01/simready_usd/payloads/Newton/disabled.usda",
+          "sha256": "863fbda8985040941ae41364fdaf313faef3bae8c4205d5f962fee140ca11774",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/handTool_hammer_rubberMallet_a01/simready_usd/payloads/PhysX/enabled.usda",
+          "sha256": "334ff4224c51e2dd857f9af73568df9f92c8fe8c1648145ce855b158b82e1892",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/handTool_hammer_rubberMallet_a01/simready_usd/payloads/Physics/physics.usda",
+          "sha256": "7171fd1c38a428e8b24da9b47885699293d006c06b3d042c48ce74283b907585",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/handTool_hammer_rubberMallet_a01/simready_usd/payloads/base.usda",
+          "sha256": "9556ab172110807826bd41f8fe456000589901cb39f5bd9723f918ebb23733ff",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/handTool_hammer_rubberMallet_a01/simready_usd/payloads/geometries.usd",
+          "sha256": "f61ed8d3a0d694a892b69fe151a1e77f204595342991d0987549836f05a45b1e",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/handTool_hammer_rubberMallet_a01/simready_usd/payloads/instances.usda",
+          "sha256": "39839bbbbe27d8d0350187124505e6160750d2d959fbf4ab704fa218fa53ad54",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/handTool_hammer_rubberMallet_a01/simready_usd/payloads/instances_physx.usda",
+          "sha256": "041be3c369821779d0eee8a8d874881e26464993a74101d8ddaef1846bede3d6",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/handTool_hammer_rubberMallet_a01/simready_usd/payloads/materials.usda",
+          "sha256": "2770808cedd280cecdfaad8e74f801688e98698890a60153ea6e401a7893e40b",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "textures": [
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/handTool_hammer_rubberMallet_a01/simready_usd/Textures/t_plastic_orange_a01_tile_alb.png",
+          "sha256": "a6b6498c469c29954efabed9ef37689307f7cc8cb03ff8bc313d18a6fa38b0fe",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/handTool_hammer_rubberMallet_a01/simready_usd/Textures/t_rubber_new_a01_tile_alb.png",
+          "sha256": "3ec67f9e1bf23eb38226c4722daaf691d0e4fef9313551cb27b1f2a1b6df5880",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "triangles": 12000
+    },
+    {
+      "type": "cylinder",
+      "posM": [-0.169, -0.0335, 0.0355],
+      "radiusM": 0.034,
+      "halfHeightM": 0.0115,
+      "quat": [0.7071068, -0.7071068, 0, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [-0.169, 0.0, 0.0355],
+      "radiusM": 0.0352,
+      "halfHeightM": 0.022,
+      "quat": [0.7071068, -0.7071068, 0, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [-0.169, 0.0335, 0.0355],
+      "radiusM": 0.034,
+      "halfHeightM": 0.0115,
+      "quat": [0.7071068, -0.7071068, 0, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.03, -0.0033, 0.0355],
+      "radiusM": 0.01085,
+      "halfHeightM": 0.01,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.03, 0.0033, 0.0355],
+      "radiusM": 0.01085,
+      "halfHeightM": 0.01,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.05, -0.0029, 0.0355],
+      "radiusM": 0.01183,
+      "halfHeightM": 0.01,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.05, 0.0029, 0.0355],
+      "radiusM": 0.01183,
+      "halfHeightM": 0.01,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.0775, -0.0033, 0.0355],
+      "radiusM": 0.01215,
+      "halfHeightM": 0.0175,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.0775, 0.0033, 0.0355],
+      "radiusM": 0.01215,
+      "halfHeightM": 0.0175,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.105, -0.0044, 0.0355],
+      "radiusM": 0.01202,
+      "halfHeightM": 0.01,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.105, 0.0044, 0.0355],
+      "radiusM": 0.01202,
+      "halfHeightM": 0.01,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.125, -0.0054, 0.0355],
+      "radiusM": 0.01183,
+      "halfHeightM": 0.01,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.125, 0.0054, 0.0355],
+      "radiusM": 0.01183,
+      "halfHeightM": 0.01,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.1425, -0.0059, 0.0355],
+      "radiusM": 0.01213,
+      "halfHeightM": 0.0075,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.1425, 0.0059, 0.0355],
+      "radiusM": 0.01213,
+      "halfHeightM": 0.0075,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.1575, -0.0056, 0.0355],
+      "radiusM": 0.01337,
+      "halfHeightM": 0.0075,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.1575, 0.0056, 0.0355],
+      "radiusM": 0.01337,
+      "halfHeightM": 0.0075,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.1725, -0.006, 0.0355],
+      "radiusM": 0.0164,
+      "halfHeightM": 0.0075,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.1725, 0.006, 0.0355],
+      "radiusM": 0.0164,
+      "halfHeightM": 0.0075,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.1845, -0.0052, 0.0355],
+      "radiusM": 0.0174,
+      "halfHeightM": 0.0045,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    },
+    {
+      "type": "cylinder",
+      "posM": [0.1845, 0.0052, 0.0355],
+      "radiusM": 0.0174,
+      "halfHeightM": 0.0045,
+      "quat": [0.7071068, 0, 0.7071068, 0],
+      "drawn": false
+    }
+  ]
+}

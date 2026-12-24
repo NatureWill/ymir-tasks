@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "objects",
+    "container"
+  ],
+  "properties": {
+    "type": {
+      "const": "fifo@1"
+    },
+    "anytime": {
+      "$ref": "#/definitions/anytime"
+    },
+    "objects": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/definitions/name"
+      }
+    },
+    "container": {
+      "$ref": "#/definitions/name"
+    }
+  },
+  "description": "First in, first out. Every object goes into the container, in any order, and then every one comes out again in the order they went in and rests on the table outside it. An object has gone in once its center has stayed in the container's interior, off the table and untouched by the robot, for 0.1 s, and has come out once it has stayed on the table outside the interior, untouched, for 0.1 s. The order is that of the entries at the last tick all the objects were in. Throughout, the container stands upright on the table within 20 mm of where it first stood. At the end the robot touches nothing and everything has rested for 0.1 s. The container is a declared object that the workcell lists with interiorM, and not one of the objects. The result reports enteredCount, the most objects in at once, removedCount and removedInOrder, the removals since the container was full and how many of them follow the order, and filledTick, when the container first held them all."
+}

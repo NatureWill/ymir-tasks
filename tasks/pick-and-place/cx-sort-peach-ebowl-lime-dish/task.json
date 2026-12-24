@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-sort-peach-ebowl-lime-dish",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "enamel_bowl",
+        "positionM": [
+          0.6,
+          0.21,
+          0.49965
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "pink_dish",
+        "positionM": [
+          0.6,
+          -0.21,
+          0.5005
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "peach",
+        "positionM": [
+          0.43,
+          0.08,
+          0.53345
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      },
+      {
+        "name": "lime",
+        "positionM": [
+          0.43,
+          -0.08,
+          0.5252
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      }
+    ]
+  },
+  "prompt": "Sort the two items into separate containers: first pick up the pink and yellow peach and put it into the red enamel bowl on the left; then pick up the small green lime and put it into the pink dish on the right. Release both hands and leave both items inside.",
+  "success": {
+    "type": "sequence@1",
+    "steps": [
+      {
+        "kind": "inside",
+        "object": "peach",
+        "container": "enamel_bowl",
+        "keep": true
+      },
+      {
+        "kind": "inside",
+        "object": "lime",
+        "container": "pink_dish",
+        "keep": true
+      }
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 14400
+}

@@ -1,0 +1,86 @@
+{
+  "massKg": 0.25,
+  "friction": [
+    0.7,
+    0.004,
+    0.0001
+  ],
+  "color": "#a8262b",
+  "finish": {"roughness": 0.14, "metallic": 0},
+  "credit": "dishware_bowl_a01, a red enamelled metal bowl 163 mm across, from nvidia/simready-assets on Hugging Face (NVIDIA SimReady), CC-BY-4.0, drawn from its USD meshes and albedo textures",
+  "interiorM": [
+    [
+      -0.045,
+      -0.045,
+      0.0045
+    ],
+    [
+      0.045,
+      0.045,
+      0.049
+    ]
+  ],
+  "geoms": [
+    {
+      "type": "mesh",
+      "collision": {
+        "cells": [
+          1,
+          1,
+          [
+            0.0035,
+            0.017,
+            0.032,
+            0.049
+          ]
+        ],
+        "sectors": 15,
+        "throughM": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual": {
+        "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/dishware_bowl_a01/simready_usd/sm_dishware_bowl_a01_01.usda",
+        "sha256": "c7902c19f907d880d106725bfeacda605c589e8eb58c73e3e86e98ee8db75eb7",
+        "license": "CC-BY-4.0"
+      },
+      "layers": [
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/dishware_bowl_a01/simready_usd/payloads/Physics/physics.usda",
+          "sha256": "34e790b952f2465e061fa359b71bdfb77a15a1860c075425cdae9a36fed56583",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/dishware_bowl_a01/simready_usd/payloads/base.usda",
+          "sha256": "533cc7506a359db4a62bba33a1a9d4e86a8029933d601d470c7e4770d4e51a37",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/dishware_bowl_a01/simready_usd/payloads/geometries.usd",
+          "sha256": "0a0ff684ec7d931d9231af24e2ddc446f326e6c13a8064c6a73b8919e83dac83",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/dishware_bowl_a01/simready_usd/payloads/instances.usda",
+          "sha256": "d9cee7c1c665710d224223f92b0fc25f439fdbf8c1bdf7f6249c4b9e7714bdc0",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/dishware_bowl_a01/simready_usd/payloads/materials.usda",
+          "sha256": "3651e07a3bffbd1a7feae66779568aa691dd92566ab16c4fcf605c9f11513632",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "textures": [
+        {
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/dishware_bowl_a01/simready_usd/Textures/t_dishware_bowl_a01_alb.png",
+          "sha256": "0ba318934b8aedbfcbc8b1a93ac92a608a039c7e555ec91197a1aac3eef42070",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "triangles": 4000
+    }
+  ]
+}

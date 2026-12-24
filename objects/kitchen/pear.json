@@ -1,0 +1,30 @@
+{
+  "massKg": 0.187,
+  "friction": [0.7, 0.004, 0.0001],
+  "color": "#c9b03a",
+  "finish": {"roughness": 0.28, "metallic": 0},
+  "credit": "food_produce_pear_a01, a yellow pear lying on its side, from nvidia/simready-assets on Hugging Face (NVIDIA SimReady), CC-BY-4.0, drawn from its USD meshes and albedo textures",
+  "geoms": [
+    {"type": "box", "posM": [-0.002, 0.0185, 0.000599], "halfSizeM": [0.004, 0.0035, 0.0005], "drawn": false},
+    {
+      "type": "mesh",
+      "collision": {"cells": [1, 8, 1]},
+      "visual": {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_pear_a01/simready_usd/sm_food_produce_pear_a01_01.usd", "sha256": "3825255bf2c2a9fea967f1f45e5d7798936bbbdb35648eb61ef9bbba095a7a83", "license": "CC-BY-4.0"},
+      "layers": [
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_pear_a01/simready_usd/payloads/MuJoCo/disabled.usda", "sha256": "d314a0b15e64aa14999bf9183236d0fb7b6cfa0b837a821880d9a5dc652cd5ce", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_pear_a01/simready_usd/payloads/Newton/disabled.usda", "sha256": "d314a0b15e64aa14999bf9183236d0fb7b6cfa0b837a821880d9a5dc652cd5ce", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_pear_a01/simready_usd/payloads/PhysX/enabled.usda", "sha256": "1c55bcc112bf6569e2404f67d046e6d97689ff9c7ae7bc968289c21e6181df0b", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_pear_a01/simready_usd/payloads/Physics/physics.usda", "sha256": "d2df7c76155cda7f6039e50b055dfb906e75e5c08a071ed3f6ad44d12186a1fb", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_pear_a01/simready_usd/payloads/base.usda", "sha256": "021e92d02028024a3afcd9def97bb7612bb585a886590d99cf85e26fe1642d75", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_pear_a01/simready_usd/payloads/geometries.usd", "sha256": "ad4c9c78039592ca7002e29c1a9cc838e718da659e6deeaa9bce9a366761b646", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_pear_a01/simready_usd/payloads/instances.usda", "sha256": "e46166ffab7590512764e352362f52a43e434c03f70504a273c19d6a68fc9a24", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_pear_a01/simready_usd/payloads/instances_physx.usda", "sha256": "fe3a47ae3119b1935960da29e02ca20d363a193fffcea5b4fe5f5d4052a7efc7", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_pear_a01/simready_usd/payloads/materials.usda", "sha256": "a3321e619b839e2b230106bee675bcee61f9466a86ebe16bc06fd353f56c6953", "license": "CC-BY-4.0"}
+      ],
+      "textures": [
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_pear_a01/simready_usd/Textures/t_pear_yellow_a01_alb.png", "sha256": "e852d08bb0bce5c50113f00e77bd7bf64a4b89f58f750343ca0c4ed0aa081cc0", "license": "CC-BY-4.0"}
+      ],
+      "triangles": 3000
+    }
+  ]
+}

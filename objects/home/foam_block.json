@@ -1,0 +1,9 @@
+{
+  "massKg": 0.02,
+  "friction": [1.0, 0.004, 0.0001],
+  "color": "#f2d24b",
+  "finish": {"roughness": 0.88, "metallic": 0},
+  "geoms": [
+    {"type": "box", "posM": [0, 0, 0], "halfSizeM": [0.02, 0.02, 0.02]}
+  ]
+}

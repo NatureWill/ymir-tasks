@@ -1,0 +1,34 @@
+{
+  "massKg": 0.07,
+  "friction": [0.7, 0.004, 0.0001],
+  "color": "#4f7a2a",
+  "finish": {"roughness": 0.28, "metallic": 0},
+  "credit": "food_produce_lime_a01, a green lime lying on its side, from nvidia/simready-assets on Hugging Face (NVIDIA SimReady), CC-BY-4.0, drawn from its USD meshes and albedo textures at 80% of its size",
+  "geoms": [
+    {"type": "sphere", "posM": [0.000381, -0.003599, 0.0005], "radiusM": 0.024199, "drawn": false},
+    {"type": "sphere", "posM": [-0.000725, 0.003942, 0.000158], "radiusM": 0.023856, "drawn": false},
+    {"type": "box", "posM": [-0.000741, 0.000331, -0.023699], "halfSizeM": [0.013, 0.01, 0.001], "drawn": false},
+    {
+      "type": "mesh",
+      "posM": [-0.000293, -0.000769, -0.024705],
+      "collides": false,
+      "scale": 0.8,
+      "visual": {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_lime_a01/simready_usd/sm_food_produce_lime_a01_01.usd", "sha256": "fb991d2b950dd9cb7f72d3e4e4cd6dd0139f486d6316075f83cd040d08a31f8b", "license": "CC-BY-4.0"},
+      "layers": [
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_lime_a01/simready_usd/payloads/MuJoCo/disabled.usda", "sha256": "b4198d6166b9ba4ced19d2499edd6f09c09e19ef651a38a4d3832f00971d645b", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_lime_a01/simready_usd/payloads/Newton/disabled.usda", "sha256": "b4198d6166b9ba4ced19d2499edd6f09c09e19ef651a38a4d3832f00971d645b", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_lime_a01/simready_usd/payloads/PhysX/enabled.usda", "sha256": "d945b39706c82a67ea4cdf60f9e6c8bdcd81f28de175af9f7b137a9ef72a41a8", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_lime_a01/simready_usd/payloads/Physics/physics.usda", "sha256": "80aa5fb3ffa6e93e4ef8d3ac425aaef2cabf1519d4b338240bd4b979912f41d9", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_lime_a01/simready_usd/payloads/base.usda", "sha256": "5b6d3c667378fda19e985a45e8de361974acc63213d475815296df6d3d2a486d", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_lime_a01/simready_usd/payloads/geometries.usd", "sha256": "bf46d50ff3d499a7672c8188cd340128366610f79f3f7f6802e836000b94d372", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_lime_a01/simready_usd/payloads/instances.usda", "sha256": "f4b104ca8e24d3c838d960151ae13c8c4f6e5b6bd8373c64159cadb151a71cf5", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_lime_a01/simready_usd/payloads/instances_physx.usda", "sha256": "b12d03ccd3cf50553ef84b2b3f51705d6c27c817d49759acaebc61944b87fb96", "license": "CC-BY-4.0"},
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_lime_a01/simready_usd/payloads/materials.usda", "sha256": "23483e471a9fe064ebcde463291c932dd456a634a00e97dff7d592548e8aea38", "license": "CC-BY-4.0"}
+      ],
+      "textures": [
+        {"url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_lime_a01/simready_usd/Textures/t_lime_green_a01_alb.png", "sha256": "79b85b9a45ee40908155d798e76e06990d7c3ea14ca99ef7f0bf87e2fc4cfcf7", "license": "CC-BY-4.0"}
+      ],
+      "triangles": 3000
+    }
+  ]
+}

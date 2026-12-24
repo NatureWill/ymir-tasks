@@ -1,0 +1,32 @@
+{
+  "massKg": 0.17,
+  "friction": [
+    0.65,
+    0.005,
+    0.0002
+  ],
+  "color": "#2f6ca3",
+  "credit": "007_tuna_fish_can from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.02603,
+        0.02212,
+        0.00319
+      ],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/007_tuna_fish_can/google_16k/textured.glb.orig",
+        "sha256": "2f73175d1d67e1c677fb94a0c702a984f956cea88279ed96e77a99fcfadaf4f5",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          3,
+          3,
+          1
+        ]
+      }
+    }
+  ]
+}

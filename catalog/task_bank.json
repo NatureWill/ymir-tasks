@@ -1,0 +1,4286 @@
+{
+  "version": 1,
+  "id": "curated-50",
+  "bankId": "curated-50",
+  "nameZh": "精选 50 题灵巧操作评测集 (50)",
+  "nameEn": "Curated 50 Dexterous Manipulation Benchmark (50)",
+  "shortZh": "精选 50 题",
+  "shortEn": "Curated 50",
+  "generatedAt": "2026-12-23T18:35:40+08:00",
+  "descriptionZh": "精选的 50 道高多样性灵巧操作评测任务（覆盖 12 类技能组 / 10 种判定规则，通过 Natura-1 验证），配套 73 个开源可自由摆放场景资产。",
+  "descriptionEn": "50 curated diverse dexterous manipulation tasks (validated with Natura-1) covering 12 skill groups, 10 Ymir rules, and 73 open-source placeable logical assets.",
+  "categories": [
+    {
+      "id": "01_bimanual_lift_carry",
+      "zh": "双臂端举与搬运",
+      "en": "Bimanual Lift & Carry"
+    },
+    {
+      "id": "02_chained_controls",
+      "zh": "两步联动操作",
+      "en": "Chained Controls"
+    },
+    {
+      "id": "03_cook_cover_lid",
+      "zh": "厨具开盖与电磁炉烹饪",
+      "en": "Cook & Lid Workflows"
+    },
+    {
+      "id": "04_tool_and_pour",
+      "zh": "工具使用与颗粒倾倒",
+      "en": "Tool Use & Pouring"
+    },
+    {
+      "id": "05_bimanual_handover",
+      "zh": "双臂空中交接",
+      "en": "Bimanual Handover"
+    },
+    {
+      "id": "06_reorient_upright",
+      "zh": "翻转扶正与姿态重排",
+      "en": "Reorient & Upright"
+    },
+    {
+      "id": "07_single_articulated",
+      "zh": "单步铰接机构操作",
+      "en": "Articulated Controls"
+    },
+    {
+      "id": "08_precision_stack",
+      "zh": "精准堆叠与叠塔",
+      "en": "Precision Stacking & Towers"
+    },
+    {
+      "id": "09_plate_service",
+      "zh": "红盘精准摆盘",
+      "en": "Plate Placement Service"
+    },
+    {
+      "id": "10_dual_container_sort",
+      "zh": "双容器分拣",
+      "en": "Dual-Container Sorting"
+    },
+    {
+      "id": "11_dual_mat_zone",
+      "zh": "绿棕双垫禁放分拣",
+      "en": "Dual-Mat Zone Sorting"
+    },
+    {
+      "id": "12_clutter_tidy_fifo",
+      "zh": "杂乱挑拣 / 整理 / 单手拾起 / FIFO",
+      "en": "Clutter Pick, Tidy & FIFO"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "dv-blift-lunchbox",
+      "rank": 1,
+      "code": "T01",
+      "category": "01_bimanual_lift_carry",
+      "categoryZh": "双臂端举与搬运",
+      "categoryEn": "Bimanual Lift & Carry",
+      "titleZh": "双臂抬起浅蓝饭盒并悬停",
+      "titleEn": "Two-Hand Lift Light-Blue Lunchbox",
+      "ruleType": "lift@1",
+      "assets": [
+        "ho_lunchbox"
+      ],
+      "rawObjects": [
+        "ho_lunchbox"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "dv-blift-lunchbox",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "ho_lunchbox",
+              "positionM": [
+                0.47,
+                0.0,
+                0.5005
+              ],
+              "jitterXYM": 0.015,
+              "jitterYawRad": 0.1
+            }
+          ]
+        },
+        "prompt": "Grasp the light blue rectangular lunchbox with both hands, one hand on each side, lift it straight up at least eight centimeters off the table, and hold it steady in the air.",
+        "success": {
+          "type": "lift@1",
+          "object": "ho_lunchbox",
+          "minRiseM": 0.08,
+          "bothHands": true,
+          "maxTiltRad": 0.45
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 10000
+      }
+    },
+    {
+      "id": "dv-blift-coffee-can",
+      "rank": 2,
+      "code": "T07",
+      "category": "01_bimanual_lift_carry",
+      "categoryZh": "双臂端举与搬运",
+      "categoryEn": "Bimanual Lift & Carry",
+      "titleZh": "双臂抬起蓝色咖啡大罐并悬停",
+      "titleEn": "Two-Hand Lift Blue Coffee Can",
+      "ruleType": "lift@1",
+      "assets": [
+        "ycb_coffee_can"
+      ],
+      "rawObjects": [
+        "ycb_coffee_can"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "dv-blift-coffee-can",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "ycb_coffee_can",
+              "positionM": [
+                0.47,
+                0.0,
+                0.5005
+              ],
+              "jitterXYM": 0.015,
+              "jitterYawRad": 0.1
+            }
+          ]
+        },
+        "prompt": "Grasp the blue cylindrical coffee can with both hands, one hand on each side, lift it straight up at least eight centimeters off the table, and hold it steady in the air.",
+        "success": {
+          "type": "lift@1",
+          "object": "ycb_coffee_can",
+          "minRiseM": 0.08,
+          "bothHands": true,
+          "maxTiltRad": 0.45
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 10000
+      }
+    },
+    {
+      "id": "cx-bimanual-lift-silver-skillet",
+      "rank": 3,
+      "code": "T09",
+      "category": "01_bimanual_lift_carry",
+      "categoryZh": "双臂端举与搬运",
+      "categoryEn": "Bimanual Lift & Carry",
+      "titleZh": "双臂抬起银色平底煎锅",
+      "titleEn": "Two-Hand Lift Silver Skillet",
+      "ruleType": "lift@1",
+      "assets": [
+        "ycb_skillet"
+      ],
+      "rawObjects": [
+        "ycb_skillet"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-bimanual-lift-silver-skillet",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "ycb_skillet",
+              "positionM": [
+                0.49,
+                0.0,
+                0.50001
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.15
+            }
+          ]
+        },
+        "prompt": "Lift the silver skillet with a black handle off the table with both hands, one hand on each side, raise it at least eight centimeters above the table, and hold it steady in the air.",
+        "success": {
+          "type": "lift@1",
+          "object": "ycb_skillet",
+          "bothHands": true,
+          "minRiseM": 0.08,
+          "anytime": true
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 9600
+      }
+    },
+    {
+      "id": "dv-bcarry-wooden-box-to-pad",
+      "rank": 4,
+      "code": "T10",
+      "category": "01_bimanual_lift_carry",
+      "categoryZh": "双臂端举与搬运",
+      "categoryEn": "Bimanual Lift & Carry",
+      "titleZh": "双臂端木箱平稳放至隔热垫",
+      "titleEn": "Two-Hand Carry Wooden Box onto Pot Pad",
+      "ruleType": "carry@1",
+      "assets": [
+        "pot_pad",
+        "wooden_box"
+      ],
+      "rawObjects": [
+        "pot_pad",
+        "wooden_box"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "dv-bcarry-wooden-box-to-pad",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "wooden_box",
+              "positionM": [
+                0.41,
+                0.0,
+                0.5355
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.06
+            },
+            {
+              "name": "pot_pad",
+              "positionM": [
+                0.59,
+                0.0,
+                0.5005
+              ]
+            }
+          ]
+        },
+        "prompt": "Pick up the wooden storage box with both hands, lift it at least three centimeters off the table, carry it forward level to the gray pad, set it down cleanly on the pad, and let go.",
+        "success": {
+          "type": "carry@1",
+          "object": "wooden_box",
+          "target": "pot_pad",
+          "toleranceM": 0.06,
+          "toleranceRad": 0.6,
+          "minRiseM": 0.03,
+          "maxTiltRad": 0.35
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 13000
+      }
+    },
+    {
+      "id": "dv-blift-cracker-box",
+      "rank": 5,
+      "code": "T11",
+      "category": "01_bimanual_lift_carry",
+      "categoryZh": "双臂端举与搬运",
+      "categoryEn": "Bimanual Lift & Carry",
+      "titleZh": "双臂抬起红色饼干大盒并悬停",
+      "titleEn": "Two-Hand Lift Red Cracker Box",
+      "ruleType": "lift@1",
+      "assets": [
+        "ycb_cracker_box"
+      ],
+      "rawObjects": [
+        "ycb_cracker_box"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "dv-blift-cracker-box",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "ycb_cracker_box",
+              "positionM": [
+                0.47,
+                0.0,
+                0.5005
+              ],
+              "jitterXYM": 0.015,
+              "jitterYawRad": 0.1
+            }
+          ]
+        },
+        "prompt": "Grasp the tall red cracker box with both hands, one hand on each side, lift it straight up at least eight centimeters off the table, and hold it steady in the air.",
+        "success": {
+          "type": "lift@1",
+          "object": "ycb_cracker_box",
+          "minRiseM": 0.08,
+          "bothHands": true,
+          "maxTiltRad": 0.45
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 10000
+      }
+    },
+    {
+      "id": "cx-bimanual-lift-dustbin",
+      "rank": 6,
+      "code": "T34",
+      "category": "01_bimanual_lift_carry",
+      "categoryZh": "双臂端举与搬运",
+      "categoryEn": "Bimanual Lift & Carry",
+      "titleZh": "双臂抬起圆柱垃圾桶",
+      "titleEn": "Two-Hand Lift Dustbin",
+      "ruleType": "lift@1",
+      "assets": [
+        "dustbin"
+      ],
+      "rawObjects": [
+        "dustbin"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-bimanual-lift-dustbin",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "dustbin",
+              "positionM": [
+                0.49,
+                0.0,
+                0.5905
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.15
+            }
+          ]
+        },
+        "prompt": "Lift the green dustbin off the table with both hands, one hand on each side, raise it at least eight centimeters above the table, and hold it steady in the air.",
+        "success": {
+          "type": "lift@1",
+          "object": "dustbin",
+          "bothHands": true,
+          "minRiseM": 0.08,
+          "anytime": true
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 9600
+      }
+    },
+    {
+      "id": "dv-chain-button-then-hob-start",
+      "rank": 7,
+      "code": "T02",
+      "category": "02_chained_controls",
+      "categoryZh": "两步联动操作",
+      "categoryEn": "Chained Controls",
+      "titleZh": "两步联动：先按桌面按钮再开电磁炉",
+      "titleEn": "2-Step Chain: Press Push Button then Start Hob",
+      "ruleType": "sequence@1",
+      "assets": [
+        "hob_pot",
+        "push_button"
+      ],
+      "rawObjects": [
+        "hob_pot",
+        "push_button"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "dv-chain-button-then-hob-start",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "push_button",
+              "positionM": [
+                0.47,
+                0.22,
+                0.52
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.05
+            },
+            {
+              "name": "hob_pot",
+              "positionM": [
+                0.56,
+                -0.08,
+                0.5
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.05
+            }
+          ]
+        },
+        "prompt": "Operate the kitchen control sequence: first press the red button on top of the small dark box on the left; then press the green start button at the front of the cooking hob on the right. Withdraw both hands.",
+        "success": {
+          "type": "sequence@1",
+          "steps": [
+            {
+              "kind": "joint",
+              "object": "push_button",
+              "joint": "button",
+              "max": -0.005
+            },
+            {
+              "kind": "joint",
+              "object": "hob_pot",
+              "joint": "start",
+              "max": -0.005
+            }
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 12000
+      }
+    },
+    {
+      "id": "dv-chain-drawer-open-then-button",
+      "rank": 8,
+      "code": "T03",
+      "category": "02_chained_controls",
+      "categoryZh": "两步联动操作",
+      "categoryEn": "Chained Controls",
+      "titleZh": "两步联动：先拉抽屉再按桌面按钮",
+      "titleEn": "2-Step Chain: Open Drawer then Press Button",
+      "ruleType": "sequence@1",
+      "assets": [
+        "drawer_cabinet",
+        "push_button"
+      ],
+      "rawObjects": [
+        "drawer_cabinet",
+        "push_button"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "dv-chain-drawer-open-then-button",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "drawer_cabinet",
+              "positionM": [
+                0.7,
+                0.14,
+                0.5
+              ],
+              "jitterXYM": 0.012
+            },
+            {
+              "name": "push_button",
+              "positionM": [
+                0.46,
+                -0.18,
+                0.52
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.05
+            }
+          ]
+        },
+        "prompt": "First pull the drawer of the white cabinet on the left open by its dark handle; then press the red button on top of the small dark box on the right once. Withdraw both hands.",
+        "success": {
+          "type": "sequence@1",
+          "steps": [
+            {
+              "kind": "joint",
+              "object": "drawer_cabinet",
+              "joint": "drawer",
+              "min": 0.075,
+              "keep": true
+            },
+            {
+              "kind": "joint",
+              "object": "push_button",
+              "joint": "button",
+              "max": -0.005
+            }
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 14000
+      }
+    },
+    {
+      "id": "dv-chain-pump-soap-then-lamp",
+      "rank": 9,
+      "code": "T04",
+      "category": "02_chained_controls",
+      "categoryZh": "两步联动操作",
+      "categoryEn": "Chained Controls",
+      "titleZh": "两步联动：先按皂液泵再按亮台灯",
+      "titleEn": "2-Step Chain: Pump Soap then Switch On Lamp",
+      "ruleType": "sequence@1",
+      "assets": [
+        "amber_wash",
+        "desk_lamp"
+      ],
+      "rawObjects": [
+        "amber_wash",
+        "desk_lamp"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "dv-chain-pump-soap-then-lamp",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "amber_wash",
+              "positionM": [
+                0.49,
+                0.16,
+                0.5005
+              ],
+              "jitterXYM": 0.015,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "desk_lamp",
+              "positionM": [
+                0.53,
+                -0.17,
+                0.5
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.05
+            }
+          ]
+        },
+        "prompt": "First press down on the black pump head of the brown soap bottle on the left; then press the small black switch on the round base of the red desk lamp on the right. Move both hands clear.",
+        "success": {
+          "type": "sequence@1",
+          "steps": [
+            {
+              "kind": "joint",
+              "object": "amber_wash",
+              "joint": "pump",
+              "max": -0.006
+            },
+            {
+              "kind": "joint",
+              "object": "desk_lamp",
+              "joint": "switch",
+              "max": -0.0025
+            }
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 12000
+      }
+    },
+    {
+      "id": "cx-pack-pear-then-soap-pump",
+      "rank": 10,
+      "code": "T47",
+      "category": "02_chained_controls",
+      "categoryZh": "两步联动操作",
+      "categoryEn": "Chained Controls",
+      "titleZh": "先放黄梨入红碗 + 再按压皂液泵",
+      "titleEn": "Pear into Bowl, Then Press Soap Pump",
+      "ruleType": "sequence@1",
+      "assets": [
+        "amber_wash",
+        "enamel_bowl",
+        "pear"
+      ],
+      "rawObjects": [
+        "amber_wash",
+        "enamel_bowl",
+        "pear"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-pack-pear-then-soap-pump",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "enamel_bowl",
+              "positionM": [
+                0.55,
+                0.1466,
+                0.49965
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "pear",
+              "positionM": [
+                0.43,
+                -0.0232,
+                0.5004
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.2
+            },
+            {
+              "name": "amber_wash",
+              "positionM": [
+                0.52,
+                -0.1773,
+                0.5005
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            }
+          ]
+        },
+        "prompt": "First pick up the yellow pear and place it inside the red enamel bowl on the left; then press down on the black pump head of the brown soap bottle on the right. Move both hands clear.",
+        "success": {
+          "type": "sequence@1",
+          "steps": [
+            {
+              "kind": "inside",
+              "object": "pear",
+              "container": "enamel_bowl",
+              "keep": true
+            },
+            {
+              "kind": "joint",
+              "object": "amber_wash",
+              "joint": "pump",
+              "max": -0.004
+            }
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 14400
+      }
+    },
+    {
+      "id": "dv-cook4-soup-in-hob-pot",
+      "rank": 11,
+      "code": "T08",
+      "category": "03_cook_cover_lid",
+      "categoryZh": "厨具开盖与电磁炉烹饪",
+      "categoryEn": "Cook & Lid Workflows",
+      "titleZh": "4步开盖放番茄汤罐→盖盖→启动电磁炉",
+      "titleEn": "4-Step Cooker: Uncover, Load Soup Can, Cover & Start Hob",
+      "ruleType": "sequence@1",
+      "assets": [
+        "hob_pot",
+        "pot_lid",
+        "tomato_soup_can"
+      ],
+      "rawObjects": [
+        "hob_pot",
+        "pot_lid",
+        "tomato_soup_can"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "dv-cook4-soup-in-hob-pot",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "hob_pot",
+              "positionM": [
+                0.55,
+                -0.02,
+                0.5
+              ],
+              "jitterXYM": 0.015,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "pot_lid",
+              "positionM": [
+                0.55,
+                -0.02,
+                0.6715
+              ],
+              "jitterWith": "hob_pot",
+              "jitterYawRad": 0.4
+            },
+            {
+              "name": "tomato_soup_can",
+              "positionM": [
+                0.45,
+                -0.28,
+                0.5515
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            }
+          ]
+        },
+        "prompt": "Cook the silver and red tomato soup can in the pot on the hob: lift the dark red lid off the pot by its handle and set it aside, put the silver and red tomato soup can into the pot, place the lid back squarely on top of the pot, and then press the green start button at the front of the hob once. Withdraw both hands.",
+        "success": {
+          "type": "sequence@1",
+          "steps": [
+            {
+              "kind": "off",
+              "object": "pot_lid",
+              "container": "hob_pot"
+            },
+            {
+              "kind": "inside",
+              "object": "tomato_soup_can",
+              "container": "hob_pot",
+              "keep": true
+            },
+            {
+              "kind": "on",
+              "object": "pot_lid",
+              "container": "hob_pot",
+              "toleranceM": 0.025,
+              "keep": true
+            },
+            {
+              "kind": "joint",
+              "object": "hob_pot",
+              "joint": "start",
+              "max": -0.005
+            }
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 18000
+      }
+    },
+    {
+      "id": "dv-cook4-tuna-in-hob-pot",
+      "rank": 12,
+      "code": "T13",
+      "category": "03_cook_cover_lid",
+      "categoryZh": "厨具开盖与电磁炉烹饪",
+      "categoryEn": "Cook & Lid Workflows",
+      "titleZh": "4步开盖放金枪鱼罐→盖盖→启动电磁炉",
+      "titleEn": "4-Step Cooker: Uncover, Load Tuna Can, Cover & Start Hob",
+      "ruleType": "sequence@1",
+      "assets": [
+        "hob_pot",
+        "pot_lid",
+        "ycb_tuna_can"
+      ],
+      "rawObjects": [
+        "hob_pot",
+        "pot_lid",
+        "ycb_tuna_can"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "dv-cook4-tuna-in-hob-pot",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "hob_pot",
+              "positionM": [
+                0.55,
+                -0.02,
+                0.5
+              ],
+              "jitterXYM": 0.015,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "pot_lid",
+              "positionM": [
+                0.55,
+                -0.02,
+                0.6715
+              ],
+              "jitterWith": "hob_pot",
+              "jitterYawRad": 0.4
+            },
+            {
+              "name": "ycb_tuna_can",
+              "positionM": [
+                0.45,
+                -0.28,
+                0.5005
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            }
+          ]
+        },
+        "prompt": "Cook the small round blue tuna can in the pot on the hob: lift the dark red lid off the pot by its handle and set it aside, put the small round blue tuna can into the pot, place the lid back squarely on top of the pot, and then press the green start button at the front of the hob once. Withdraw both hands.",
+        "success": {
+          "type": "sequence@1",
+          "steps": [
+            {
+              "kind": "off",
+              "object": "pot_lid",
+              "container": "hob_pot"
+            },
+            {
+              "kind": "inside",
+              "object": "ycb_tuna_can",
+              "container": "hob_pot",
+              "keep": true
+            },
+            {
+              "kind": "on",
+              "object": "pot_lid",
+              "container": "hob_pot",
+              "toleranceM": 0.025,
+              "keep": true
+            },
+            {
+              "kind": "joint",
+              "object": "hob_pot",
+              "joint": "start",
+              "max": -0.005
+            }
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 18000
+      }
+    },
+    {
+      "id": "dv-pot3-uncover-gelatin-recover",
+      "rank": 13,
+      "code": "T14",
+      "category": "03_cook_cover_lid",
+      "categoryZh": "厨具开盖与电磁炉烹饪",
+      "categoryEn": "Cook & Lid Workflows",
+      "titleZh": "3步搪瓷锅揭盖→放红果冻盒→复盖锅盖",
+      "titleEn": "3-Step Pot: Uncover, Load Gelatin Box & Re-Cover",
+      "ruleType": "sequence@1",
+      "assets": [
+        "enamel_pot",
+        "pot_lid",
+        "ycb_gelatin_box"
+      ],
+      "rawObjects": [
+        "enamel_pot",
+        "pot_lid",
+        "ycb_gelatin_box"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "dv-pot3-uncover-gelatin-recover",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "enamel_pot",
+              "positionM": [
+                0.54,
+                0.06,
+                0.5
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "pot_lid",
+              "positionM": [
+                0.54,
+                0.06,
+                0.6316
+              ],
+              "jitterWith": "enamel_pot",
+              "jitterYawRad": 0.4
+            },
+            {
+              "name": "ycb_gelatin_box",
+              "positionM": [
+                0.44,
+                -0.22,
+                0.5005
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            }
+          ]
+        },
+        "prompt": "Lift the dark red lid off the dark red pot by its handle and set it aside on the table. Place the red gelatin box inside the pot, then pick up the lid and set it back level on top of the pot. Move both hands clear.",
+        "success": {
+          "type": "sequence@1",
+          "steps": [
+            {
+              "kind": "off",
+              "object": "pot_lid",
+              "container": "enamel_pot"
+            },
+            {
+              "kind": "inside",
+              "object": "ycb_gelatin_box",
+              "container": "enamel_pot",
+              "keep": true
+            },
+            {
+              "kind": "on",
+              "object": "pot_lid",
+              "container": "enamel_pot",
+              "toleranceM": 0.025,
+              "keep": true
+            }
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 16000
+      }
+    },
+    {
+      "id": "cx-uncover-pot-insert-apple-clutter",
+      "rank": 14,
+      "code": "T48",
+      "category": "03_cook_cover_lid",
+      "categoryZh": "厨具开盖与电磁炉烹饪",
+      "categoryEn": "Cook & Lid Workflows",
+      "titleZh": "揭红锅盖入苹果（留青柠干扰）",
+      "titleEn": "Uncover Red Pot & Insert Apple (Leave Lime)",
+      "ruleType": "sequence@1",
+      "assets": [
+        "apple",
+        "enamel_pot",
+        "lime",
+        "pot_lid"
+      ],
+      "rawObjects": [
+        "apple",
+        "enamel_pot",
+        "lime",
+        "pot_lid"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-uncover-pot-insert-apple-clutter",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "enamel_pot",
+              "positionM": [
+                0.55,
+                0.0911,
+                0.5005
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "pot_lid",
+              "positionM": [
+                0.55,
+                0.0911,
+                0.6317
+              ],
+              "jitterWith": "enamel_pot",
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "apple",
+              "positionM": [
+                0.43,
+                -0.1248,
+                0.5419
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            },
+            {
+              "name": "lime",
+              "positionM": [
+                0.59,
+                -0.2,
+                0.5252
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.2
+            }
+          ]
+        },
+        "prompt": "Lift the dark red pot lid off the dark red pot by its handle and set the lid aside on the table. Then pick up the dark red apple and place it inside the dark red pot. Leave the small green lime untouched on the table. Move both hands clear.",
+        "success": {
+          "type": "sequence@1",
+          "steps": [
+            {
+              "kind": "off",
+              "object": "pot_lid",
+              "container": "enamel_pot"
+            },
+            {
+              "kind": "inside",
+              "object": "apple",
+              "container": "enamel_pot",
+              "keep": true
+            }
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 14400
+      }
+    },
+    {
+      "id": "cx-builtin-scoop-beans-into-bowl",
+      "rank": 15,
+      "code": "T21",
+      "category": "04_tool_and_pour",
+      "categoryZh": "工具使用与颗粒倾倒",
+      "categoryEn": "Tool Use & Pouring",
+      "titleZh": "长勺舀糖果入搪瓷碗",
+      "titleEn": "Scoop Candies into Enamel Bowl",
+      "ruleType": "contain@1",
+      "assets": [
+        "candy_1..16",
+        "enamel_bowl",
+        "glass_jar",
+        "long_spoon"
+      ],
+      "rawObjects": [
+        "candy_1",
+        "candy_10",
+        "candy_11",
+        "candy_12",
+        "candy_13",
+        "candy_14",
+        "candy_15",
+        "candy_16",
+        "candy_2",
+        "candy_3",
+        "candy_4",
+        "candy_5",
+        "candy_6",
+        "candy_7",
+        "candy_8",
+        "candy_9",
+        "enamel_bowl",
+        "glass_jar",
+        "long_spoon"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-builtin-scoop-beans-into-bowl",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "glass_jar",
+              "positionM": [
+                0.55,
+                0.08,
+                0.5
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "enamel_bowl",
+              "positionM": [
+                0.45,
+                -0.1,
+                0.49915
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "long_spoon",
+              "positionM": [
+                0.55003,
+                0.08003,
+                0.51388
+              ],
+              "rollRad": 2e-05,
+              "pitchRad": -0.21395,
+              "yawRad": 0.78543,
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_1",
+              "positionM": [
+                0.52319,
+                0.08826,
+                0.52232
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_2",
+              "positionM": [
+                0.53272,
+                0.09837,
+                0.52068
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_3",
+              "positionM": [
+                0.54255,
+                0.10809,
+                0.52291
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_4",
+              "positionM": [
+                0.51891,
+                0.06712,
+                0.5254
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_5",
+              "positionM": [
+                0.5296,
+                0.07585,
+                0.52316
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_6",
+              "positionM": [
+                0.53872,
+                0.08583,
+                0.52669
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_7",
+              "positionM": [
+                0.55013,
+                0.09381,
+                0.52784
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_8",
+              "positionM": [
+                0.56907,
+                0.09469,
+                0.51992
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_9",
+              "positionM": [
+                0.5306,
+                0.06015,
+                0.52215
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_10",
+              "positionM": [
+                0.54124,
+                0.06891,
+                0.51973
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_11",
+              "positionM": [
+                0.54994,
+                0.07977,
+                0.52096
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_12",
+              "positionM": [
+                0.56054,
+                0.08233,
+                0.52971
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_13",
+              "positionM": [
+                0.52154,
+                0.05471,
+                0.5313
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_14",
+              "positionM": [
+                0.53794,
+                0.0487,
+                0.5254
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_15",
+              "positionM": [
+                0.54829,
+                0.05811,
+                0.52517
+              ],
+              "jitterWith": "glass_jar"
+            },
+            {
+              "name": "candy_16",
+              "positionM": [
+                0.55665,
+                0.06915,
+                0.52711
+              ],
+              "jitterWith": "glass_jar"
+            }
+          ]
+        },
+        "prompt": "Scoop some of the small round sweets out of the glass jar with the long spoon that stands in it, and tip them into the red enamel bowl. Hold the spoon by its red handle, lift its bowl out of the sweets, carry it over the red bowl and tip it until at least three sweets have rolled in. Then put the spoon down and let go of it. Leave the red bowl where it is, and do not touch the sweets with your fingers.",
+        "success": {
+          "type": "contain@1",
+          "objects": [
+            "candy_1",
+            "candy_2",
+            "candy_3",
+            "candy_4",
+            "candy_5",
+            "candy_6",
+            "candy_7",
+            "candy_8",
+            "candy_9",
+            "candy_10",
+            "candy_11",
+            "candy_12",
+            "candy_13",
+            "candy_14",
+            "candy_15",
+            "candy_16"
+          ],
+          "container": "enamel_bowl",
+          "minCount": 3,
+          "carriedBy": "long_spoon",
+          "maxShiftM": 0.02,
+          "restTurnRadS": 0.5
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 24000
+      }
+    },
+    {
+      "id": "cx-builtin-hammer-nail",
+      "rank": 16,
+      "code": "T35",
+      "category": "04_tool_and_pour",
+      "categoryZh": "工具使用与颗粒倾倒",
+      "categoryEn": "Tool Use & Pouring",
+      "titleZh": "胶锤敲击木板钉子",
+      "titleEn": "Hammer Nail with Rubber Mallet",
+      "ruleType": "joint@1",
+      "assets": [
+        "nail_board",
+        "rubber_mallet"
+      ],
+      "rawObjects": [
+        "nail_board",
+        "rubber_mallet"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-builtin-hammer-nail",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "nail_board",
+              "positionM": [
+                0.55,
+                0.0,
+                0.52
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "rubber_mallet",
+              "positionM": [
+                0.5393,
+                0.3606,
+                0.5471
+              ],
+              "jitterXYM": 0.01,
+              "yawRad": 1.5702,
+              "pitchRad": 0.1305,
+              "rollRad": -1.5744
+            }
+          ]
+        },
+        "prompt": "Drive the nail into the wooden board with the rubber mallet that stands beside it on one flat face of its black head, its orange handle sloping down to the table away from the board. Take the mallet by its handle near the head and lift it with that face still pointing down, hold the face over the nail and strike the nail's head with it until the nail has gone at least 12 millimeters deeper. Never push the nail with your fingers. Then set the mallet down on the table and let go of it.",
+        "success": {
+          "type": "joint@1",
+          "object": "nail_board",
+          "joint": "nail",
+          "min": 0.012,
+          "released": true,
+          "tool": "rubber_mallet"
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 18000
+      }
+    },
+    {
+      "id": "cx-builtin-pour-ice",
+      "rank": 17,
+      "code": "T38",
+      "category": "04_tool_and_pour",
+      "categoryZh": "工具使用与颗粒倾倒",
+      "categoryEn": "Tool Use & Pouring",
+      "titleZh": "紫杯倾倒冰块入红碗",
+      "titleEn": "Pour Ice Cubes from Cup into Red Bowl",
+      "ruleType": "contain@1",
+      "assets": [
+        "ice_1..8",
+        "purple_cup",
+        "red_bowl"
+      ],
+      "rawObjects": [
+        "ice_1",
+        "ice_2",
+        "ice_3",
+        "ice_4",
+        "ice_5",
+        "ice_6",
+        "ice_7",
+        "ice_8",
+        "purple_cup",
+        "red_bowl"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-builtin-pour-ice",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "purple_cup",
+              "positionM": [
+                0.5,
+                0.17,
+                0.53611
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "red_bowl",
+              "positionM": [
+                0.4,
+                0.0,
+                0.52751
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "ice_1",
+              "positionM": [
+                0.491,
+                0.163,
+                0.5189
+              ],
+              "jitterWith": "purple_cup"
+            },
+            {
+              "name": "ice_2",
+              "positionM": [
+                0.491,
+                0.183,
+                0.5189
+              ],
+              "jitterWith": "purple_cup"
+            },
+            {
+              "name": "ice_3",
+              "positionM": [
+                0.511,
+                0.163,
+                0.5189
+              ],
+              "jitterWith": "purple_cup"
+            },
+            {
+              "name": "ice_4",
+              "positionM": [
+                0.511,
+                0.183,
+                0.5189
+              ],
+              "jitterWith": "purple_cup"
+            },
+            {
+              "name": "ice_5",
+              "positionM": [
+                0.491,
+                0.163,
+                0.5399
+              ],
+              "jitterWith": "purple_cup"
+            },
+            {
+              "name": "ice_6",
+              "positionM": [
+                0.491,
+                0.183,
+                0.5399
+              ],
+              "jitterWith": "purple_cup"
+            },
+            {
+              "name": "ice_7",
+              "positionM": [
+                0.511,
+                0.163,
+                0.5399
+              ],
+              "jitterWith": "purple_cup"
+            },
+            {
+              "name": "ice_8",
+              "positionM": [
+                0.511,
+                0.183,
+                0.5399
+              ],
+              "jitterWith": "purple_cup"
+            }
+          ]
+        },
+        "prompt": "Pour the ice cubes from the purple plastic cup into the red bowl. Take the cup from above, lift it, hold it beside and above the bowl and tip it until every cube has slid out into the bowl. Then set the cup back down upright on the table and let go, and leave the bowl where it is.",
+        "success": {
+          "type": "contain@1",
+          "objects": [
+            "ice_1",
+            "ice_2",
+            "ice_3",
+            "ice_4",
+            "ice_5",
+            "ice_6",
+            "ice_7",
+            "ice_8"
+          ],
+          "container": "red_bowl",
+          "from": "purple_cup",
+          "minCount": 8,
+          "maxShiftM": 0.02
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 18000
+      }
+    },
+    {
+      "id": "cx-builtin-hand-over-block",
+      "rank": 18,
+      "code": "T19",
+      "category": "05_bimanual_handover",
+      "categoryZh": "双臂空中交接",
+      "categoryEn": "Bimanual Handover",
+      "titleZh": "双臂交接长木条 (左→右)",
+      "titleEn": "Hand Over Long Block (L→R)",
+      "ruleType": "handover@1",
+      "assets": [
+        "long_block",
+        "long_pad"
+      ],
+      "rawObjects": [
+        "long_block",
+        "long_pad"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-builtin-hand-over-block",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "long_block",
+              "positionM": [
+                0.52,
+                0.18,
+                0.525
+              ],
+              "jitterXYM": 0.02,
+              "jitterYawRad": 0.2
+            },
+            {
+              "name": "long_pad",
+              "positionM": [
+                0.52,
+                -0.18,
+                0.5005
+              ],
+              "jitterXYM": 0.02,
+              "jitterYawRad": 0.2
+            }
+          ]
+        },
+        "prompt": "Pick up the long yellow block with your left hand by its left end and lift it to the middle of the table. Take its free right end with your right hand, then let go with the left. Carry it with the right hand to the gray pad on the right, set it down on the pad without dropping it, release it and move both hands clear.",
+        "success": {
+          "type": "handover@1",
+          "object": "long_block",
+          "target": "long_pad",
+          "giver": "left",
+          "toleranceM": 0.015,
+          "toleranceRad": 0.26
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 18000
+      }
+    },
+    {
+      "id": "cx-handover-long-block-R2L",
+      "rank": 19,
+      "code": "T20",
+      "category": "05_bimanual_handover",
+      "categoryZh": "双臂空中交接",
+      "categoryEn": "Bimanual Handover",
+      "titleZh": "双臂交接长木条 (右→左)",
+      "titleEn": "Hand Over Long Block (R→L)",
+      "ruleType": "handover@1",
+      "assets": [
+        "long_block",
+        "long_pad"
+      ],
+      "rawObjects": [
+        "long_block",
+        "long_pad"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-handover-long-block-R2L",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "long_block",
+              "positionM": [
+                0.52,
+                -0.19,
+                0.5255
+              ],
+              "jitterXYM": 0.015,
+              "jitterYawRad": 0.2
+            },
+            {
+              "name": "long_pad",
+              "positionM": [
+                0.52,
+                0.19,
+                0.501
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            }
+          ]
+        },
+        "prompt": "Pick up the long yellow block with your right hand and lift it to the middle of the table. Take it with your left hand in the air, then let go with your right hand. Carry it with your left hand to the gray rectangular pad on the left side, set it down cleanly, release it, and move both hands clear.",
+        "success": {
+          "type": "handover@1",
+          "object": "long_block",
+          "target": "long_pad",
+          "giver": "right",
+          "toleranceM": 0.03
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 14400
+      }
+    },
+    {
+      "id": "cx-handover-foam-brick-L2R",
+      "rank": 20,
+      "code": "T33",
+      "category": "05_bimanual_handover",
+      "categoryZh": "双臂空中交接",
+      "categoryEn": "Bimanual Handover",
+      "titleZh": "双臂交接红色泡沫砖 (左→右)",
+      "titleEn": "Hand Over Foam Brick (L→R)",
+      "ruleType": "handover@1",
+      "assets": [
+        "pass_mat",
+        "ycb_foam_brick"
+      ],
+      "rawObjects": [
+        "pass_mat",
+        "ycb_foam_brick"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-handover-foam-brick-L2R",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "ycb_foam_brick",
+              "positionM": [
+                0.52,
+                0.19,
+                0.5005
+              ],
+              "jitterXYM": 0.015,
+              "jitterYawRad": 0.2
+            },
+            {
+              "name": "pass_mat",
+              "positionM": [
+                0.52,
+                -0.19,
+                0.501
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            }
+          ]
+        },
+        "prompt": "Pick up the red foam brick with your left hand and lift it to the middle of the table. Take it with your right hand in the air, then let go with your left hand. Carry it with your right hand to the gray mat on the right side, set it down cleanly, release it, and move both hands clear.",
+        "success": {
+          "type": "handover@1",
+          "object": "ycb_foam_brick",
+          "target": "pass_mat",
+          "giver": "left",
+          "toleranceM": 0.045
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 14400
+      }
+    },
+    {
+      "id": "cx-upright-purple-cup-side",
+      "rank": 21,
+      "code": "T24",
+      "category": "06_reorient_upright",
+      "categoryZh": "翻转扶正与姿态重排",
+      "categoryEn": "Reorient & Upright",
+      "titleZh": "侧倒紫色水杯扶正",
+      "titleEn": "Stand Tipped Purple Cup Upright",
+      "ruleType": "upright@1",
+      "assets": [
+        "purple_cup"
+      ],
+      "rawObjects": [
+        "purple_cup"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-upright-purple-cup-side",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "purple_cup",
+              "positionM": [
+                0.48,
+                0.08,
+                0.5369
+              ],
+              "yawRad": 0.25,
+              "rollRad": 1.5708,
+              "jitterXYM": 0.015,
+              "jitterYawRad": 0.25
+            }
+          ]
+        },
+        "prompt": "The purple plastic cup lies on its side on the table. Pick it up, turn it so that its top points up, stand it upright on its base on the table, and let go of it.",
+        "success": {
+          "type": "upright@1",
+          "object": "purple_cup",
+          "liftM": 0.025,
+          "toleranceRad": 0.45
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 10800
+      }
+    },
+    {
+      "id": "cx-upright-shaker-inverted",
+      "rank": 22,
+      "code": "T25",
+      "category": "06_reorient_upright",
+      "categoryZh": "翻转扶正与姿态重排",
+      "categoryEn": "Reorient & Upright",
+      "titleZh": "倒扣调味罐 180° 翻正",
+      "titleEn": "Flip Inverted Seasoning Shaker Upright",
+      "ruleType": "upright@1",
+      "assets": [
+        "seasoning_shaker"
+      ],
+      "rawObjects": [
+        "seasoning_shaker"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-upright-shaker-inverted",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "seasoning_shaker",
+              "positionM": [
+                0.48,
+                -0.06,
+                0.546
+              ],
+              "yawRad": 0.2,
+              "rollRad": 3.1416,
+              "jitterXYM": 0.015,
+              "jitterYawRad": 0.25
+            }
+          ]
+        },
+        "prompt": "The small silver seasoning shaker stands upside down on the table. Pick it up, turn it over and stand it right side up on its base with its top facing up, then let go of it.",
+        "success": {
+          "type": "upright@1",
+          "object": "seasoning_shaker",
+          "liftM": 0.025,
+          "toleranceRad": 0.45
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 10800
+      }
+    },
+    {
+      "id": "stand-cup-upright",
+      "rank": 23,
+      "code": "T84",
+      "category": "06_reorient_upright",
+      "categoryZh": "翻转扶正与姿态重排",
+      "categoryEn": "Reorient & Upright",
+      "titleZh": "原生：将倒放杯子扶正立稳",
+      "titleEn": "Stand Orange Cup Upright",
+      "ruleType": "upright@1",
+      "assets": [
+        "cup"
+      ],
+      "rawObjects": [
+        "cup"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "stand-cup-upright",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "cup",
+              "positionM": [
+                0.52,
+                0.2,
+                0.5247
+              ],
+              "yawRad": -0.1394,
+              "pitchRad": 0.0359,
+              "rollRad": 1.4717,
+              "jitterXYM": 0.02
+            }
+          ]
+        },
+        "prompt": "The orange cup lies on its side on the table. Pick it up, turn it so that its opening points up, stand it on its base on the table, then let go of it.",
+        "success": {
+          "type": "upright@1",
+          "liftM": 0.03
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 18000
+      }
+    },
+    {
+      "id": "dv-mech-open-door-box",
+      "rank": 24,
+      "code": "T16",
+      "category": "07_single_articulated",
+      "categoryZh": "单步铰接机构操作",
+      "categoryEn": "Articulated Controls",
+      "titleZh": "拉手柄打开灰色机柜门 (>50°)",
+      "titleEn": "Pull Handle to Open Gray Cabinet Door (>50°)",
+      "ruleType": "joint@1",
+      "assets": [
+        "door_box"
+      ],
+      "rawObjects": [
+        "door_box"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "dv-mech-open-door-box",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "door_box",
+              "positionM": [
+                0.66,
+                0.0,
+                0.59
+              ],
+              "jitterXYM": 0.015
+            }
+          ]
+        },
+        "prompt": "Open the front door of the gray cabinet box past 50 degrees: grasp the dark handle on the left edge of the door, pull it toward you and swing the door open, then let go.",
+        "success": {
+          "type": "joint@1",
+          "object": "door_box",
+          "joint": "door",
+          "min": 0.87,
+          "released": true
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 12000
+      }
+    },
+    {
+      "id": "cx-artic-press-amber-pump-left",
+      "rank": 25,
+      "code": "T26",
+      "category": "07_single_articulated",
+      "categoryZh": "单步铰接机构操作",
+      "categoryEn": "Articulated Controls",
+      "titleZh": "按压琥珀皂液泵",
+      "titleEn": "Press Amber Soap Pump",
+      "ruleType": "joint@1",
+      "assets": [
+        "amber_wash"
+      ],
+      "rawObjects": [
+        "amber_wash"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-artic-press-amber-pump-left",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "amber_wash",
+              "positionM": [
+                0.5,
+                0.08,
+                0.5005
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.12
+            }
+          ]
+        },
+        "prompt": "Use your left hand to press down on the black pump head on top of the brown soap dispenser bottle once, then withdraw.",
+        "success": {
+          "type": "joint@1",
+          "joint": "pump",
+          "max": -0.004,
+          "when": "ever",
+          "released": true
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 10800
+      }
+    },
+    {
+      "id": "cx-builtin-press-button",
+      "rank": 26,
+      "code": "T27",
+      "category": "07_single_articulated",
+      "categoryZh": "单步铰接机构操作",
+      "categoryEn": "Articulated Controls",
+      "titleZh": "按压桌面物理按钮",
+      "titleEn": "Press Tabletop Push Button",
+      "ruleType": "joint@1",
+      "assets": [
+        "push_button"
+      ],
+      "rawObjects": [
+        "push_button"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-builtin-press-button",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "push_button",
+              "positionM": [
+                0.55,
+                0.12,
+                0.52
+              ],
+              "jitterXYM": 0.04,
+              "jitterYawRad": 0.4
+            }
+          ]
+        },
+        "prompt": "Press the red button on top of the small dark box all the way down with one fingertip, then lift your finger off and let the button spring back.",
+        "success": {
+          "type": "joint@1",
+          "joint": "button",
+          "max": -0.0075,
+          "when": "ever",
+          "released": true
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 18000
+      }
+    },
+    {
+      "id": "cx-builtin-press-lamp-switch",
+      "rank": 27,
+      "code": "T28",
+      "category": "07_single_articulated",
+      "categoryZh": "单步铰接机构操作",
+      "categoryEn": "Articulated Controls",
+      "titleZh": "按亮台灯开关",
+      "titleEn": "Press Desk Lamp Switch",
+      "ruleType": "joint@1",
+      "assets": [
+        "desk_lamp"
+      ],
+      "rawObjects": [
+        "desk_lamp"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-builtin-press-lamp-switch",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "desk_lamp",
+              "positionM": [
+                0.52,
+                -0.08,
+                0.5
+              ],
+              "jitterXYM": 0.03,
+              "jitterYawRad": 0.5
+            }
+          ]
+        },
+        "prompt": "Turn on the red desk lamp: press the small black switch on its round base all the way down with one fingertip, then lift your finger off. Touch nothing else of the lamp and do not move it.",
+        "success": {
+          "type": "joint@1",
+          "joint": "switch",
+          "max": -0.0035,
+          "released": true,
+          "fingertip": true,
+          "maxShiftM": 0.005
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 6000
+      }
+    },
+    {
+      "id": "cx-artic-open-drawer-cabinet",
+      "rank": 28,
+      "code": "T32",
+      "category": "07_single_articulated",
+      "categoryZh": "单步铰接机构操作",
+      "categoryEn": "Articulated Controls",
+      "titleZh": "拉开木质抽屉柜",
+      "titleEn": "Pull Open Drawer Cabinet",
+      "ruleType": "joint@1",
+      "assets": [
+        "drawer_cabinet"
+      ],
+      "rawObjects": [
+        "drawer_cabinet"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-artic-open-drawer-cabinet",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "drawer_cabinet",
+              "positionM": [
+                0.68,
+                0.0,
+                0.5005
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.12
+            }
+          ]
+        },
+        "prompt": "Pull the drawer of the white cabinet open by its dark handle until it slides well out, then release your hand.",
+        "success": {
+          "type": "joint@1",
+          "joint": "drawer",
+          "min": 0.08,
+          "released": true
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 10800
+      }
+    },
+    {
+      "id": "cx-artic-close-drawer-cabinet",
+      "rank": 29,
+      "code": "T60",
+      "category": "07_single_articulated",
+      "categoryZh": "单步铰接机构操作",
+      "categoryEn": "Articulated Controls",
+      "titleZh": "推关白柜抽屉至完全闭合",
+      "titleEn": "Push Open Cabinet Drawer Fully Shut",
+      "ruleType": "joint@1",
+      "assets": [
+        "drawer_cabinet"
+      ],
+      "rawObjects": [
+        "drawer_cabinet"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-artic-close-drawer-cabinet",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "drawer_cabinet",
+              "positionM": [
+                0.68,
+                0.0,
+                0.5005
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.12,
+              "joints": {
+                "drawer": 0.13
+              }
+            }
+          ]
+        },
+        "prompt": "Push the open drawer of the white cabinet all the way shut, then take your hand away.",
+        "success": {
+          "type": "joint@1",
+          "joint": "drawer",
+          "max": 0.015,
+          "released": true
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 10800
+      }
+    },
+    {
+      "id": "cx-tower-three-colored-discs",
+      "rank": 30,
+      "code": "T23",
+      "category": "08_precision_stack",
+      "categoryZh": "精准堆叠与叠塔",
+      "categoryEn": "Precision Stacking & Towers",
+      "titleZh": "三层彩色圆盘由大到小叠塔",
+      "titleEn": "Stack Three Graduated Colored Discs",
+      "ruleType": "stack@1",
+      "assets": [
+        "disc_large",
+        "disc_medium",
+        "disc_small"
+      ],
+      "rawObjects": [
+        "disc_large",
+        "disc_medium",
+        "disc_small"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-tower-three-colored-discs",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "disc_large",
+              "positionM": [
+                0.51,
+                0.0,
+                0.513
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "disc_medium",
+              "positionM": [
+                0.47,
+                -0.15,
+                0.513
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "disc_small",
+              "positionM": [
+                0.47,
+                0.15,
+                0.513
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            }
+          ]
+        },
+        "prompt": "Leave the large red disc on the table as the base. Stack the medium yellow disc centered on top of the large red disc, then stack the small blue disc on top of the yellow disc to form a three-layer tower. Release and withdraw both hands.",
+        "success": {
+          "type": "stack@1",
+          "objects": [
+            "disc_large",
+            "disc_medium",
+            "disc_small"
+          ],
+          "ordered": true,
+          "maxOffsetM": 0.03,
+          "uprightRad": 0.35
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 14400
+      }
+    },
+    {
+      "id": "cx-stack-rubiks-on-foam-brick",
+      "rank": 31,
+      "code": "T31",
+      "category": "08_precision_stack",
+      "categoryZh": "精准堆叠与叠塔",
+      "categoryEn": "Precision Stacking & Towers",
+      "titleZh": "魔方精准叠于红泡沫砖上",
+      "titleEn": "Stack Rubik's Cube on Foam Brick",
+      "ruleType": "stack@1",
+      "assets": [
+        "ycb_foam_brick",
+        "ycb_rubiks_cube"
+      ],
+      "rawObjects": [
+        "ycb_foam_brick",
+        "ycb_rubiks_cube"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-stack-rubiks-on-foam-brick",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "ycb_foam_brick",
+              "positionM": [
+                0.5,
+                0.13,
+                0.5005
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.15
+            },
+            {
+              "name": "ycb_rubiks_cube",
+              "positionM": [
+                0.47,
+                -0.12,
+                0.5005
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            }
+          ]
+        },
+        "prompt": "Leave the red foam brick on the table as the base. Pick up the Rubik's cube and stack it centered on top of the red foam brick. Release it and move your hand clear.",
+        "success": {
+          "type": "stack@1",
+          "objects": [
+            "ycb_foam_brick",
+            "ycb_rubiks_cube"
+          ],
+          "ordered": true,
+          "maxOffsetM": 0.04,
+          "uprightRad": 0.35
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 12000
+      }
+    },
+    {
+      "id": "cx-tower-rgb-red-green-blue",
+      "rank": 32,
+      "code": "T57",
+      "category": "08_precision_stack",
+      "categoryZh": "精准堆叠与叠塔",
+      "categoryEn": "Precision Stacking & Towers",
+      "titleZh": "按序搭三块积木塔（红底→绿中→蓝顶）",
+      "titleEn": "Ordered 3-Block Tower (Red → Green → Blue)",
+      "ruleType": "stack@1",
+      "assets": [
+        "blue_block",
+        "green_block",
+        "red_block"
+      ],
+      "rawObjects": [
+        "blue_block",
+        "green_block",
+        "red_block"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-tower-rgb-red-green-blue",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "red_block",
+              "positionM": [
+                0.5,
+                0.0,
+                0.5255
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.15
+            },
+            {
+              "name": "green_block",
+              "positionM": [
+                0.47,
+                -0.14,
+                0.5255
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.2
+            },
+            {
+              "name": "blue_block",
+              "positionM": [
+                0.47,
+                0.14,
+                0.5255
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.2
+            }
+          ]
+        },
+        "prompt": "Leave the red block on the table as the base. First stack the green block centered on the red block, then stack the blue block on top of the green block to build a three-block tower. Move both hands clear.",
+        "success": {
+          "type": "stack@1",
+          "objects": [
+            "red_block",
+            "green_block",
+            "blue_block"
+          ],
+          "ordered": true,
+          "maxOffsetM": 0.03,
+          "uprightRad": 0.35
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 14400
+      }
+    },
+    {
+      "id": "cx-stack-red-block-on-marked-box",
+      "rank": 33,
+      "code": "T73",
+      "category": "08_precision_stack",
+      "categoryZh": "精准堆叠与叠塔",
+      "categoryEn": "Precision Stacking & Towers",
+      "titleZh": "蓝红端木盒上精准叠放红积木",
+      "titleEn": "Stack Red Block on Blue Marked Box",
+      "ruleType": "stack@1",
+      "assets": [
+        "marked_box",
+        "red_block"
+      ],
+      "rawObjects": [
+        "marked_box",
+        "red_block"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-stack-red-block-on-marked-box",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "marked_box",
+              "positionM": [
+                0.5,
+                0.13,
+                0.5165
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.15
+            },
+            {
+              "name": "red_block",
+              "positionM": [
+                0.47,
+                -0.12,
+                0.5255
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            }
+          ]
+        },
+        "prompt": "Leave the blue box with a red end on the table as the base. Pick up the red block and stack it centered on top of the blue box with a red end. Release it and move your hand clear.",
+        "success": {
+          "type": "stack@1",
+          "objects": [
+            "marked_box",
+            "red_block"
+          ],
+          "ordered": true,
+          "maxOffsetM": 0.045,
+          "uprightRad": 0.35
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 12000
+      }
+    },
+    {
+      "id": "stack-four-blocks",
+      "rank": 34,
+      "code": "T87",
+      "category": "08_precision_stack",
+      "categoryZh": "精准堆叠与叠塔",
+      "categoryEn": "Precision Stacking & Towers",
+      "titleZh": "原生：四块积木垂直叠塔",
+      "titleEn": "Stack Four Wooden Blocks into Tower",
+      "ruleType": "stack@1",
+      "assets": [
+        "building_block_17",
+        "building_block_18",
+        "building_block_19",
+        "wood_block"
+      ],
+      "rawObjects": [
+        "building_block_17",
+        "building_block_18",
+        "building_block_19",
+        "wood_block"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "stack-four-blocks",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "wood_block",
+              "positionM": [
+                0.56,
+                0.0,
+                0.5423
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "building_block_17",
+              "positionM": [
+                0.44,
+                -0.18,
+                0.5154
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "building_block_18",
+              "positionM": [
+                0.44,
+                0.18,
+                0.5155
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "building_block_19",
+              "positionM": [
+                0.5,
+                -0.42,
+                0.5155
+              ],
+              "jitterXYM": 0.02
+            }
+          ]
+        },
+        "prompt": "Arrange the four blocks into four distinct height layers with the large wood block on the bottom layer, then take the hand away and leave them standing.",
+        "success": {
+          "type": "stack@1",
+          "objects": [
+            "wood_block",
+            "building_block_17",
+            "building_block_18",
+            "building_block_19"
+          ],
+          "bottom": "wood_block"
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 36000
+      }
+    },
+    {
+      "id": "cx-plate-oat-mug-coffee-service",
+      "rank": 35,
+      "code": "T29",
+      "category": "09_plate_service",
+      "categoryZh": "红盘精准摆盘",
+      "categoryEn": "Plate Placement Service",
+      "titleZh": "杂乱餐桌咖啡杯精确定位摆盘",
+      "titleEn": "Plate Oat Mug for Coffee Service",
+      "ruleType": "stack@1",
+      "assets": [
+        "apple",
+        "oat_mug",
+        "plate",
+        "ycb_spoon"
+      ],
+      "rawObjects": [
+        "apple",
+        "oat_mug",
+        "plate",
+        "ycb_spoon"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-plate-oat-mug-coffee-service",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "plate",
+              "positionM": [
+                0.573,
+                0.14,
+                0.5125
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "oat_mug",
+              "positionM": [
+                0.442,
+                -0.127,
+                0.5005
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.2
+            },
+            {
+              "name": "apple",
+              "positionM": [
+                0.5907,
+                -0.16,
+                0.5419
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.15
+            },
+            {
+              "name": "ycb_spoon",
+              "positionM": [
+                0.346,
+                0.056,
+                0.5005
+              ],
+              "yawRad": 1.57,
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.15
+            }
+          ]
+        },
+        "prompt": "Pick up the cream ceramic mug and set it upright in the center of the red plate on the left, leaving the dark red apple and the silver spoon where it lies. Release and withdraw your hands.",
+        "success": {
+          "type": "stack@1",
+          "objects": [
+            "plate",
+            "oat_mug"
+          ],
+          "ordered": true,
+          "maxOffsetM": 0.06,
+          "uprightRad": 0.35
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 12000
+      }
+    },
+    {
+      "id": "cx-plate-soup-can-clutter",
+      "rank": 36,
+      "code": "T55",
+      "category": "09_plate_service",
+      "categoryZh": "红盘精准摆盘",
+      "categoryEn": "Plate Placement Service",
+      "titleZh": "红盘摆盘：立放番茄罐头（留桃子）",
+      "titleEn": "Plate Soup Can Upright on Red Plate (Leave Peach)",
+      "ruleType": "stack@1",
+      "assets": [
+        "peach",
+        "plate",
+        "tomato_soup_can"
+      ],
+      "rawObjects": [
+        "peach",
+        "plate",
+        "tomato_soup_can"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-plate-soup-can-clutter",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "plate",
+              "positionM": [
+                0.54,
+                0.14,
+                0.5125
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "tomato_soup_can",
+              "positionM": [
+                0.45,
+                -0.1,
+                0.55146
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.2
+            },
+            {
+              "name": "peach",
+              "positionM": [
+                0.58,
+                -0.16,
+                0.53345
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.15
+            }
+          ]
+        },
+        "prompt": "Pick up the silver and red tomato soup can and set it upright in the center of the red plate on the left, leaving the pink and yellow peach where it lies. Release and withdraw your hands.",
+        "success": {
+          "type": "stack@1",
+          "objects": [
+            "plate",
+            "tomato_soup_can"
+          ],
+          "ordered": true,
+          "maxOffsetM": 0.06,
+          "uprightRad": 0.35
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 12000
+      }
+    },
+    {
+      "id": "cx-sort-apple-basket-soup-box",
+      "rank": 37,
+      "code": "T39",
+      "category": "10_dual_container_sort",
+      "categoryZh": "双容器分拣",
+      "categoryEn": "Dual-Container Sorting",
+      "titleZh": "双容器分拣：红苹果入篮 + 罐头入木箱",
+      "titleEn": "Dual Sort: Apple → Basket, Soup Can → Box",
+      "ruleType": "sequence@1",
+      "assets": [
+        "apple",
+        "basket",
+        "tomato_soup_can",
+        "wooden_box"
+      ],
+      "rawObjects": [
+        "apple",
+        "basket",
+        "tomato_soup_can",
+        "wooden_box"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-sort-apple-basket-soup-box",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "basket",
+              "positionM": [
+                0.6307,
+                0.21,
+                0.5005
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "wooden_box",
+              "positionM": [
+                0.6,
+                -0.21,
+                0.5355
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "apple",
+              "positionM": [
+                0.389,
+                0.08,
+                0.5419
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            },
+            {
+              "name": "tomato_soup_can",
+              "positionM": [
+                0.43,
+                -0.08,
+                0.55146
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            }
+          ]
+        },
+        "prompt": "Sort the two items into separate containers: first pick up the dark red apple and put it into the brown wicker basket on the left; then pick up the silver and red tomato soup can and put it into the wooden box on the right. Release both hands and leave both items inside.",
+        "success": {
+          "type": "sequence@1",
+          "steps": [
+            {
+              "kind": "inside",
+              "object": "apple",
+              "container": "basket",
+              "keep": true
+            },
+            {
+              "kind": "inside",
+              "object": "tomato_soup_can",
+              "container": "wooden_box",
+              "keep": true
+            }
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 14400
+      }
+    },
+    {
+      "id": "cx-sort-peach-ebowl-lime-dish",
+      "rank": 38,
+      "code": "T42",
+      "category": "10_dual_container_sort",
+      "categoryZh": "双容器分拣",
+      "categoryEn": "Dual-Container Sorting",
+      "titleZh": "双容器分拣：桃子入红碗 + 青柠入粉盘",
+      "titleEn": "Dual Sort: Peach → Red Bowl, Lime → Pink Dish",
+      "ruleType": "sequence@1",
+      "assets": [
+        "enamel_bowl",
+        "lime",
+        "peach",
+        "pink_dish"
+      ],
+      "rawObjects": [
+        "enamel_bowl",
+        "lime",
+        "peach",
+        "pink_dish"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-sort-peach-ebowl-lime-dish",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "enamel_bowl",
+              "positionM": [
+                0.6,
+                0.21,
+                0.49965
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "pink_dish",
+              "positionM": [
+                0.6,
+                -0.21,
+                0.5005
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "peach",
+              "positionM": [
+                0.43,
+                0.08,
+                0.53345
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            },
+            {
+              "name": "lime",
+              "positionM": [
+                0.43,
+                -0.08,
+                0.5252
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            }
+          ]
+        },
+        "prompt": "Sort the two items into separate containers: first pick up the pink and yellow peach and put it into the red enamel bowl on the left; then pick up the small green lime and put it into the pink dish on the right. Release both hands and leave both items inside.",
+        "success": {
+          "type": "sequence@1",
+          "steps": [
+            {
+              "kind": "inside",
+              "object": "peach",
+              "container": "enamel_bowl",
+              "keep": true
+            },
+            {
+              "kind": "inside",
+              "object": "lime",
+              "container": "pink_dish",
+              "keep": true
+            }
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 14400
+      }
+    },
+    {
+      "id": "cx-zone-dual-green-foam-keepoff-apple",
+      "rank": 39,
+      "code": "T58",
+      "category": "11_dual_mat_zone",
+      "categoryZh": "绿棕双垫禁放分拣",
+      "categoryEn": "Dual-Mat Zone Sorting",
+      "titleZh": "绿棕双垫分拣：绿块+黄块（红苹果禁放）",
+      "titleEn": "Dual Mats: Green & Yellow (Keep Off Apple)",
+      "ruleType": "place@1",
+      "assets": [
+        "apple",
+        "discard_mat",
+        "foam_block",
+        "green_block",
+        "square_area"
+      ],
+      "rawObjects": [
+        "apple",
+        "discard_mat",
+        "foam_block",
+        "green_block",
+        "square_area"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-zone-dual-green-foam-keepoff-apple",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "square_area",
+              "positionM": [
+                0.57,
+                0.16,
+                0.501
+              ],
+              "jitterXYM": 0.008,
+              "jitterYawRad": 0.05
+            },
+            {
+              "name": "discard_mat",
+              "positionM": [
+                0.57,
+                -0.16,
+                0.501
+              ],
+              "jitterXYM": 0.008,
+              "jitterYawRad": 0.05
+            },
+            {
+              "name": "green_block",
+              "positionM": [
+                0.42,
+                0.09,
+                0.5255
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.2
+            },
+            {
+              "name": "foam_block",
+              "positionM": [
+                0.42,
+                -0.09,
+                0.5205
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.2
+            },
+            {
+              "name": "apple",
+              "positionM": [
+                0.54,
+                0.0,
+                0.5419
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.2
+            }
+          ]
+        },
+        "prompt": "Place the green block onto the green square mat on the left, and place the yellow foam block onto the brown square mat on the right. Keep the dark red apple off both mats and move both hands clear.",
+        "success": {
+          "type": "place@1",
+          "objects": [
+            "green_block",
+            "foam_block"
+          ],
+          "zones": [
+            "square_area",
+            "discard_mat"
+          ],
+          "keepOff": [
+            "apple"
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 13200
+      }
+    },
+    {
+      "id": "cx-zone-dual-soup-cup-keepoff-lime",
+      "rank": 40,
+      "code": "T76",
+      "category": "11_dual_mat_zone",
+      "categoryZh": "绿棕双垫禁放分拣",
+      "categoryEn": "Dual-Mat Zone Sorting",
+      "titleZh": "绿棕双垫分拣：罐头+紫杯（青柠禁放）",
+      "titleEn": "Dual Mats: Soup Can & Cup (Keep Off Lime)",
+      "ruleType": "place@1",
+      "assets": [
+        "discard_mat",
+        "lime",
+        "purple_cup",
+        "square_area",
+        "tomato_soup_can"
+      ],
+      "rawObjects": [
+        "discard_mat",
+        "lime",
+        "purple_cup",
+        "square_area",
+        "tomato_soup_can"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-zone-dual-soup-cup-keepoff-lime",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "square_area",
+              "positionM": [
+                0.57,
+                0.16,
+                0.501
+              ],
+              "jitterXYM": 0.008,
+              "jitterYawRad": 0.05
+            },
+            {
+              "name": "discard_mat",
+              "positionM": [
+                0.57,
+                -0.16,
+                0.501
+              ],
+              "jitterXYM": 0.008,
+              "jitterYawRad": 0.05
+            },
+            {
+              "name": "tomato_soup_can",
+              "positionM": [
+                0.42,
+                0.09,
+                0.55146
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.2
+            },
+            {
+              "name": "purple_cup",
+              "positionM": [
+                0.42,
+                -0.09,
+                0.5366
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.2
+            },
+            {
+              "name": "lime",
+              "positionM": [
+                0.54,
+                0.0,
+                0.5252
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.2
+            }
+          ]
+        },
+        "prompt": "Place the silver and red tomato soup can onto the green square mat on the left, and place the purple plastic cup onto the brown square mat on the right. Keep the small green lime off both mats and move both hands clear.",
+        "success": {
+          "type": "place@1",
+          "objects": [
+            "tomato_soup_can",
+            "purple_cup"
+          ],
+          "zones": [
+            "square_area",
+            "discard_mat"
+          ],
+          "keepOff": [
+            "lime"
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 13200
+      }
+    },
+    {
+      "id": "cx-scene-clutter-baseball-from-toys",
+      "rank": 41,
+      "code": "T22",
+      "category": "12_clutter_tidy_fifo",
+      "categoryZh": "杂乱挑拣 / 整理 / 单手拾起 / FIFO",
+      "categoryEn": "Clutter Pick, Tidy & FIFO",
+      "titleZh": "杂乱玩具中精准挑出棒球",
+      "titleEn": "Pick Baseball from Cluttered Toys",
+      "ruleType": "contain@1",
+      "assets": [
+        "basket",
+        "ycb_baseball",
+        "ycb_foam_brick",
+        "ycb_rubiks_cube"
+      ],
+      "rawObjects": [
+        "basket",
+        "ycb_baseball",
+        "ycb_foam_brick",
+        "ycb_rubiks_cube"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-scene-clutter-baseball-from-toys",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "basket",
+              "positionM": [
+                0.5967,
+                0.23,
+                0.5005
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "ycb_baseball",
+              "positionM": [
+                0.44,
+                -0.1,
+                0.5005
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            },
+            {
+              "name": "ycb_rubiks_cube",
+              "positionM": [
+                0.59,
+                -0.13,
+                0.5005
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.25
+            },
+            {
+              "name": "ycb_foam_brick",
+              "positionM": [
+                0.3678,
+                0.03,
+                0.5005
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.25
+            }
+          ]
+        },
+        "prompt": "Among the white baseball, the Rubik's cube, and the red foam brick, pick up only the white baseball and put it into the brown wicker basket. Leave the other two toys untouched.",
+        "success": {
+          "type": "contain@1",
+          "objects": [
+            "ycb_baseball"
+          ],
+          "container": "basket",
+          "restSpeedMS": 0.05,
+          "restTurnRadS": 0.6,
+          "leave": [
+            "ycb_rubiks_cube",
+            "ycb_foam_brick"
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 12000
+      }
+    },
+    {
+      "id": "cx-scene-clutter-water-bottle-dustbin",
+      "rank": 42,
+      "code": "T30",
+      "category": "12_clutter_tidy_fifo",
+      "categoryZh": "杂乱挑拣 / 整理 / 单手拾起 / FIFO",
+      "categoryEn": "Clutter Pick, Tidy & FIFO",
+      "titleZh": "杂乱桌面拣水瓶投入垃圾桶",
+      "titleEn": "Sort Water Bottle into Dustbin Amid Clutter",
+      "ruleType": "contain@1",
+      "assets": [
+        "dustbin",
+        "peach",
+        "purple_cup",
+        "water_bottle"
+      ],
+      "rawObjects": [
+        "dustbin",
+        "peach",
+        "purple_cup",
+        "water_bottle"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-scene-clutter-water-bottle-dustbin",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "dustbin",
+              "positionM": [
+                0.6954,
+                0.0,
+                0.5905
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "water_bottle",
+              "positionM": [
+                0.4017,
+                -0.0464,
+                0.6308
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            },
+            {
+              "name": "purple_cup",
+              "positionM": [
+                0.4089,
+                0.11,
+                0.5366
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.25
+            },
+            {
+              "name": "peach",
+              "positionM": [
+                0.4121,
+                -0.1848,
+                0.53345
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.25
+            }
+          ]
+        },
+        "prompt": "Pick up only the cream water bottle with the dark red cap and lower it into the green dustbin, leaving the purple plastic cup and the peach untouched on the table.",
+        "success": {
+          "type": "contain@1",
+          "objects": [
+            "water_bottle"
+          ],
+          "container": "dustbin",
+          "restSpeedMS": 0.05,
+          "restTurnRadS": 0.6,
+          "leave": [
+            "purple_cup",
+            "peach"
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 12000
+      }
+    },
+    {
+      "id": "cx-scene-fruit-salad-leave-cutlery",
+      "rank": 43,
+      "code": "T36",
+      "category": "12_clutter_tidy_fifo",
+      "categoryZh": "杂乱挑拣 / 整理 / 单手拾起 / FIFO",
+      "categoryEn": "Clutter Pick, Tidy & FIFO",
+      "titleZh": "挑水果入碗且不碰刀叉餐具",
+      "titleEn": "Gather Fruit into Bowl Leaving Cutlery Untouched",
+      "ruleType": "contain@1",
+      "assets": [
+        "apple",
+        "enamel_bowl",
+        "lime",
+        "ycb_fork",
+        "ycb_knife"
+      ],
+      "rawObjects": [
+        "apple",
+        "enamel_bowl",
+        "lime",
+        "ycb_fork",
+        "ycb_knife"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-scene-fruit-salad-leave-cutlery",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "enamel_bowl",
+              "positionM": [
+                0.54,
+                0.0026,
+                0.49965
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "apple",
+              "positionM": [
+                0.4357,
+                -0.1535,
+                0.5419
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            },
+            {
+              "name": "lime",
+              "positionM": [
+                0.44,
+                0.1501,
+                0.5252
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            },
+            {
+              "name": "ycb_fork",
+              "positionM": [
+                0.61,
+                0.2,
+                0.5005
+              ],
+              "jitterXYM": 0.008,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "ycb_knife",
+              "positionM": [
+                0.6157,
+                -0.2,
+                0.5173
+              ],
+              "rollRad": -1.5708,
+              "jitterXYM": 0.008,
+              "jitterYawRad": 0.1
+            }
+          ]
+        },
+        "prompt": "Prepare the fruit salad: put both the dark red apple and the small green lime into the red enamel bowl, leaving the silver fork and silver knife untouched on the table.",
+        "success": {
+          "type": "contain@1",
+          "objects": [
+            "apple",
+            "lime"
+          ],
+          "container": "enamel_bowl",
+          "restSpeedMS": 0.05,
+          "restTurnRadS": 0.6,
+          "leave": [
+            "ycb_fork",
+            "ycb_knife"
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 14400
+      }
+    },
+    {
+      "id": "pick-up-object",
+      "rank": 44,
+      "code": "T78",
+      "category": "12_clutter_tidy_fifo",
+      "categoryZh": "杂乱挑拣 / 整理 / 单手拾起 / FIFO",
+      "categoryEn": "Clutter Pick, Tidy & FIFO",
+      "titleZh": "原生：抓取指定物体并抬起",
+      "titleEn": "Pick Up Specified Object from Cluttered Table",
+      "ruleType": "lift@1",
+      "assets": [
+        "apple",
+        "hammer",
+        "mug",
+        "sugar_box",
+        "tomato_soup_can"
+      ],
+      "rawObjects": [
+        "apple",
+        "hammer",
+        "mug",
+        "sugar_box",
+        "tomato_soup_can"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "pick-up-object",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "tomato_soup_can",
+              "positionM": [
+                0.48,
+                -0.16,
+                0.552
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "apple",
+              "positionM": [
+                0.48,
+                0.2,
+                0.5424
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "sugar_box",
+              "positionM": [
+                0.66,
+                0.27,
+                0.5891
+              ],
+              "jitterXYM": 0.02,
+              "jitterYawRad": 0.2
+            },
+            {
+              "name": "mug",
+              "positionM": [
+                0.67,
+                -0.22,
+                0.5419
+              ],
+              "jitterXYM": 0.02,
+              "jitterYawRad": 0.6
+            },
+            {
+              "name": "hammer",
+              "positionM": [
+                0.78,
+                0.05,
+                0.5171
+              ],
+              "yawRad": -1.5707963267948966,
+              "jitterXYM": 0.02,
+              "jitterYawRad": 0.15
+            }
+          ]
+        },
+        "prompt": "Find the silver cylindrical tomato soup can among the objects on the table. Close your fingers around its sides and lift it at least ten centimeters above its starting height. Keep it raised in your grasp until the task ends.",
+        "success": {
+          "type": "lift@1",
+          "object": "tomato_soup_can"
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 18000
+      }
+    },
+    {
+      "id": "cx-scene-two-blocks-into-wooden-box",
+      "rank": 45,
+      "code": "T54",
+      "category": "12_clutter_tidy_fifo",
+      "categoryZh": "杂乱挑拣 / 整理 / 单手拾起 / FIFO",
+      "categoryEn": "Clutter Pick, Tidy & FIFO",
+      "titleZh": "蓝红双积木入木箱（留绿块不动）",
+      "titleEn": "Blue & Red Blocks into Box (Leave Green)",
+      "ruleType": "contain@1",
+      "assets": [
+        "blue_block",
+        "green_block",
+        "red_block",
+        "wooden_box"
+      ],
+      "rawObjects": [
+        "blue_block",
+        "green_block",
+        "red_block",
+        "wooden_box"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-scene-two-blocks-into-wooden-box",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "wooden_box",
+              "positionM": [
+                0.5888,
+                0.0,
+                0.5355
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "blue_block",
+              "positionM": [
+                0.4274,
+                -0.15,
+                0.5255
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            },
+            {
+              "name": "red_block",
+              "positionM": [
+                0.4274,
+                0.15,
+                0.5255
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            },
+            {
+              "name": "green_block",
+              "positionM": [
+                0.59,
+                0.22,
+                0.5255
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.2
+            }
+          ]
+        },
+        "prompt": "Put both the blue block and the red block into the wooden box, leaving the green block untouched on the table.",
+        "success": {
+          "type": "contain@1",
+          "objects": [
+            "blue_block",
+            "red_block"
+          ],
+          "container": "wooden_box",
+          "restSpeedMS": 0.05,
+          "restTurnRadS": 0.6,
+          "leave": [
+            "green_block"
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 14400
+      }
+    },
+    {
+      "id": "cx-scene-three-fruits-basket",
+      "rank": 46,
+      "code": "T67",
+      "category": "12_clutter_tidy_fifo",
+      "categoryZh": "杂乱挑拣 / 整理 / 单手拾起 / FIFO",
+      "categoryEn": "Clutter Pick, Tidy & FIFO",
+      "titleZh": "收齐苹果/桃子/黄梨三果入藤篮",
+      "titleEn": "Gather All 3 Fruits into Basket",
+      "ruleType": "contain@1",
+      "assets": [
+        "apple",
+        "basket",
+        "peach",
+        "pear"
+      ],
+      "rawObjects": [
+        "apple",
+        "basket",
+        "peach",
+        "pear"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-scene-three-fruits-basket",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "basket",
+              "positionM": [
+                0.6429,
+                0.2284,
+                0.5005
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "apple",
+              "positionM": [
+                0.44,
+                -0.1782,
+                0.5419
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.3
+            },
+            {
+              "name": "peach",
+              "positionM": [
+                0.42,
+                -0.0592,
+                0.53345
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.3
+            },
+            {
+              "name": "pear",
+              "positionM": [
+                0.3895,
+                0.1031,
+                0.5004
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.3
+            }
+          ]
+        },
+        "prompt": "Gather all three fruits — the dark red apple, the pink and yellow peach, and the yellow pear — and place all of them into the brown wicker basket. Withdraw both hands.",
+        "success": {
+          "type": "contain@1",
+          "objects": [
+            "apple",
+            "peach",
+            "pear"
+          ],
+          "container": "basket",
+          "restSpeedMS": 0.05,
+          "restTurnRadS": 0.6
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 14400
+      }
+    },
+    {
+      "id": "cx-scene-two-cubes-pink-dish-leave-yellow",
+      "rank": 47,
+      "code": "T77",
+      "category": "12_clutter_tidy_fifo",
+      "categoryZh": "杂乱挑拣 / 整理 / 单手拾起 / FIFO",
+      "categoryEn": "Clutter Pick, Tidy & FIFO",
+      "titleZh": "蓝粉双小块入粉盘（留黄海绵块）",
+      "titleEn": "Blue & Pink Cubes into Dish (Leave Yellow)",
+      "ruleType": "contain@1",
+      "assets": [
+        "blue_cube",
+        "foam_block",
+        "pink_cube",
+        "pink_dish"
+      ],
+      "rawObjects": [
+        "blue_cube",
+        "foam_block",
+        "pink_cube",
+        "pink_dish"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "cx-scene-two-cubes-pink-dish-leave-yellow",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "pink_dish",
+              "positionM": [
+                0.5788,
+                0.0,
+                0.5005
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.1
+            },
+            {
+              "name": "blue_cube",
+              "positionM": [
+                0.4211,
+                -0.12,
+                0.5155
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            },
+            {
+              "name": "pink_cube",
+              "positionM": [
+                0.4138,
+                0.12,
+                0.5255
+              ],
+              "jitterXYM": 0.012,
+              "jitterYawRad": 0.25
+            },
+            {
+              "name": "foam_block",
+              "positionM": [
+                0.59,
+                -0.19,
+                0.5205
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.2
+            }
+          ]
+        },
+        "prompt": "Put both the small blue cube and the small pink cube into the pink dish, leaving the yellow foam block untouched on the table.",
+        "success": {
+          "type": "contain@1",
+          "objects": [
+            "blue_cube",
+            "pink_cube"
+          ],
+          "container": "pink_dish",
+          "restSpeedMS": 0.05,
+          "restTurnRadS": 0.6,
+          "leave": [
+            "foam_block"
+          ]
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 14400
+      }
+    },
+    {
+      "id": "fruits-in-order",
+      "rank": 48,
+      "code": "T85",
+      "category": "12_clutter_tidy_fifo",
+      "categoryZh": "杂乱挑拣 / 整理 / 单手拾起 / FIFO",
+      "categoryEn": "Clutter Pick, Tidy & FIFO",
+      "titleZh": "原生：按先后顺序放水果入篮再取出 (FIFO)",
+      "titleEn": "Put Three Fruits in Basket and Take Out in FIFO Order",
+      "ruleType": "fifo@1",
+      "assets": [
+        "apple",
+        "basket",
+        "lime",
+        "peach"
+      ],
+      "rawObjects": [
+        "apple",
+        "basket",
+        "lime",
+        "peach"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "fruits-in-order",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "apple",
+              "positionM": [
+                0.41,
+                0.4,
+                0.5424
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "peach",
+              "positionM": [
+                0.62,
+                0.39,
+                0.5339
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "lime",
+              "positionM": [
+                0.52,
+                0.51,
+                0.5257
+              ],
+              "yawRad": 1.5707963267948966,
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "basket",
+              "positionM": [
+                0.52,
+                0,
+                0.5
+              ],
+              "jitterXYM": 0.01,
+              "jitterYawRad": 0.08
+            }
+          ]
+        },
+        "prompt": "On the table stand a dark red apple, a pink and yellow peach and a small green lime beside a wicker basket. Put the three fruits into the basket one at a time, in any order you like, and let go of each on the floor of the basket. When all three lie in the basket, take them out again one at a time in the same order you put them in, and set each down on the table outside the basket. Leave the basket where it stands, all three fruits at rest on the table and both hands clear.",
+        "success": {
+          "type": "fifo@1",
+          "objects": [
+            "apple",
+            "peach",
+            "lime"
+          ],
+          "container": "basket"
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 27000
+      }
+    },
+    {
+      "id": "apple-into-bucket",
+      "rank": 49,
+      "code": "T80",
+      "category": "12_clutter_tidy_fifo",
+      "categoryZh": "杂乱挑拣 / 整理 / 单手拾起 / FIFO",
+      "categoryEn": "Clutter Pick, Tidy & FIFO",
+      "titleZh": "原生：挑红苹果放入红篮/桶",
+      "titleEn": "Pick Apple into Red Bucket",
+      "ruleType": "contain@1",
+      "assets": [
+        "apple",
+        "banana",
+        "bucket",
+        "orange",
+        "pear"
+      ],
+      "rawObjects": [
+        "apple",
+        "banana",
+        "bucket",
+        "orange",
+        "pear"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "apple-into-bucket",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "bucket",
+              "positionM": [
+                0.62,
+                0.0,
+                0.5805
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "apple",
+              "positionM": [
+                0.46,
+                -0.42,
+                0.5424
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "banana",
+              "positionM": [
+                0.44,
+                0.44,
+                0.5185
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "orange",
+              "positionM": [
+                0.6,
+                0.42,
+                0.5375
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "pear",
+              "positionM": [
+                0.6,
+                -0.4,
+                0.5005
+              ],
+              "jitterXYM": 0.02
+            }
+          ]
+        },
+        "prompt": "Pick the apple and place it into the bucket.",
+        "success": {
+          "type": "contain@1",
+          "objects": [
+            "apple"
+          ],
+          "container": "bucket",
+          "restSpeedMS": 0.025,
+          "restTurnRadS": 0.35
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 18000
+      }
+    },
+    {
+      "id": "ball-into-bowl",
+      "rank": 50,
+      "code": "T81",
+      "category": "12_clutter_tidy_fifo",
+      "categoryZh": "杂乱挑拣 / 整理 / 单手拾起 / FIFO",
+      "categoryEn": "Clutter Pick, Tidy & FIFO",
+      "titleZh": "原生：挑球放入木碗",
+      "titleEn": "Pick Tennis Ball into Bowl",
+      "ruleType": "contain@1",
+      "assets": [
+        "bowl",
+        "golf_ball",
+        "mini_soccer_ball",
+        "tennis_ball"
+      ],
+      "rawObjects": [
+        "bowl",
+        "golf_ball",
+        "mini_soccer_ball",
+        "tennis_ball"
+      ],
+      "task": {
+        "schemaVersion": 1,
+        "id": "ball-into-bowl",
+        "robot": "rokae-wuji",
+        "scene": {
+          "extends": "workstation",
+          "objects": [
+            {
+              "name": "bowl",
+              "positionM": [
+                0.58,
+                0.0,
+                0.5001
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "tennis_ball",
+              "positionM": [
+                0.48,
+                -0.18,
+                0.5345
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "golf_ball",
+              "positionM": [
+                0.48,
+                0.18,
+                0.5225
+              ],
+              "jitterXYM": 0.02
+            },
+            {
+              "name": "mini_soccer_ball",
+              "positionM": [
+                0.66,
+                0.42,
+                0.5367
+              ],
+              "jitterXYM": 0.02
+            }
+          ]
+        },
+        "prompt": "Pick the tennis ball and place it into the bowl.",
+        "success": {
+          "type": "contain@1",
+          "objects": [
+            "tennis_ball"
+          ],
+          "container": "bowl",
+          "restSpeedMS": 0.025,
+          "restTurnRadS": 0.35
+        },
+        "episodes": {
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "horizonTicks": 18000
+      }
+    }
+  ]
+}

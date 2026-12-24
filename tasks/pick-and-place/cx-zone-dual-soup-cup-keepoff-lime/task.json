@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-zone-dual-soup-cup-keepoff-lime",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "square_area",
+        "positionM": [
+          0.57,
+          0.16,
+          0.501
+        ],
+        "jitterXYM": 0.008,
+        "jitterYawRad": 0.05
+      },
+      {
+        "name": "discard_mat",
+        "positionM": [
+          0.57,
+          -0.16,
+          0.501
+        ],
+        "jitterXYM": 0.008,
+        "jitterYawRad": 0.05
+      },
+      {
+        "name": "tomato_soup_can",
+        "positionM": [
+          0.42,
+          0.09,
+          0.55146
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "purple_cup",
+        "positionM": [
+          0.42,
+          -0.09,
+          0.5366
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "lime",
+        "positionM": [
+          0.54,
+          0.0,
+          0.5252
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.2
+      }
+    ]
+  },
+  "prompt": "Place the silver and red tomato soup can onto the green square mat on the left, and place the purple plastic cup onto the brown square mat on the right. Keep the small green lime off both mats and move both hands clear.",
+  "success": {
+    "type": "place@1",
+    "objects": [
+      "tomato_soup_can",
+      "purple_cup"
+    ],
+    "zones": [
+      "square_area",
+      "discard_mat"
+    ],
+    "keepOff": [
+      "lime"
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 13200
+}

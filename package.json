@@ -1,0 +1,14 @@
+{
+  "name": "ymir-tasks",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare:objects": "uv run --locked --project ymir python scripts/prepare_objects.py",
+    "sync:register": "bun scripts/sync-register.ts",
+    "sim": "bun src/sim.ts",
+    "check": "bun --bun ymir/node_modules/.bin/tsc --noEmit -p .",
+    "test": "bun test --parallel --timeout 30000 ./tests",
+    "test:browser": "bun tests/browser.ts"
+  }
+}

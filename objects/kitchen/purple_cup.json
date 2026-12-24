@@ -1,0 +1,58 @@
+{
+  "massKg": 0.026,
+  "friction": [
+    0.15,
+    0.004,
+    0.0001
+  ],
+  "color": "#8f6fd6",
+  "finish": {"roughness": 0.3, "metallic": 0},
+  "credit": "065-f_cups from the YCB Object and Model Set (Calli et al., ycbbenchmarks.com), as post-processed for habitat-sim in the Hugging Face dataset ai-habitat/ycb",
+  "interiorM": [
+    [
+      -0.0325,
+      -0.0325,
+      -0.0282
+    ],
+    [
+      0.0325,
+      0.0325,
+      0.0361
+    ]
+  ],
+  "interiorRadiusM": 0.0325,
+  "geoms": [
+    {
+      "type": "mesh",
+      "collision": {
+        "cells": [
+          1,
+          1,
+          [
+            0.005,
+            0.0078,
+            0.022,
+            0.04,
+            0.064
+          ]
+        ],
+        "sectors": 16,
+        "throughM": [
+          -0.033,
+          0.0261,
+          0
+        ]
+      },
+      "posM": [
+        0.03302,
+        -0.02612,
+        -0.03558
+      ],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/065-f_cups/google_16k/textured.glb.orig",
+        "sha256": "8f3c0541d1616abbf9352c13074372306341477ab541f6c8c708a705b6c09571",
+        "license": "CC-BY-4.0"
+      }
+    }
+  ]
+}

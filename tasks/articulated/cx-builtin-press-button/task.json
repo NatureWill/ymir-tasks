@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-builtin-press-button",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "push_button",
+        "positionM": [
+          0.55,
+          0.12,
+          0.52
+        ],
+        "jitterXYM": 0.04,
+        "jitterYawRad": 0.4
+      }
+    ]
+  },
+  "prompt": "Press the red button on top of the small dark box all the way down with one fingertip, then lift your finger off and let the button spring back.",
+  "success": {
+    "type": "joint@1",
+    "joint": "button",
+    "max": -0.0075,
+    "when": "ever",
+    "released": true
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

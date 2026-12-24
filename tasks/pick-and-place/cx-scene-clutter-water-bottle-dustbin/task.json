@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-scene-clutter-water-bottle-dustbin",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "dustbin",
+        "positionM": [
+          0.6954,
+          0.0,
+          0.5905
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "water_bottle",
+        "positionM": [
+          0.4017,
+          -0.0464,
+          0.6308
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      },
+      {
+        "name": "purple_cup",
+        "positionM": [
+          0.4089,
+          0.11,
+          0.5366
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.25
+      },
+      {
+        "name": "peach",
+        "positionM": [
+          0.4121,
+          -0.1848,
+          0.53345
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.25
+      }
+    ]
+  },
+  "prompt": "Pick up only the cream water bottle with the dark red cap and lower it into the green dustbin, leaving the purple plastic cup and the peach untouched on the table.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "water_bottle"
+    ],
+    "container": "dustbin",
+    "restSpeedMS": 0.05,
+    "restTurnRadS": 0.6,
+    "leave": [
+      "purple_cup",
+      "peach"
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 12000
+}

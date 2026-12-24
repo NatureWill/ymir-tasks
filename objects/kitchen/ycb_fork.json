@@ -1,0 +1,32 @@
+{
+  "massKg": 0.045,
+  "friction": [
+    0.65,
+    0.005,
+    0.0002
+  ],
+  "color": "#aeb5bc",
+  "credit": "030_fork from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.02538,
+        0.02231,
+        0.00095
+      ],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/030_fork/google_16k/textured.glb.orig",
+        "sha256": "89aa7e06030fb0b7fe98c558bcf06f3386d3de8e0fbc2be428580e6ab78fa96f",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          3,
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

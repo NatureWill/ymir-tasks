@@ -1,0 +1,82 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "objects",
+    "container"
+  ],
+  "properties": {
+    "type": {
+      "const": "contain@1"
+    },
+    "anytime": {
+      "$ref": "#/definitions/anytime"
+    },
+    "objects": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/definitions/name"
+      }
+    },
+    "container": {
+      "$ref": "#/definitions/name"
+    },
+    "minCount": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "At least this many of the objects, and at most all of them, end in the container. The others may end anywhere but in or under from. Without it, all of them."
+    },
+    "from": {
+      "$ref": "#/definitions/name",
+      "description": "Another container the objects are poured from. It ends standing upright on the table at its resting height, released, with none of the objects inside it or under it. Rest is then judged by motion over the last 0.1 s instead of by the speed at each tick: everything else has held for 0.1 s, released, and over that time each listed object and both containers stayed within 1 mm and 0.01 rad of where they stand. The result adds tableCount, the objects on the table outside the container, and sourceCount, the objects in or under from."
+    },
+    "site": {
+      "type": "string",
+      "minLength": 1,
+      "description": "A site of the container, one of the named points its catalog entry lists. The interior is moved along the container's floor, in the container's frame, until its middle stands under that point: one of several alike openings of the container, as a hole of a rack whose interiorM is one hole."
+    },
+    "maxShiftM": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "The container stands within this horizontal distance of where it started."
+    },
+    "restSpeedMS": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 0.1,
+      "description": "The speed below which each object and the container count as at rest, 0.01 m/s without it. Not with from."
+    },
+    "restTurnRadS": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 1,
+      "description": "The turning speed below which each object and the container count as at rest, 0.1 rad/s without it, as for a ball that rocks in a bowl long after it has landed. Not with from."
+    },
+    "leave": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/definitions/name"
+      },
+      "description": "Other objects the task places that end where they started, within leaveM along the table: the things a prompt says to leave alone. One that ends farther fails as others_moved."
+    },
+    "carriedBy": {
+      "$ref": "#/definitions/name",
+      "description": "Another object the task places that the objects are carried in, as the spoon they are scooped with. An object counts in the container only once this object, off the table and touching nothing but the robot and the goal's objects, has carried it at some tick: it rested on it, directly or through other objects, touching nothing else and untouched by the robot. Objects poured from where they stood or taken by hand do not count. At the end the robot touches this object no more, as it touches neither the objects nor the container. When enough objects are in the container but too few of them were carried, the goal fails as contained_not_carried."
+    },
+    "leaveM": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "default": 0.03,
+      "description": "How far along the table an object listed in leave may end from where it started."
+    },
+    "hand": {
+      "enum": ["left", "right"],
+      "description": "The hand that does the task. The other hand and its arm touch neither the objects nor the container at any tick, or the goal fails as other_hand_used."
+    }
+  },
+  "description": "Each object's center ends inside the container's interior, carried by the container, directly or through the other objects, and not by the table. The container stands upright on the table, the robot touches neither the objects nor the container, and all of them have rested for 0.1 s. The container is a declared object that the workcell lists with interiorM, and not one of the objects. minCount, from, site, maxShiftM, carriedBy, restSpeedMS, restTurnRadS and hand have no defaults, so a goal without them resolves, hashes and scores as before."
+}

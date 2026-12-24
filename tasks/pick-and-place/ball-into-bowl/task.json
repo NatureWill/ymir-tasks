@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "ball-into-bowl",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "bowl",
+        "positionM": [
+          0.58,
+          0.0,
+          0.5001
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "tennis_ball",
+        "positionM": [
+          0.48,
+          -0.18,
+          0.5345
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "golf_ball",
+        "positionM": [
+          0.48,
+          0.18,
+          0.5225
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "mini_soccer_ball",
+        "positionM": [
+          0.66,
+          0.42,
+          0.5367
+        ],
+        "jitterXYM": 0.02
+      }
+    ]
+  },
+  "prompt": "Pick the tennis ball and place it into the bowl.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "tennis_ball"
+    ],
+    "container": "bowl",
+    "restSpeedMS": 0.025,
+    "restTurnRadS": 0.35
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

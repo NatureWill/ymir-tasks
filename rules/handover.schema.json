@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "target"
+  ],
+  "properties": {
+    "type": {
+      "const": "handover@1"
+    },
+    "anytime": {
+      "$ref": "#/definitions/anytime"
+    },
+    "object": {
+      "$ref": "#/definitions/name"
+    },
+    "target": {
+      "$ref": "#/definitions/name",
+      "description": "A fixed marker the task places."
+    },
+    "toleranceM": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "default": 0.03
+    },
+    "giver": {
+      "enum": [
+        "left",
+        "right"
+      ],
+      "description": "The hand that lifts the object and gives it to the other. The other hand lifting it first fails as wrong_hand. Without it either hand may."
+    },
+    "toleranceRad": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "How far the object's heading may end from the marker's, counted to the nearest half turn, as for a block that reads the same from either end. Beyond it the goal fails as wrong_orientation. Without it the object may lie across the marker."
+    }
+  },
+  "description": "One hand lifts the object and holds it alone, the other hand takes hold of it too, and the first lets go, so that the second hand alone holds it, all clear of the table. The second hand sets it down, and at the horizon it rests flat on the table for 0.1 s without robot contact, its planar position within toleranceM of the target marker's. Between the lift and that placement it never touches the table and never falls free for 0.05 s. Contact counts by hand from the l_ and r_ prefixes of the robot geoms. It defaults to the first declared object that is not a marker."
+}

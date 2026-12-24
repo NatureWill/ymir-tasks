@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-handover-long-block-R2L",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "long_block",
+        "positionM": [
+          0.52,
+          -0.19,
+          0.5255
+        ],
+        "jitterXYM": 0.015,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "long_pad",
+        "positionM": [
+          0.52,
+          0.19,
+          0.501
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      }
+    ]
+  },
+  "prompt": "Pick up the long yellow block with your right hand and lift it to the middle of the table. Take it with your left hand in the air, then let go with your right hand. Carry it with your left hand to the gray rectangular pad on the left side, set it down cleanly, release it, and move both hands clear.",
+  "success": {
+    "type": "handover@1",
+    "object": "long_block",
+    "target": "long_pad",
+    "giver": "right",
+    "toleranceM": 0.03
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 14400
+}

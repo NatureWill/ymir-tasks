@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-artic-open-drawer-cabinet",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "drawer_cabinet",
+        "positionM": [
+          0.68,
+          0.0,
+          0.5005
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.12
+      }
+    ]
+  },
+  "prompt": "Pull the drawer of the white cabinet open by its dark handle until it slides well out, then release your hand.",
+  "success": {
+    "type": "joint@1",
+    "joint": "drawer",
+    "min": 0.08,
+    "released": true
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 10800
+}

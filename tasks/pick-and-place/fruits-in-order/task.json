@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "fruits-in-order",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "apple",
+        "positionM": [
+          0.41,
+          0.4,
+          0.5424
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "peach",
+        "positionM": [
+          0.62,
+          0.39,
+          0.5339
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "lime",
+        "positionM": [
+          0.52,
+          0.51,
+          0.5257
+        ],
+        "yawRad": 1.5707963267948966,
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "basket",
+        "positionM": [
+          0.52,
+          0,
+          0.5
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.08
+      }
+    ]
+  },
+  "prompt": "On the table stand a dark red apple, a pink and yellow peach and a small green lime beside a wicker basket. Put the three fruits into the basket one at a time, in any order you like, and let go of each on the floor of the basket. When all three lie in the basket, take them out again one at a time in the same order you put them in, and set each down on the table outside the basket. Leave the basket where it stands, all three fruits at rest on the table and both hands clear.",
+  "success": {
+    "type": "fifo@1",
+    "objects": [
+      "apple",
+      "peach",
+      "lime"
+    ],
+    "container": "basket"
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 27000
+}

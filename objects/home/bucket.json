@@ -1,0 +1,425 @@
+{
+  "massKg": 1.62832,
+  "inertial": {
+    "comM": [
+      0.009185,
+      -0.0046551,
+      -0.0026686
+    ],
+    "inertiaKgM2": [
+      0.0259519,
+      0.0294614,
+      0.0434448,
+      -4.56859e-07,
+      -5.85832e-05,
+      -7.11538e-06
+    ]
+  },
+  "friction": [
+    0.8,
+    0.005,
+    0.0001
+  ],
+  "color": "#ff0000",
+  "finish": {"roughness": 0.3, "metallic": 0},
+  "credit": "bucket of the HandsOn benchmark's t26_place_fruit_in_bucket scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7)",
+  "interiorM": [
+    [
+      -0.14,
+      -0.11,
+      -0.076
+    ],
+    [
+      0.16,
+      0.1,
+      0.0989
+    ]
+  ],
+  "linearDampingPerS": 0.4,
+  "angularDampingPerS": 2.0,
+  "angularSpeedLimitRadS": 0.523599,
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quat": [
+        0.0,
+        0.0,
+        0.7071068,
+        0.7071068
+      ],
+      "visual": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/bucket/textured_objs_thickness/original-4/optimized_visuals/original-4.obj",
+        "sha256": "e39492d45a1e495727d1e6ed06ab72708c7abcd808f914cc62cce922993bbe02",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "scale": 0.25,
+      "color": "#ff0000",
+      "collides": false
+    },
+    {
+      "type": "mesh",
+      "posM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quat": [
+        0.0,
+        0.0,
+        0.7071068,
+        0.7071068
+      ],
+      "visual": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/bucket/textured_objs_thickness/original-3/optimized_visuals/original-3.obj",
+        "sha256": "d4a2511497350249758629191d4e8fdd2bb83dbbd7d607d9e3dbca1f3d160a1b",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "scale": 0.25,
+      "color": "#ff0000",
+      "collides": false
+    },
+    {
+      "type": "mesh",
+      "posM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quat": [
+        0.0,
+        0.0,
+        0.7071068,
+        0.7071068
+      ],
+      "visual": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/bucket/textured_objs_thickness/original-5/optimized_visuals/original-5.obj",
+        "sha256": "164dc37a10b2e8f2bc176851d9a848ea64c22021076c6c155d0bafc12bf4078b",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "scale": 0.25,
+      "color": "#ff0000",
+      "collides": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        0.00684,
+        -0.004652,
+        -0.078962
+      ],
+      "halfSizeM": [
+        0.163978,
+        0.120607,
+        0.0009
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        0.00684,
+        -0.125259,
+        -0.005003
+      ],
+      "halfSizeM": [
+        0.163978,
+        0.0009,
+        0.07486
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        0.171156,
+        -0.125259,
+        -0.002979
+      ],
+      "halfSizeM": [
+        0.075892,
+        0.0009,
+        0.012307
+      ],
+      "quat": [
+        0.763021,
+        0,
+        -0.646374,
+        0
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        -0.157352,
+        -0.125259,
+        -0.003505
+      ],
+      "halfSizeM": [
+        0.07562,
+        0.0009,
+        0.010587
+      ],
+      "quat": [
+        0.655202,
+        0,
+        -0.755454,
+        0
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        0.00684,
+        0.115955,
+        -0.005003
+      ],
+      "halfSizeM": [
+        0.163978,
+        0.0009,
+        0.07486
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        0.171156,
+        0.115955,
+        -0.002979
+      ],
+      "halfSizeM": [
+        0.075892,
+        0.0009,
+        0.012307
+      ],
+      "quat": [
+        0.763021,
+        0,
+        -0.646374,
+        0
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        -0.157352,
+        0.115955,
+        -0.003505
+      ],
+      "halfSizeM": [
+        0.07562,
+        0.0009,
+        0.010587
+      ],
+      "quat": [
+        0.655202,
+        0,
+        -0.755454,
+        0
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        0.183295,
+        -0.004652,
+        -0.005003
+      ],
+      "halfSizeM": [
+        0.0009,
+        0.120607,
+        0.075892
+      ],
+      "quat": [
+        0.996593,
+        0,
+        0.082482,
+        0
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        -0.167832,
+        -0.004652,
+        -0.005003
+      ],
+      "halfSizeM": [
+        0.0009,
+        0.120607,
+        0.07562
+      ],
+      "quat": [
+        0.997484,
+        0,
+        -0.070889,
+        0
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        0.00865,
+        0.120127,
+        0.084415
+      ],
+      "halfSizeM": [
+        0.19545,
+        0.004172,
+        0.014555
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        0.00865,
+        -0.12943,
+        0.084415
+      ],
+      "halfSizeM": [
+        0.19545,
+        0.00417,
+        0.014555
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        0.199936,
+        -0.004652,
+        0.084415
+      ],
+      "halfSizeM": [
+        0.004164,
+        0.120607,
+        0.014555
+      ],
+      "drawn": false
+    },
+    {
+      "type": "box",
+      "posM": [
+        -0.182663,
+        -0.004652,
+        0.084415
+      ],
+      "halfSizeM": [
+        0.004137,
+        0.120607,
+        0.014555
+      ],
+      "drawn": false
+    }
+  ],
+  "parts": [
+    {
+      "name": "handle",
+      "massKg": 0.031488,
+      "inertial": {
+        "comM": [
+          0.1289024,
+          0.053,
+          -0.0047439
+        ],
+        "inertiaKgM2": [
+          0.000297079,
+          0.000403699,
+          0.000107963,
+          0.0,
+          3.54026e-07,
+          0.0
+        ]
+      },
+      "posM": [
+        0.0022093,
+        0.0,
+        0.0350497
+      ],
+      "quat": [
+        0.0,
+        0.0,
+        0.7071068,
+        0.7071068
+      ],
+      "geoms": [
+        {
+          "type": "mesh",
+          "posM": [
+            0.0022093,
+            -0.0350497,
+            0.0
+          ],
+          "visual": {
+            "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/bucket/textured_objs_thickness/original-1/optimized_visuals/original-1_0.obj",
+            "sha256": "4182253dec15c7024bf2c4fa1fe365b3b932d29b97dc3ece44128f0da72c2590",
+            "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+          },
+          "scale": 0.25,
+          "color": "#000000",
+          "collides": false
+        },
+        {
+          "type": "mesh",
+          "posM": [
+            0.0022093,
+            -0.0350497,
+            0.0
+          ],
+          "visual": {
+            "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/bucket/textured_objs_thickness/original-1/optimized_visuals/original-1_1.obj",
+            "sha256": "2552023d9a9254bff9b533ea42fdd446d95224aaddfbb18970d84c00e56423b4",
+            "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+          },
+          "scale": 0.25,
+          "color": "#ff0000",
+          "collision": {
+            "cells": [
+              [
+                -0.0045,
+                0.1695
+              ],
+              1,
+              [
+                -0.12,
+                0.1105
+              ]
+            ]
+          }
+        }
+      ],
+      "joint": {
+        "type": "hinge",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "posM": [
+          -0.005,
+          0.055,
+          0.0
+        ],
+        "range": [
+          0.0,
+          3.1415927
+        ],
+        "damping": 0.01,
+        "frictionLoss": 0.01,
+        "armature": 0.01
+      }
+    }
+  ]
+}

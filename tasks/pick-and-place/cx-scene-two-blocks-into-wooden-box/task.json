@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-scene-two-blocks-into-wooden-box",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "wooden_box",
+        "positionM": [
+          0.5888,
+          0.0,
+          0.5355
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "blue_block",
+        "positionM": [
+          0.4274,
+          -0.15,
+          0.5255
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      },
+      {
+        "name": "red_block",
+        "positionM": [
+          0.4274,
+          0.15,
+          0.5255
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      },
+      {
+        "name": "green_block",
+        "positionM": [
+          0.59,
+          0.22,
+          0.5255
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.2
+      }
+    ]
+  },
+  "prompt": "Put both the blue block and the red block into the wooden box, leaving the green block untouched on the table.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "blue_block",
+      "red_block"
+    ],
+    "container": "wooden_box",
+    "restSpeedMS": 0.05,
+    "restTurnRadS": 0.6,
+    "leave": [
+      "green_block"
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 14400
+}

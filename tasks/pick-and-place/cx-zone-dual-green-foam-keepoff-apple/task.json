@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-zone-dual-green-foam-keepoff-apple",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "square_area",
+        "positionM": [
+          0.57,
+          0.16,
+          0.501
+        ],
+        "jitterXYM": 0.008,
+        "jitterYawRad": 0.05
+      },
+      {
+        "name": "discard_mat",
+        "positionM": [
+          0.57,
+          -0.16,
+          0.501
+        ],
+        "jitterXYM": 0.008,
+        "jitterYawRad": 0.05
+      },
+      {
+        "name": "green_block",
+        "positionM": [
+          0.42,
+          0.09,
+          0.5255
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "foam_block",
+        "positionM": [
+          0.42,
+          -0.09,
+          0.5205
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "apple",
+        "positionM": [
+          0.54,
+          0.0,
+          0.5419
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.2
+      }
+    ]
+  },
+  "prompt": "Place the green block onto the green square mat on the left, and place the yellow foam block onto the brown square mat on the right. Keep the dark red apple off both mats and move both hands clear.",
+  "success": {
+    "type": "place@1",
+    "objects": [
+      "green_block",
+      "foam_block"
+    ],
+    "zones": [
+      "square_area",
+      "discard_mat"
+    ],
+    "keepOff": [
+      "apple"
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 13200
+}

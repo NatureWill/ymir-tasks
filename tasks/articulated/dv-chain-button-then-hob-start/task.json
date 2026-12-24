@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "dv-chain-button-then-hob-start",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "push_button",
+        "positionM": [
+          0.47,
+          0.22,
+          0.52
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.05
+      },
+      {
+        "name": "hob_pot",
+        "positionM": [
+          0.56,
+          -0.08,
+          0.5
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.05
+      }
+    ]
+  },
+  "prompt": "Operate the kitchen control sequence: first press the red button on top of the small dark box on the left; then press the green start button at the front of the cooking hob on the right. Withdraw both hands.",
+  "success": {
+    "type": "sequence@1",
+    "steps": [
+      {
+        "kind": "joint",
+        "object": "push_button",
+        "joint": "button",
+        "max": -0.005
+      },
+      {
+        "kind": "joint",
+        "object": "hob_pot",
+        "joint": "start",
+        "max": -0.005
+      }
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 12000
+}

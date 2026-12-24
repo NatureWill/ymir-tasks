@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-scene-fruit-salad-leave-cutlery",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "enamel_bowl",
+        "positionM": [
+          0.54,
+          0.0026,
+          0.49965
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "apple",
+        "positionM": [
+          0.4357,
+          -0.1535,
+          0.5419
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      },
+      {
+        "name": "lime",
+        "positionM": [
+          0.44,
+          0.1501,
+          0.5252
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      },
+      {
+        "name": "ycb_fork",
+        "positionM": [
+          0.61,
+          0.2,
+          0.5005
+        ],
+        "jitterXYM": 0.008,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "ycb_knife",
+        "positionM": [
+          0.6157,
+          -0.2,
+          0.5173
+        ],
+        "rollRad": -1.5708,
+        "jitterXYM": 0.008,
+        "jitterYawRad": 0.1
+      }
+    ]
+  },
+  "prompt": "Prepare the fruit salad: put both the dark red apple and the small green lime into the red enamel bowl, leaving the silver fork and silver knife untouched on the table.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "apple",
+      "lime"
+    ],
+    "container": "enamel_bowl",
+    "restSpeedMS": 0.05,
+    "restTurnRadS": 0.6,
+    "leave": [
+      "ycb_fork",
+      "ycb_knife"
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 14400
+}

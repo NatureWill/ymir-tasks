@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-sort-apple-basket-soup-box",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "basket",
+        "positionM": [
+          0.6307,
+          0.21,
+          0.5005
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "wooden_box",
+        "positionM": [
+          0.6,
+          -0.21,
+          0.5355
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "apple",
+        "positionM": [
+          0.389,
+          0.08,
+          0.5419
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      },
+      {
+        "name": "tomato_soup_can",
+        "positionM": [
+          0.43,
+          -0.08,
+          0.55146
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      }
+    ]
+  },
+  "prompt": "Sort the two items into separate containers: first pick up the dark red apple and put it into the brown wicker basket on the left; then pick up the silver and red tomato soup can and put it into the wooden box on the right. Release both hands and leave both items inside.",
+  "success": {
+    "type": "sequence@1",
+    "steps": [
+      {
+        "kind": "inside",
+        "object": "apple",
+        "container": "basket",
+        "keep": true
+      },
+      {
+        "kind": "inside",
+        "object": "tomato_soup_can",
+        "container": "wooden_box",
+        "keep": true
+      }
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 14400
+}

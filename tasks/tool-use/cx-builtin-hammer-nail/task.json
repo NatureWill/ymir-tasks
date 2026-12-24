@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-builtin-hammer-nail",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "nail_board",
+        "positionM": [
+          0.55,
+          0.0,
+          0.52
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "rubber_mallet",
+        "positionM": [
+          0.5393,
+          0.3606,
+          0.5471
+        ],
+        "jitterXYM": 0.01,
+        "yawRad": 1.5702,
+        "pitchRad": 0.1305,
+        "rollRad": -1.5744
+      }
+    ]
+  },
+  "prompt": "Drive the nail into the wooden board with the rubber mallet that stands beside it on one flat face of its black head, its orange handle sloping down to the table away from the board. Take the mallet by its handle near the head and lift it with that face still pointing down, hold the face over the nail and strike the nail's head with it until the nail has gone at least 12 millimeters deeper. Never push the nail with your fingers. Then set the mallet down on the table and let go of it.",
+  "success": {
+    "type": "joint@1",
+    "object": "nail_board",
+    "joint": "nail",
+    "min": 0.012,
+    "released": true,
+    "tool": "rubber_mallet"
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

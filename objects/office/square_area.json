@@ -1,0 +1,5 @@
+{
+  "marker": true,
+  "color": "#3f8f6b",
+  "geoms": [{ "type": "box", "halfSizeM": [0.07, 0.07, 0.0005] }]
+}

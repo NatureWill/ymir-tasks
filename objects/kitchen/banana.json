@@ -1,0 +1,56 @@
+{
+  "massKg": 0.07,
+  "inertial": {
+    "comM": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "inertiaKgM2": [
+      0.000230388,
+      3.50408e-05,
+      0.000247277,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "friction": [
+    0.8,
+    0.005,
+    0.0001
+  ],
+  "color": "#4e4207",
+  "finish": {"roughness": 0.42, "metallic": 0},
+  "credit": "011_banana of the HandsOn benchmark's t26_place_fruit_in_bucket scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7)",
+  "linearDampingPerS": 0.4,
+  "angularDampingPerS": 2.0,
+  "angularSpeedLimitRadS": 0.523599,
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visual": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/lightwheel_ycb/banana/visuals/banana.obj",
+        "sha256": "0251e6504155b92b4165297d0a7ff8b98360776da2defb962ed4a34d4b973de0",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "texture": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/lightwheel_ycb/banana/visuals/T_banana_BC001.png",
+        "sha256": "63b4843b791429e7c5890809f513459435429f81d03b0f470fb059c198021316",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "collision": {
+        "cells": [
+          1,
+          8,
+          1
+        ]
+      }
+    }
+  ]
+}

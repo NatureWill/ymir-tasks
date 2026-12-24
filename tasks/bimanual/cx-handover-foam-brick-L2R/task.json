@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-handover-foam-brick-L2R",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "ycb_foam_brick",
+        "positionM": [
+          0.52,
+          0.19,
+          0.5005
+        ],
+        "jitterXYM": 0.015,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "pass_mat",
+        "positionM": [
+          0.52,
+          -0.19,
+          0.501
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      }
+    ]
+  },
+  "prompt": "Pick up the red foam brick with your left hand and lift it to the middle of the table. Take it with your right hand in the air, then let go with your left hand. Carry it with your right hand to the gray mat on the right side, set it down cleanly, release it, and move both hands clear.",
+  "success": {
+    "type": "handover@1",
+    "object": "ycb_foam_brick",
+    "target": "pass_mat",
+    "giver": "left",
+    "toleranceM": 0.045
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 14400
+}

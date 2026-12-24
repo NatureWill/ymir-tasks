@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "pick-up-object",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "tomato_soup_can",
+        "positionM": [
+          0.48,
+          -0.16,
+          0.552
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "apple",
+        "positionM": [
+          0.48,
+          0.2,
+          0.5424
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "sugar_box",
+        "positionM": [
+          0.66,
+          0.27,
+          0.5891
+        ],
+        "jitterXYM": 0.02,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "mug",
+        "positionM": [
+          0.67,
+          -0.22,
+          0.5419
+        ],
+        "jitterXYM": 0.02,
+        "jitterYawRad": 0.6
+      },
+      {
+        "name": "hammer",
+        "positionM": [
+          0.78,
+          0.05,
+          0.5171
+        ],
+        "yawRad": -1.5707963267948966,
+        "jitterXYM": 0.02,
+        "jitterYawRad": 0.15
+      }
+    ]
+  },
+  "prompt": "Find the silver cylindrical tomato soup can among the objects on the table. Close your fingers around its sides and lift it at least ten centimeters above its starting height. Keep it raised in your grasp until the task ends.",
+  "success": {
+    "type": "lift@1",
+    "object": "tomato_soup_can"
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

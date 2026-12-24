@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-plate-soup-can-clutter",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "plate",
+        "positionM": [
+          0.54,
+          0.14,
+          0.5125
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "tomato_soup_can",
+        "positionM": [
+          0.45,
+          -0.1,
+          0.55146
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "peach",
+        "positionM": [
+          0.58,
+          -0.16,
+          0.53345
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.15
+      }
+    ]
+  },
+  "prompt": "Pick up the silver and red tomato soup can and set it upright in the center of the red plate on the left, leaving the pink and yellow peach where it lies. Release and withdraw your hands.",
+  "success": {
+    "type": "stack@1",
+    "objects": [
+      "plate",
+      "tomato_soup_can"
+    ],
+    "ordered": true,
+    "maxOffsetM": 0.06,
+    "uprightRad": 0.35
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 12000
+}

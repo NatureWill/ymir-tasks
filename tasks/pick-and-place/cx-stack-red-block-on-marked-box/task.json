@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-stack-red-block-on-marked-box",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "marked_box",
+        "positionM": [
+          0.5,
+          0.13,
+          0.5165
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.15
+      },
+      {
+        "name": "red_block",
+        "positionM": [
+          0.47,
+          -0.12,
+          0.5255
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.25
+      }
+    ]
+  },
+  "prompt": "Leave the blue box with a red end on the table as the base. Pick up the red block and stack it centered on top of the blue box with a red end. Release it and move your hand clear.",
+  "success": {
+    "type": "stack@1",
+    "objects": [
+      "marked_box",
+      "red_block"
+    ],
+    "ordered": true,
+    "maxOffsetM": 0.045,
+    "uprightRad": 0.35
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 12000
+}

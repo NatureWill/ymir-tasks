@@ -1,0 +1,60 @@
+{
+  "massKg": 0.0446022,
+  "inertial": {
+    "comM": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "inertiaKgM2": [
+      8.63499e-06,
+      8.63499e-06,
+      8.63499e-06,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "friction": [
+    0.8,
+    0.005,
+    0.0001
+  ],
+  "color": "#646868",
+  "finish": {"roughness": 0.32, "metallic": 0},
+  "credit": "golf_ball of the HandsOn benchmark's t24_place_ball_in_bowl scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7)",
+  "linearDampingPerS": 0.12,
+  "angularDampingPerS": 0.8,
+  "angularSpeedLimitRadS": 0.523599,
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visual": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/lightwheel_ycb/golf_ball/visuals/golf_ball.obj",
+        "sha256": "3a90eabc6c117968b8159ab2525f5323d7d6f2bd89dc6a1d55e35c67a18db975",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "texture": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/lightwheel_ycb/golf_ball/visuals/T_golf_ball_BC001.png",
+        "sha256": "7bf7e4d12a63b7f65e9e7c488bd7cbb4477145c67e0c8f078056b32615702a42",
+        "license": "MIT as part of HandsOn, whose NOTICE states no separate terms for this file"
+      },
+      "collides": false
+    },
+    {
+      "type": "sphere",
+      "posM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radiusM": 0.022,
+      "drawn": false
+    }
+  ]
+}

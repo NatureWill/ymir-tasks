@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "cx-builtin-press-lamp-switch",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "desk_lamp",
+        "positionM": [
+          0.52,
+          -0.08,
+          0.5
+        ],
+        "jitterXYM": 0.03,
+        "jitterYawRad": 0.5
+      }
+    ]
+  },
+  "prompt": "Turn on the red desk lamp: press the small black switch on its round base all the way down with one fingertip, then lift your finger off. Touch nothing else of the lamp and do not move it.",
+  "success": {
+    "type": "joint@1",
+    "joint": "switch",
+    "max": -0.0035,
+    "released": true,
+    "fingertip": true,
+    "maxShiftM": 0.005
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 6000
+}

@@ -1,0 +1,23 @@
+{
+  "massKg": 0.4,
+  "friction": [0.7, 0.004, 0.0001],
+  "color": "#7a5230",
+  "finish": {"roughness": 0.3, "metallic": 0},
+  "credit": "wicker_basket_01 by Poly Haven (polyhaven.com/a/wicker_basket_01), CC0, its 1k glTF with the 1k PNG diffuse map, turned from glTF Y-up to Z-up",
+  "interiorM": [
+    [-0.117, -0.155, 0.0185],
+    [0.117, 0.155, 0.1174]
+  ],
+  "geoms": [
+    {"type": "box", "posM": [0, 0, 0.0102], "halfSizeM": [0.117, 0.152, 0.0083], "drawn": false},
+    {
+      "type": "mesh",
+      "collision": {"cells": [[-0.14827, -0.05027, 0.04973, 0.14773], [0.018583], [-0.112435, -0.000435, 0.111565]]},
+      "posM": [0.000435, 0.00027, 0.000917],
+      "quat": [0.5, 0.5, 0.5, 0.5],
+      "visual": {"url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wicker_basket_01/wicker_basket_01_1k.gltf", "sha256": "9ad86c33f00f46a18c9bc8bfc28c0036090ee819f7270d0028ec408512c04094", "license": "CC0-1.0"},
+      "buffer": {"url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wicker_basket_01/wicker_basket_01.bin", "sha256": "8e96025ffcdc64a7e75d1aa980f2491b1219912a4554272cd1e192a966c399f8", "license": "CC0-1.0"},
+      "texture": {"url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/wicker_basket_01/wicker_basket_01_diff_1k.png", "sha256": "c8c68f9412099f78f248b083fbd971e6e25b0702438dbbeb0eed5b1d9dc33a14", "license": "CC0-1.0"}
+    }
+  ]
+}
