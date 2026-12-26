@@ -14,6 +14,7 @@ LOCAL_DIR = ROOT / "assets/local"
 LOCAL_MANIFEST = LOCAL_DIR / "manifest.json"
 DEFAULT_CACHE = ROOT / "ymir/artifacts/object-cache"
 PREPARE_ASSETS = ROOT / "ymir/scripts/prepare_assets.py"
+DEFAULT_MIRROR = "https://nw-sim-public-assets.oss-cn-beijing.aliyuncs.com/ymir/cache"
 
 
 def seed_local_cache(cache: Path) -> None:
@@ -48,6 +49,7 @@ def parse_cache_arg(argv: list[str]) -> Path:
 
 def main() -> None:
     extra = sys.argv[1:]
+    os.environ.setdefault("YMIR_ASSET_MIRROR", DEFAULT_MIRROR)
     cache = parse_cache_arg(extra)
     seed_local_cache(cache)
     cmd = [
