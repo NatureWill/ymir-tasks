@@ -11,7 +11,14 @@ Ymir's [instructions](ymir/AGENTS.md) apply here too. This file adds what is spe
   `lab`, `workshop`, `games`, `benchmarks`), compiled into the `ymir-tasks` library under Ymir's MuJoCo
   version. Object stems must remain globally unique across this repository and Ymir's built-in `objects` library.
 - `assets/local/`: tracked binaries for original models without an external host, seeded into the object cache by
-  `scripts/prepare_objects.py`. External assets must be pinned by public HTTPS URL, SHA-256, and license.
+  `scripts/prepare_objects.py`. External assets must be pinned by public HTTPS URL, SHA-256, and license (do not add
+  large object meshes/textures to Git LFS).
+- **Public OSS hosting (`oss://nw-sim-public-assets`, `oss-cn-beijing`):** License-cleared open-source assets hosted by
+  NatureWill live under the dedicated `ymir/` prefix (`ymir/objects/<name>/v<N>/...`, `ymir/looks/...`, and the
+  content-addressed mirror `ymir/cache/<sha256>`). `scripts/prepare_objects.py` defaults `YMIR_ASSET_MIRROR` to
+  `https://nw-sim-public-assets.oss-cn-beijing.aliyuncs.com/ymir/cache` so downloads unify on anonymous HTTPS OSS while
+  retaining upstream provenance URLs and SHA-256 digests in each JSON file. Pass `-- --task <task.json>` or
+  `-- --only <names>` (with optional `--merge`) to prepare only the objects needed by a task.
 - `rules/`: shared success rules and JSON Schemas used by the curated tasks.
 - `catalog/`: machine-readable manifests (`tasks_50_manifest.json`, `placeable_assets_73.json`, `task_bank.json`) and
   thumbnails (`catalog/thumbs/`).
