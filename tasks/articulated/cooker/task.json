@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "cooker",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "hob_pot",
+        "positionM": [
+          0.55,
+          -0.02,
+          0.5
+        ],
+        "jitterXYM": 0.03,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "pot_lid",
+        "positionM": [
+          0.55,
+          -0.02,
+          0.6715
+        ],
+        "jitterWith": "hob_pot",
+        "jitterYawRad": 0.6
+      },
+      {
+        "name": "apple",
+        "positionM": [
+          0.52,
+          -0.41,
+          0.5424
+        ],
+        "jitterXYM": 0.02,
+        "jitterYawRad": 3.14
+      }
+    ]
+  },
+  "prompt": "Cook the dark red apple in the pot on the hob. Lift the lid off the pot by its handle and keep it aside, put the apple into the pot and let go of it, put the lid back on the pot, and then press the green start button at the front of the hob once. Leave the apple in the pot, the lid on it and both hands off everything.",
+  "success": {
+    "type": "sequence@1",
+    "steps": [
+      {
+        "kind": "off",
+        "object": "pot_lid",
+        "container": "hob_pot"
+      },
+      {
+        "kind": "inside",
+        "object": "apple",
+        "container": "hob_pot",
+        "keep": true
+      },
+      {
+        "kind": "on",
+        "object": "pot_lid",
+        "container": "hob_pot",
+        "toleranceM": 0.007,
+        "keep": true
+      },
+      {
+        "kind": "joint",
+        "object": "hob_pot",
+        "joint": "start",
+        "max": -0.006
+      }
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

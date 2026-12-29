@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "w3-drawer-store-golf-ball",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "drawer_cabinet",
+        "positionM": [
+          0.72,
+          0.07,
+          0.5
+        ],
+        "jitterXYM": 0.018
+      },
+      {
+        "name": "golf_ball",
+        "positionM": [
+          0.42,
+          -0.18,
+          0.5225
+        ],
+        "jitterXYM": 0.02
+      }
+    ]
+  },
+  "prompt": "Pull the drawer open, store the golf ball inside the drawer, and close the drawer completely.",
+  "success": {
+    "type": "sequence@1",
+    "steps": [
+      {
+        "kind": "joint",
+        "object": "drawer_cabinet",
+        "joint": "drawer",
+        "min": 0.09
+      },
+      {
+        "kind": "inside",
+        "object": "golf_ball",
+        "container": "drawer_cabinet",
+        "keep": true
+      },
+      {
+        "kind": "joint",
+        "object": "drawer_cabinet",
+        "joint": "drawer",
+        "max": 0.01,
+        "keep": true
+      }
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

@@ -1,0 +1,8 @@
+{
+  "marker": true,
+  "color": "#62676c",
+  "geoms": [
+    { "type": "box", "posM": [-0.03, 0, 0], "halfSizeM": [0.01, 0.03, 0.0005] },
+    { "type": "box", "posM": [0.01, 0, 0], "halfSizeM": [0.03, 0.01, 0.0005] }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "w5-contrast-desk-tile-dish",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "wooden_box",
+        "positionM": [
+          0.65,
+          0.3,
+          0.535
+        ],
+        "jitterXYM": 0.01
+      },
+      {
+        "name": "pink_dish",
+        "positionM": [
+          0.64,
+          -0.28,
+          0.5005
+        ],
+        "jitterXYM": 0.01
+      },
+      {
+        "name": "desk_lamp",
+        "positionM": [
+          0.56,
+          0.0,
+          0.5
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.3
+      },
+      {
+        "name": "foam_block",
+        "positionM": [
+          0.4,
+          0.3,
+          0.5205
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.6
+      },
+      {
+        "name": "blue_cube",
+        "positionM": [
+          0.4,
+          0.14,
+          0.5155
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 1.0
+      },
+      {
+        "name": "dots_1",
+        "positionM": [
+          0.4,
+          -0.16,
+          0.513
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.2,
+        "yawRad": -1.5708
+      },
+      {
+        "name": "golf_ball",
+        "positionM": [
+          0.4,
+          -0.32,
+          0.5225
+        ],
+        "jitterXYM": 0.012
+      }
+    ]
+  },
+  "prompt": "On the office desk, pinch only the one-dot mahjong tile and place it onto the right pink dish. Leave all other items untouched.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "dots_1"
+    ],
+    "container": "pink_dish",
+    "leave": [
+      "foam_block",
+      "blue_cube",
+      "golf_ball"
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

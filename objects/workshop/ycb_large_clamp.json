@@ -1,0 +1,32 @@
+{
+  "massKg": 0.16,
+  "friction": [
+    0.65,
+    0.005,
+    0.0002
+  ],
+  "color": "#2d3138",
+  "credit": "051_large_clamp from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.01453,
+        0.00821,
+        0.00049
+      ],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/051_large_clamp/google_16k/textured.glb.orig",
+        "sha256": "fa492bcd4c8650f7f3e5ed7c5160e2f5599aed84167c42ef2429a9f07c59f073",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          2,
+          3,
+          1
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "boost-lang-fruit-pair-both",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "bowl",
+        "positionM": [
+          0.62,
+          0.24,
+          0.5001
+        ],
+        "jitterXYM": 0.012
+      },
+      {
+        "name": "basket",
+        "positionM": [
+          0.66,
+          -0.24,
+          0.5005
+        ],
+        "jitterXYM": 0.01
+      },
+      {
+        "name": "apple",
+        "positionM": [
+          0.43,
+          0.32,
+          0.5424
+        ],
+        "jitterXYM": 0.012
+      },
+      {
+        "name": "pear",
+        "positionM": [
+          0.43,
+          0.15,
+          0.5005
+        ],
+        "jitterXYM": 0.012
+      },
+      {
+        "name": "peach",
+        "positionM": [
+          0.41,
+          -0.03,
+          0.5339
+        ],
+        "jitterXYM": 0.012
+      },
+      {
+        "name": "lime",
+        "positionM": [
+          0.41,
+          -0.2,
+          0.5255
+        ],
+        "jitterXYM": 0.012
+      },
+      {
+        "name": "orange",
+        "positionM": [
+          0.41,
+          -0.37,
+          0.5375
+        ],
+        "jitterXYM": 0.012
+      }
+    ]
+  },
+  "prompt": "Put the apple into the left bowl and the peach into the right basket. Leave the other fruits where they are.",
+  "success": {
+    "type": "sequence@1",
+    "steps": [
+      {
+        "kind": "inside",
+        "object": "apple",
+        "container": "bowl",
+        "keep": true
+      },
+      {
+        "kind": "inside",
+        "object": "peach",
+        "container": "basket",
+        "keep": true
+      }
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 24000
+}

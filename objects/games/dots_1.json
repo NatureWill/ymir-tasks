@@ -1,0 +1,11 @@
+{
+  "massKg": 0.09,
+  "friction": [0.7, 0.004, 0.0001],
+  "color": "#f0e9d6",
+  "geoms": [
+    {"type": "box", "halfSizeM": [0.02, 0.027, 0.013]},
+    {"type": "box", "collides": false, "color": "#2f7d57", "posM": [0, 0, -0.00795], "halfSizeM": [0.0203, 0.0273, 0.00535]},
+    {"type": "cylinder", "collides": false, "color": "#1d3a8a", "posM": [0, 0, 0.0131], "radiusM": 0.0128, "halfHeightM": 0.0002},
+    {"type": "cylinder", "collides": false, "color": "#b3202a", "posM": [0, 0, 0.0133], "radiusM": 0.0056, "halfHeightM": 0.0002}
+  ]
+}

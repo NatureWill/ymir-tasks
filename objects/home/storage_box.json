@@ -1,0 +1,23 @@
+{
+  "massKg": 0.35,
+  "friction": [0.6, 0.004, 0.0001],
+  "color": "#c9a878",
+  "finish": {"roughness": 0.3, "metallic": 0},
+  "geoms": [
+    { "type": "box", "posM": [0, 0, -0.032], "halfSizeM": [0.06, 0.09, 0.003] },
+    { "type": "box", "posM": [-0.057, 0, 0.003], "halfSizeM": [0.003, 0.09, 0.032] },
+    { "type": "box", "posM": [0.057, 0, 0.003], "halfSizeM": [0.003, 0.09, 0.032] },
+    { "type": "box", "posM": [0, 0.087, 0.003], "halfSizeM": [0.054, 0.003, 0.032] },
+    { "type": "box", "posM": [0, -0.087, 0.003], "halfSizeM": [0.054, 0.003, 0.032] }
+  ],
+  "parts": [
+    {
+      "name": "lid",
+      "massKg": 0.12,
+      "color": "#9a7246",
+      "posM": [0.06, 0, 0.035],
+      "geoms": [{ "type": "box", "posM": [-0.07, 0, 0.004], "halfSizeM": [0.07, 0.093, 0.004] }],
+      "joint": { "type": "hinge", "axis": [0, 1, 0], "range": [0, 1.83], "damping": 0.01, "frictionLoss": 0.004 }
+    }
+  ]
+}

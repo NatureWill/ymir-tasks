@@ -1,0 +1,20 @@
+{
+  "massKg": 0.603,
+  "friction": [0.7, 0.004, 0.0001],
+  "color": "#e2b316",
+  "credit": "006_mustard_bottle from the YCB Object and Model Set (Calli et al., ycbbenchmarks.com), as post-processed for habitat-sim in the Hugging Face dataset ai-habitat/ycb",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [0.0153, 0.0235, -0.0925],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/006_mustard_bottle/google_16k/textured.glb.orig",
+        "sha256": "ebac2df8b9942718e00459cb37d182f2f8d3d56606fcf393ba857ffe4265c2e0",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [1, 1, 12]
+      }
+    }
+  ]
+}

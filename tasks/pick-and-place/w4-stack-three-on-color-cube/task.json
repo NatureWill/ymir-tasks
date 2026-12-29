@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "w4-stack-three-on-color-cube",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "color_cube",
+        "positionM": [
+          0.55,
+          0.0,
+          0.528
+        ],
+        "jitterXYM": 0.02,
+        "jitterYawRad": 0.4
+      },
+      {
+        "name": "red_cube",
+        "positionM": [
+          0.44,
+          0.2,
+          0.5155
+        ],
+        "jitterXYM": 0.02,
+        "jitterYawRad": 1.5
+      },
+      {
+        "name": "blue_cube",
+        "positionM": [
+          0.44,
+          -0.2,
+          0.5155
+        ],
+        "jitterXYM": 0.02,
+        "jitterYawRad": 1.5
+      }
+    ]
+  },
+  "prompt": "Build a three-cube tower in the center by stacking the red cube and blue cube onto the multicolored cube.",
+  "success": {
+    "type": "stack@1",
+    "objects": [
+      "color_cube",
+      "red_cube",
+      "blue_cube"
+    ],
+    "bottom": "color_cube"
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 24000
+}

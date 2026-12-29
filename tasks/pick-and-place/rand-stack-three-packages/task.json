@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "rand-stack-three-packages",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "small_package_box_1",
+        "positionM": [
+          0.54,
+          0.0,
+          0.5158
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "small_package_box_2",
+        "positionM": [
+          0.44,
+          0.18,
+          0.5158
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "small_package_box_3",
+        "positionM": [
+          0.44,
+          -0.18,
+          0.5158
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "apple",
+        "positionM": [
+          0.64,
+          -0.36,
+          0.5424
+        ],
+        "jitterXYM": 0.02
+      }
+    ]
+  },
+  "prompt": "Stack the three small package boxes into a single three-layer vertical tower with the center box at the bottom.",
+  "success": {
+    "type": "stack@1",
+    "objects": [
+      "small_package_box_1",
+      "small_package_box_2",
+      "small_package_box_3"
+    ],
+    "bottom": "small_package_box_1"
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 24000
+}

@@ -1,0 +1,95 @@
+{
+  "massKg": 1.5,
+  "friction": [
+    0.7,
+    0.004,
+    0.0001
+  ],
+  "color": "#cdbb98",
+  "credit": "Pot075 from the NVIDIA PhysicalAI-Robotics-Manipulation-Objects-Kitchen-MJCF dataset (objects_lightwheel/pot.zip), made by Lightwheel",
+  "geoms": [
+    {
+      "type": "cylinder",
+      "posM": [
+        0,
+        0.160565,
+        0.150535
+      ],
+      "quat": [
+        0.7071068,
+        0,
+        0.7071068,
+        0
+      ],
+      "radiusM": 0.00782,
+      "halfHeightM": 0.04641,
+      "drawn": false,
+      "affordance": "handle"
+    },
+    {
+      "type": "cylinder",
+      "posM": [
+        0,
+        -0.160565,
+        0.150535
+      ],
+      "quat": [
+        0.7071068,
+        0,
+        0.7071068,
+        0
+      ],
+      "radiusM": 0.00782,
+      "halfHeightM": 0.04641,
+      "drawn": false,
+      "affordance": "handle"
+    },
+    {
+      "type": "mesh",
+      "scale": 0.85,
+      "quat": [
+        0.7071068,
+        0,
+        0,
+        0.7071068
+      ],
+      "visual": {
+        "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-Manipulation-Objects-Kitchen-MJCF/resolve/420a04af939c34873e6839a586b70844baf28aab/objects_lightwheel/pot.zip",
+        "member": "pot/Pot075/visual/Pot075.obj",
+        "sha256": "1d8171fb31c8a48738d9ed9c2773dc83374c51e0d6587ac110e25a2c969437d1",
+        "license": "CC-BY-4.0"
+      },
+      "texture": {
+        "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-Manipulation-Objects-Kitchen-MJCF/resolve/420a04af939c34873e6839a586b70844baf28aab/objects_lightwheel/pot.zip",
+        "member": "pot/Pot075/visual/T_Pot075_BC001.png",
+        "sha256": "d14edbf177a392325066b3561df1f9b7ab96448d90645abbbbfd8fe4a85d8959",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          [
+            -0.15,
+            -0.1175,
+            0.1175,
+            0.15
+          ],
+          1,
+          [
+            0.006,
+            0.015,
+            0.03,
+            0.06,
+            0.117,
+            0.134
+          ]
+        ],
+        "sectors": 24,
+        "throughM": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

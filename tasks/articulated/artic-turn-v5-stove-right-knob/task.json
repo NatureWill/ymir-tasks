@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "artic-turn-v5-stove-right-knob",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "v5_dual_stove",
+        "positionM": [
+          0.54,
+          0.0,
+          0.5005
+        ],
+        "jitterXYM": 0.015,
+        "jitterYawRad": 0.15
+      }
+    ]
+  },
+  "prompt": "Turn the right rotary knob on the black dual stove clockwise past halfway, then let go.",
+  "success": {
+    "type": "joint@1",
+    "joint": "knob_right",
+    "min": 0.8,
+    "released": true
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 10800
+}

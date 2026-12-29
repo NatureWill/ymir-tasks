@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "dv-mech-close-storage-box",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "storage_box",
+        "positionM": [
+          0.5,
+          0.0,
+          0.535
+        ],
+        "jitterXYM": 0.015,
+        "joints": {
+          "lid": 1.65
+        }
+      }
+    ]
+  },
+  "prompt": "Gently lower and close the open hinged lid of the small tan wooden storage box until it lies shut on the box, then take your hand away.",
+  "success": {
+    "type": "joint@1",
+    "object": "storage_box",
+    "joint": "lid",
+    "max": 0.12,
+    "released": true
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 11000
+}

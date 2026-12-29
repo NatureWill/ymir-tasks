@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "rand-bimanual-relay-to-bowl",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "pass_mat",
+        "positionM": [
+          0.48,
+          0.0,
+          0.5005
+        ],
+        "jitterXYM": 0.01
+      },
+      {
+        "name": "pink_cube",
+        "positionM": [
+          0.45,
+          0.25,
+          0.525
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "bowl",
+        "positionM": [
+          0.56,
+          -0.24,
+          0.5001
+        ],
+        "jitterXYM": 0.02
+      }
+    ]
+  },
+  "prompt": "Use the left hand to carry the pink cube onto the center mat, then use the right hand to pick it up and place it into the right bowl.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "pink_cube"
+    ],
+    "container": "bowl",
+    "restSpeedMS": 0.025,
+    "restTurnRadS": 0.35
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 21000
+}

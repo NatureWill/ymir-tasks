@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "builtin-stack-blocks",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "blue_block",
+        "positionM": [
+          0.52,
+          0.1,
+          0.525
+        ]
+      },
+      {
+        "name": "red_block",
+        "positionM": [
+          0.52,
+          -0.08,
+          0.525
+        ]
+      }
+    ]
+  },
+  "prompt": "Leave the red block on the table as the base. Grasp the blue block by its sides, lift it above the red block and lower it onto the center. Release it and move your hand clear so the stack stands on its own.",
+  "success": {
+    "type": "stack@1",
+    "anytime": true
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

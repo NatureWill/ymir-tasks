@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "push-t",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "t_block",
+        "positionM": [
+          0.49,
+          0.13,
+          0.5075
+        ],
+        "yawRad": 2.2,
+        "jitterXYM": 0.02,
+        "jitterYawRad": 0.5
+      },
+      {
+        "name": "t_pad",
+        "positionM": [
+          0.57,
+          -0.03,
+          0.5005
+        ],
+        "yawRad": 3.141592653589793,
+        "jitterXYM": 0.015,
+        "jitterYawRad": 0.2
+      }
+    ]
+  },
+  "prompt": "Slide the red T-shaped block onto the gray T-shaped pad, keeping the block flat on the table. Push against the ends of the crossbar to turn it until the stem and both ends line up with the pad. Move your hand clear and leave the block in place.",
+  "success": {
+    "type": "align@1",
+    "object": "t_block",
+    "target": "t_pad"
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

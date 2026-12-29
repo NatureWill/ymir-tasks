@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "w5-contrast-shop-block-box",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "drawer_cabinet",
+        "positionM": [
+          0.72,
+          0.04,
+          0.5
+        ],
+        "jitterXYM": 0.01
+      },
+      {
+        "name": "wooden_box",
+        "positionM": [
+          0.62,
+          0.38,
+          0.535
+        ],
+        "jitterXYM": 0.01
+      },
+      {
+        "name": "bowl",
+        "positionM": [
+          0.62,
+          -0.32,
+          0.5001
+        ],
+        "jitterXYM": 0.01
+      },
+      {
+        "name": "red_cube",
+        "positionM": [
+          0.42,
+          -0.18,
+          0.5155
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.4
+      },
+      {
+        "name": "building_block_18",
+        "positionM": [
+          0.4,
+          0.34,
+          0.5155
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 1.0
+      },
+      {
+        "name": "tennis_ball",
+        "positionM": [
+          0.4,
+          -0.36,
+          0.5345
+        ],
+        "jitterXYM": 0.012
+      },
+      {
+        "name": "lime",
+        "positionM": [
+          0.4,
+          0.14,
+          0.5255
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 1.0
+      }
+    ]
+  },
+  "prompt": "In the workshop scene, pick only the wooden building block and place it into the left wooden box. Leave the drawer, red cube, tennis ball, and lime untouched.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "building_block_18"
+    ],
+    "container": "wooden_box",
+    "leave": [
+      "red_cube",
+      "tennis_ball",
+      "lime"
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

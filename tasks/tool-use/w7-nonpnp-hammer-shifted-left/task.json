@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "w7-nonpnp-hammer-shifted-left",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "nail_board",
+        "positionM": [
+          0.55,
+          0.03,
+          0.52
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "rubber_mallet",
+        "positionM": [
+          0.5393,
+          0.3606,
+          0.5471
+        ],
+        "jitterXYM": 0.01,
+        "yawRad": 1.5702,
+        "pitchRad": 0.1305,
+        "rollRad": -1.5744
+      },
+      {
+        "name": "blue_cube",
+        "positionM": [
+          0.4,
+          -0.32,
+          0.5155
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 1.5
+      }
+    ]
+  },
+  "prompt": "Pick up the rubber mallet by its handle and strike the nail into the nail board positioned slightly to the left.",
+  "success": {
+    "type": "joint@1",
+    "object": "nail_board",
+    "joint": "nail",
+    "min": 0.012,
+    "released": true,
+    "tool": "rubber_mallet"
+  },
+  "episodes": {
+    "seeds": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004
+    ]
+  },
+  "horizonTicks": 22000
+}

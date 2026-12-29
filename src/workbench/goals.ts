@@ -1,6 +1,7 @@
 import { isObject } from 'ymir/src/sim/contract';
 import type { AddedRules, Goal } from 'ymir/src/sim/rules';
 import { addPresentation, degrees, mm, type Presentation } from 'ymir/src/web/goals';
+import { align } from '../../rules/align';
 import { carry } from '../../rules/carry';
 import { handover } from '../../rules/handover';
 import { defaultMinRiseM } from '../../rules/lift';
@@ -193,6 +194,21 @@ const goals: { [K in keyof AddedRules]: Presentation<Extract<Goal, { type: K }>>
         .replace('{n}', String(result.stepsReached ?? 0))
         .replace('{total}', String(goal.steps.length))
         .replace('{most}', String(result.mostStepsReached ?? 0)),
+  },
+  'align@1': {
+    goal({ t, objectName }, { success, object }, short) {
+      const defaults = align.defaults!;
+      return t(short ? 'goalAlignShort' : 'goalAlign')
+        .replace('{object}', objectName(object))
+        .replace('{target}', objectName(String(success.target)))
+        .replace('{mm}', String(Number((Number(success.toleranceM ?? defaults.toleranceM) * 1000).toFixed(1))))
+        .replace('{deg}', degrees(Number(success.toleranceRad ?? defaults.toleranceRad)));
+    },
+    metric: ({ t }, _goal, result) =>
+      t('alignedBy')
+        .replace('{mm}', mm(result.positionErrorM))
+        .replace('{deg}', degrees(result.yawErrorRad))
+        .replace('{lift}', mm(result.peakLiftM)),
   },
 };
 
