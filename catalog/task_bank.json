@@ -7,8 +7,8 @@
   "shortZh": "精选 52 题",
   "shortEn": "Curated 52",
   "generatedAt": "2026-12-29T14:59:46+08:00",
-  "descriptionZh": "精选的 52 道高多样性灵巧操作评测任务（覆盖 5 类技能目录 / 9 种判定规则，面向 Natura-1 评测），使用 73 个开源逻辑资产；配套 90 个可自由摆放的开源场景资产。",
-  "descriptionEn": "52 curated diverse dexterous manipulation tasks for Natura-1 evaluation, covering 5 skill directories and 9 Ymir rules. They use 73 of the 90 open-source placeable logical assets.",
+  "descriptionZh": "精选的 52 道高多样性灵巧操作评测任务（覆盖 5 类技能目录 / 9 种判定规则，面向 Natura-1 评测），使用全部 73 个可自由摆放的开源逻辑资产。",
+  "descriptionEn": "52 curated diverse dexterous manipulation tasks for Natura-1 evaluation, covering 5 skill directories and 9 Ymir rules. They use all 73 open-source placeable logical assets.",
   "categories": [
     {
       "id": "pick-and-place",

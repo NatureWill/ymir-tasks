@@ -21,8 +21,8 @@ Ymir's [instructions](ymir/AGENTS.md) apply here too. This file adds what is spe
   `-- --only <names>` (with optional `--merge`) to prepare only the objects needed by a task.
 - `rules/`: shared success rules and JSON Schemas used by the curated tasks. Register each rule in `src/register.ts`,
   present it in `src/workbench/goals.ts`, and add its strings to `src/workbench/locale.ts`.
-- `catalog/`: machine-readable manifests of the 52 curated tasks and the 90 logical assets (112 raw objects)
-  (`tasks_52_manifest.json`, `placeable_assets_90.json`, `task_bank.json`) and one start-scene thumbnail for each task
+- `catalog/`: machine-readable manifests of the 52 curated tasks and the 73 logical assets (88 raw objects)
+  (`tasks_52_manifest.json`, `placeable_assets_73.json`, `task_bank.json`) and one start-scene thumbnail for each task
   (`catalog/thumbs/<id>.jpg`). Keep the manifest ranks, `src/workbench/index.ts`, and the thumbnails in the same
   #1-#52 order.
 - `ymir/`: pinned Ymir submodule. Do not edit files inside `ymir/` from this repository.

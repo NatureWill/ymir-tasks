@@ -1,10 +1,8 @@
 # Tracked local mesh assets
 
-These original parametric models and surface artworks are not hosted on an external third-party dataset, so their
-`.glb` files are tracked directly in this repository and seeded into `ymir/artifacts/object-cache/` by
-`scripts/prepare_objects.py` before compiling the `ymir-tasks` object library.
+This directory holds `.glb` files of original models that have no external host. No object needs one at present, so
+`manifest.json` lists no files.
 
-| File | Object | Provenance | License |
-| --- | --- | --- | --- |
-| `amber_wash.glb` | `objects/home/amber_wash.json` | Original parametric model and surface artwork by Nature Will | CC-BY-4.0 |
-| `oat_mug.glb` | `objects/kitchen/oat_mug.json` | Original parametric model and surface artwork by Nature Will | CC-BY-4.0 |
+To add one, place the file here and add its `file`, `sha256`, and `license` to `manifest.json`.
+`scripts/prepare_objects.py` checks each listed file and seeds it into `ymir/artifacts/object-cache/` before compiling
+the `ymir-tasks` object library.
