@@ -25,9 +25,17 @@ const summary = await inWorkbench(async (page) => {
         hint: (b as HTMLElement).title,
       }))
     );
+    // The picker offers no Teacher filter or badge.
+    assert.equal(await page.locator('#task-filters [data-filter="teacher"]').count(), 0);
+    assert.equal(await page.locator('#task-picker .tpk-badge.teacher').count(), 0);
+    assert(!/Teacher|有示教/.test(await page.locator('#task-picker').innerText()));
     await page.locator('#task-picker-close').click();
     return items;
   };
+
+  // Evaluation offers no Teacher policy.
+  assert.equal(await page.locator('#policy').count(), 1);
+  assert.equal(await page.locator('#policy [data-value="teacher"]').count(), 0);
 
   const en = await rows();
   await page.locator('#language').click();
@@ -35,16 +43,19 @@ const summary = await inWorkbench(async (page) => {
   await page.locator('#language').click();
 
   for (const list of [en, zh]) {
-    assert(list.length >= 52, `expected at least 52 listed tasks, got ${list.length}`);
-    for (const entry of manifest.tasks) {
-      assert(list.some((row) => row.id === entry.id), `missing task ${entry.id} in workbench picker`);
+    // The picker lists Ymir's two built-in stacking examples, then the 52 curated tasks in their delivery order.
+    assert.equal(list.length, 54);
+    assert.deepEqual(
+      list.map((row) => row.id),
+      ['stack-blocks', 'stack-three-blocks', ...manifest.tasks.map((entry) => entry.id)]
+    );
+    for (const absent of ['drop-block', 'push-block']) {
+      assert(!list.some((row) => row.id === absent), `${absent} is in the workbench picker`);
     }
     for (const row of list) {
       assert(!/@\d|undefined/.test(row.text + row.hint) && row.text.trim().includes('\n'), JSON.stringify(row));
     }
-    // The picker lists the 52 curated tasks in their delivery order, after Ymir's built-in examples.
-    const curated = list.filter((row) => manifest.tasks.some((entry) => entry.id === row.id)).map((row) => row.id);
-    assert.deepEqual(curated, manifest.tasks.map((entry) => entry.id));
+    const curated = list.slice(2).map((row) => row.id);
     assert.equal(curated[0], 'cx-tower-rgb-red-green-blue');
     assert.equal(curated[9], 'cx-bimanual-lift-dustbin');
     assert.equal(curated[51], 'push-t');
