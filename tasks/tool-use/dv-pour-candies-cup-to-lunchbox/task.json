@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "dv-pour-candies-cup-to-lunchbox",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "purple_cup",
+        "positionM": [
+          0.5,
+          0.17,
+          0.5361
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "ho_lunchbox",
+        "positionM": [
+          0.44,
+          -0.09,
+          0.5005
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.05
+      },
+      {
+        "name": "candy_4",
+        "positionM": [
+          0.493,
+          0.1632,
+          0.515
+        ],
+        "jitterWith": "purple_cup"
+      },
+      {
+        "name": "candy_5",
+        "positionM": [
+          0.5074,
+          0.1765,
+          0.515
+        ],
+        "jitterWith": "purple_cup"
+      },
+      {
+        "name": "candy_6",
+        "positionM": [
+          0.4934,
+          0.1772,
+          0.515
+        ],
+        "jitterWith": "purple_cup"
+      },
+      {
+        "name": "candy_7",
+        "positionM": [
+          0.507,
+          0.1625,
+          0.515
+        ],
+        "jitterWith": "purple_cup"
+      }
+    ]
+  },
+  "prompt": "Pour the small round sweets from the purple plastic cup into the light blue lunchbox. Lift the cup, hold it above the light blue lunchbox, and tip it until at least two sweets roll inside. Then stand the cup upright on the table and let go.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "candy_4",
+      "candy_5",
+      "candy_6",
+      "candy_7"
+    ],
+    "container": "ho_lunchbox",
+    "from": "purple_cup",
+    "minCount": 2,
+    "maxShiftM": 0.03
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 15000
+}

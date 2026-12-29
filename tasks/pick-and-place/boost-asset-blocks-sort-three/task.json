@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "boost-asset-blocks-sort-three",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "wooden_box",
+        "positionM": [
+          0.64,
+          0.2,
+          0.535
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "pink_dish",
+        "positionM": [
+          0.6,
+          -0.2,
+          0.5005
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "building_block_17",
+        "positionM": [
+          0.43,
+          0.26,
+          0.5154
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "building_block_18",
+        "positionM": [
+          0.43,
+          0.12,
+          0.5155
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "building_block_19",
+        "positionM": [
+          0.43,
+          -0.2,
+          0.5155
+        ],
+        "jitterXYM": 0.015
+      }
+    ]
+  },
+  "prompt": "Place the two left building blocks into the wooden box and the right building block onto the pink dish.",
+  "success": {
+    "type": "sequence@1",
+    "steps": [
+      {
+        "kind": "inside",
+        "object": "building_block_17",
+        "container": "wooden_box",
+        "keep": true
+      },
+      {
+        "kind": "inside",
+        "object": "building_block_18",
+        "container": "wooden_box",
+        "keep": true
+      },
+      {
+        "kind": "inside",
+        "object": "building_block_19",
+        "container": "pink_dish",
+        "keep": true
+      }
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 24000
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "boost-lang-cube-blue-dish",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "wooden_box",
+        "positionM": [
+          0.64,
+          0.22,
+          0.535
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "pink_dish",
+        "positionM": [
+          0.62,
+          -0.22,
+          0.5005
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "red_cube",
+        "positionM": [
+          0.43,
+          0.28,
+          0.5155
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "pink_cube",
+        "positionM": [
+          0.43,
+          0.1,
+          0.525
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "blue_cube",
+        "positionM": [
+          0.43,
+          -0.1,
+          0.5155
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "color_cube",
+        "positionM": [
+          0.43,
+          -0.28,
+          0.528
+        ],
+        "jitterXYM": 0.015
+      }
+    ]
+  },
+  "prompt": "Pick only the blue cube and place it onto the right pink dish. Leave the red, pink, and color cubes untouched.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "blue_cube"
+    ],
+    "container": "pink_dish",
+    "leave": [
+      "red_cube",
+      "pink_cube",
+      "color_cube"
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

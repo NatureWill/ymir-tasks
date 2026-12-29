@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "handson-t28-place-tableware",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "plate",
+        "positionM": [
+          0.54,
+          0.08,
+          0.5125
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "square_area",
+        "positionM": [
+          0.64,
+          -0.14,
+          0.5005
+        ]
+      },
+      {
+        "name": "mug",
+        "positionM": [
+          0.48,
+          -0.34,
+          0.5419
+        ],
+        "yawRad": 3.1416,
+        "jitterXYM": 0.02
+      }
+    ]
+  },
+  "prompt": "Pick up the mug and place it above and to the right of the plate, upright with its opening facing up.",
+  "success": {
+    "type": "place@1",
+    "objects": [
+      "mug"
+    ],
+    "zones": [
+      "square_area"
+    ],
+    "faceUp": true
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ]
+  },
+  "horizonTicks": 18000
+}

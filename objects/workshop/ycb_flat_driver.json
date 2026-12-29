@@ -1,0 +1,32 @@
+{
+  "massKg": 0.1,
+  "friction": [
+    0.65,
+    0.005,
+    0.0002
+  ],
+  "color": "#2e63a8",
+  "credit": "044_flat_screwdriver from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.01251,
+        -0.01166,
+        0.00041
+      ],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/044_flat_screwdriver/google_16k/textured.glb.orig",
+        "sha256": "c326b2c3572c4ec82f4b483d332eafe2f763284ca74f996682af5b9cfb58e31e",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          3,
+          3,
+          1
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "put-bottles-into-bin",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "mustard_bottle",
+        "positionM": [
+          0.42,
+          -0.1,
+          0.597
+        ],
+        "yawRad": -0.4,
+        "jitterXYM": 0.02,
+        "jitterYawRad": 0.3
+      },
+      {
+        "name": "water_bottle",
+        "positionM": [
+          0.57,
+          -0.4,
+          0.631
+        ],
+        "jitterXYM": 0.02,
+        "jitterYawRad": 0.5
+      },
+      {
+        "name": "tomato_soup_can",
+        "positionM": [
+          0.56,
+          0.4,
+          0.5515
+        ],
+        "yawRad": 0.5,
+        "jitterXYM": 0.02,
+        "jitterYawRad": 0.5
+      },
+      {
+        "name": "dustbin",
+        "positionM": [
+          0.66,
+          0,
+          0.59
+        ],
+        "yawRad": 1.5707963267948966,
+        "jitterXYM": 0.005
+      }
+    ]
+  },
+  "prompt": "Put the yellow mustard bottle, the cream water bottle with the dark red cap and the red-and-silver tomato soup can into the green dustbin. Pick up one at a time, pass it to your other hand if needed, then lower it past the rim and release it inside. Leave the bin upright with all three objects inside and both hands clear.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "mustard_bottle",
+      "water_bottle",
+      "tomato_soup_can"
+    ],
+    "container": "dustbin"
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

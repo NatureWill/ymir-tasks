@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "p2-scene-pack-soup-then-push-button",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "basket",
+        "positionM": [
+          0.58,
+          0.224,
+          0.5005
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      },
+      {
+        "name": "tomato_soup_can",
+        "positionM": [
+          0.44,
+          -0.0519,
+          0.55146
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "push_button",
+        "positionM": [
+          0.52,
+          -0.18,
+          0.5205
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.1
+      }
+    ]
+  },
+  "prompt": "Log the pantry item: put the tomato soup can into the wicker basket, then press the push button on the right to confirm.",
+  "success": {
+    "type": "sequence@1",
+    "steps": [
+      {
+        "kind": "inside",
+        "object": "tomato_soup_can",
+        "container": "basket",
+        "keep": true
+      },
+      {
+        "kind": "joint",
+        "object": "push_button",
+        "joint": "button",
+        "max": -0.007
+      }
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 14400
+}

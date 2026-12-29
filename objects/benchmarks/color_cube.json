@@ -1,0 +1,14 @@
+{
+  "massKg": 0.08,
+  "friction": [0.7, 0.004, 0.0001],
+  "color": "#1e1e1e",
+  "geoms": [
+    {"type": "box", "halfSizeM": [0.028, 0.028, 0.028]},
+    {"type": "box", "collides": false, "color": "#f4f4f0", "posM": [0, 0, 0.0281], "halfSizeM": [0.0255, 0.0255, 0.0002]},
+    {"type": "box", "collides": false, "color": "#f2cf0c", "posM": [0, 0, -0.0281], "halfSizeM": [0.0255, 0.0255, 0.0002]},
+    {"type": "box", "collides": false, "color": "#c4161c", "posM": [0.0281, 0, 0], "halfSizeM": [0.0002, 0.0255, 0.0255]},
+    {"type": "box", "collides": false, "color": "#ff7a12", "posM": [-0.0281, 0, 0], "halfSizeM": [0.0002, 0.0255, 0.0255]},
+    {"type": "box", "collides": false, "color": "#11924a", "posM": [0, 0.0281, 0], "halfSizeM": [0.0255, 0.0002, 0.0255]},
+    {"type": "box", "collides": false, "color": "#1748b4", "posM": [0, -0.0281, 0], "halfSizeM": [0.0255, 0.0002, 0.0255]}
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "massKg": 0.03,
+  "inertial": {
+    "comM": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "inertiaKgM2": [
+      5.59153e-06,
+      5.59153e-06,
+      6.47904e-06,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "friction": [
+    4.0,
+    0.005,
+    0.0001
+  ],
+  "color": "#72543a",
+  "credit": "gen5_package_small_2 of the HandsOn benchmark's eval_gen07_stack_boxes scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7)",
+  "linearDampingPerS": 0.25,
+  "angularDampingPerS": 4.0,
+  "angularSpeedLimitRadS": 0.523599,
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visual": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/eval_gen07_stack_boxes/visuals/small.obj",
+        "sha256": "8fea1c3b2dee82d975baa767a48eee9660133f3e31ccd8ba1edca21a693bad7f",
+        "license": "This work is based on \"Cardboard Boxes\" (https://sketchfab.com/3d-models/cardboard-boxes-b0e935d3008b4c2f866e1a8fffe2bc1f) by Isaac Rivera (https://sketchfab.com/silverpirate) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Source page credit: JesterArts_. HandsOn centered and scaled the closed box and welded collision seams."
+      },
+      "texture": {
+        "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/eval_gen07_stack_boxes/source/cardboard_boxes/textures/CardboardBoxes_baseColor.png",
+        "sha256": "73e2c892beb1c48cba8614ac9cd4645f3a66048dcfc40f503a67bd151fc81c56",
+        "license": "This work is based on \"Cardboard Boxes\" (https://sketchfab.com/3d-models/cardboard-boxes-b0e935d3008b4c2f866e1a8fffe2bc1f) by Isaac Rivera (https://sketchfab.com/silverpirate) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Source page credit: JesterArts_. HandsOn centered and scaled the closed box and welded collision seams."
+      },
+      "collision": [
+        {
+          "url": "https://raw.githubusercontent.com/TsinghuaC3I/HandsOn/1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7/handson/handson/sim/envs/xmls/eval_gen07_stack_boxes/collision/small.obj",
+          "sha256": "be0da598f81e8a0a04296ddb90314990463e88c5fc91e4dd84c9ff0d4c9a5ece",
+          "license": "This work is based on \"Cardboard Boxes\" (https://sketchfab.com/3d-models/cardboard-boxes-b0e935d3008b4c2f866e1a8fffe2bc1f) by Isaac Rivera (https://sketchfab.com/silverpirate) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Source page credit: JesterArts_. HandsOn centered and scaled the closed box and welded collision seams."
+        }
+      ]
+    }
+  ]
+}

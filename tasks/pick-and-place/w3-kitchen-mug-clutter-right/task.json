@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "w3-kitchen-mug-clutter-right",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "plate",
+        "positionM": [
+          0.56,
+          0.0,
+          0.5125
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "mug",
+        "positionM": [
+          0.5,
+          -0.4,
+          0.5419
+        ],
+        "jitterXYM": 0.015,
+        "yawRad": 3.1416
+      },
+      {
+        "name": "apple",
+        "positionM": [
+          0.4,
+          0.24,
+          0.5424
+        ],
+        "jitterXYM": 0.012
+      },
+      {
+        "name": "pear",
+        "positionM": [
+          0.6,
+          0.34,
+          0.5005
+        ],
+        "jitterXYM": 0.012
+      },
+      {
+        "name": "red_cube",
+        "positionM": [
+          0.42,
+          0.38,
+          0.5155
+        ],
+        "jitterXYM": 0.012
+      }
+    ]
+  },
+  "prompt": "Pick up the mug on the right and place it upright in the center of the plate. Leave the apple, pear, and red cube untouched.",
+  "success": {
+    "type": "stack@1",
+    "objects": [
+      "plate",
+      "mug"
+    ],
+    "ordered": true,
+    "uprightRad": 0.26,
+    "maxOffsetM": 0.03
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

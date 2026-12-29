@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "boost-lang-groc-can-box",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "wooden_box",
+        "positionM": [
+          0.64,
+          0.22,
+          0.535
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "red_bowl",
+        "positionM": [
+          0.62,
+          -0.22,
+          0.5276
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "tomato_soup_can",
+        "positionM": [
+          0.43,
+          0.26,
+          0.5525
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "golf_ball",
+        "positionM": [
+          0.43,
+          0.08,
+          0.5225
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "seasoning_shaker",
+        "positionM": [
+          0.43,
+          -0.14,
+          0.545
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "tennis_ball",
+        "positionM": [
+          0.43,
+          -0.32,
+          0.5345
+        ],
+        "jitterXYM": 0.015
+      }
+    ]
+  },
+  "prompt": "Pick only the tomato soup can and place it into the left wooden box. Leave all other items untouched.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "tomato_soup_can"
+    ],
+    "container": "wooden_box",
+    "leave": [
+      "golf_ball",
+      "seasoning_shaker",
+      "tennis_ball"
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

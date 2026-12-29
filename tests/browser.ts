@@ -9,7 +9,7 @@ const repository = resolve(import.meta.dir, '..');
 const artifacts = join(repository, 'artifacts');
 await mkdir(artifacts, { recursive: true });
 const out = await mkdtemp(join(artifacts, 'workbench-'));
-const manifest: { tasks: { id: string }[] } = await Bun.file(join(repository, 'catalog/tasks_50_manifest.json')).json();
+const manifest: { tasks: { id: string }[] } = await Bun.file(join(repository, 'catalog/tasks_52_manifest.json')).json();
 
 const summary = await inWorkbench(async (page) => {
   const errors: string[] = [];
@@ -35,26 +35,44 @@ const summary = await inWorkbench(async (page) => {
   await page.locator('#language').click();
 
   for (const list of [en, zh]) {
-    assert(list.length >= 50, `expected at least 50 listed tasks, got ${list.length}`);
+    assert(list.length >= 52, `expected at least 52 listed tasks, got ${list.length}`);
     for (const entry of manifest.tasks) {
       assert(list.some((row) => row.id === entry.id), `missing task ${entry.id} in workbench picker`);
     }
     for (const row of list) {
       assert(!/@\d|undefined/.test(row.text + row.hint) && row.text.trim().includes('\n'), JSON.stringify(row));
     }
+    // The picker lists the 52 curated tasks in their delivery order, after Ymir's built-in examples.
+    const curated = list.filter((row) => manifest.tasks.some((entry) => entry.id === row.id)).map((row) => row.id);
+    assert.deepEqual(curated, manifest.tasks.map((entry) => entry.id));
+    assert.equal(curated[0], 'cx-tower-rgb-red-green-blue');
+    assert.equal(curated[9], 'cx-bimanual-lift-dustbin');
+    assert.equal(curated[51], 'push-t');
   }
-  assert(zh.some((row) => row.text.includes('双臂抬起浅蓝饭盒并悬停')));
+  assert(en.some((row) => row.id === 'cx-tower-rgb-red-green-blue' && row.text.includes('Ordered 3-Block Tower')));
+  assert(zh.some((row) => row.id === 'cx-tower-rgb-red-green-blue' && row.text.includes('按序搭三块积木塔')));
+  assert(zh.some((row) => row.id === 'cx-bimanual-lift-dustbin' && row.text.includes('双臂抬起圆柱垃圾桶')));
+  // push-t shows the goal of the align@1 rule in both languages.
+  const pushT = (rows: typeof en) => rows.find((row) => row.id === 'push-t')!.text;
+  assert(pushT(en).includes('Push T-Block onto Target Pad'), pushT(en));
+  assert(pushT(en).includes('Push the red T-shaped block onto the gray T-shaped pad to within 7 mm and 7°'), pushT(en));
+  assert(pushT(zh).includes('推 T 形块精准对位'), pushT(zh));
+  assert(pushT(zh).includes('把红色 T 形块推到灰色 T 形目标垫上，位置相差不超过 7 毫米、朝向相差不超过 7°'), pushT(zh));
 
-  // Select a curated task via the picker UI, then load & step representative scenes covering
-  // bimanual, articulated, and tabletop service objects (ho_lunchbox, amber_wash, oat_mug).
+  // Select the first curated task via the picker UI, then load & step representative scenes covering stacking,
+  // bimanual lifting, articulated parts, the swapped-in tomato soup can, and the align@1 rule (red_block, dustbin,
+  // pot, v5_dual_stove, mustard_bottle, t_block).
   await page.locator('#task-card').click();
-  await page.locator('#task-picker-list .tpk-row[data-task="dv-blift-lunchbox"]').click();
-  await page.waitForFunction(() => window.ymir?.state().result.task === 'dv-blift-lunchbox');
+  await page.locator('#task-picker-list .tpk-row[data-task="cx-tower-rgb-red-green-blue"]').click();
+  await page.waitForFunction(() => window.ymir?.state().result.task === 'cx-tower-rgb-red-green-blue');
 
   const samples = [
-    ['dv-blift-lunchbox', 'tasks/bimanual/dv-blift-lunchbox/task.json'],
-    ['dv-chain-pump-soap-then-lamp', 'tasks/articulated/dv-chain-pump-soap-then-lamp/task.json'],
-    ['cx-plate-oat-mug-coffee-service', 'tasks/pick-and-place/cx-plate-oat-mug-coffee-service/task.json'],
+    ['cx-tower-rgb-red-green-blue', 'tasks/pick-and-place/cx-tower-rgb-red-green-blue/task.json'],
+    ['cx-bimanual-lift-dustbin', 'tasks/bimanual/cx-bimanual-lift-dustbin/task.json'],
+    ['lift-pot', 'tasks/bimanual/lift-pot/task.json'],
+    ['artic-turn-v5-stove-right-knob', 'tasks/articulated/artic-turn-v5-stove-right-knob/task.json'],
+    ['put-bottles-into-bin', 'tasks/pick-and-place/put-bottles-into-bin/task.json'],
+    ['push-t', 'tasks/push-and-reorient/push-t/task.json'],
   ] as const;
   for (const [taskId, relPath] of samples) {
     const taskJson = await Bun.file(join(repository, relPath)).json();

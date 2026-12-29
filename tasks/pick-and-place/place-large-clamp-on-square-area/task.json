@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "place-large-clamp-on-square-area",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "ycb_large_clamp",
+        "positionM": [
+          0.46,
+          -0.14,
+          0.5005
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "square_area",
+        "positionM": [
+          0.55,
+          0.13,
+          0.501
+        ],
+        "jitterXYM": 0.008,
+        "jitterYawRad": 0.05
+      }
+    ]
+  },
+  "prompt": "Pick up the large black clamp and place it onto the green square zone. Release your hand once it rests inside the zone.",
+  "success": {
+    "type": "place@1",
+    "objects": [
+      "ycb_large_clamp"
+    ],
+    "zones": [
+      "square_area"
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 10800
+}

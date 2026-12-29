@@ -1,0 +1,32 @@
+{
+  "massKg": 0.065,
+  "friction": [
+    0.65,
+    0.005,
+    0.0002
+  ],
+  "color": "#30343a",
+  "credit": "033_spatula from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
+  "geoms": [
+    {
+      "type": "mesh",
+      "posM": [
+        0.02718,
+        0.09713,
+        0.00069
+      ],
+      "visual": {
+        "url": "https://huggingface.co/datasets/ai-habitat/ycb/resolve/29be64fdd95b4881f244152ad653058e0a48c28f/meshes/033_spatula/google_16k/textured.glb.orig",
+        "sha256": "01fdcd838e645d862b6ce5d1297391969dbe169fe5ff9ff9e305f9f35121565e",
+        "license": "CC-BY-4.0"
+      },
+      "collision": {
+        "cells": [
+          3,
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

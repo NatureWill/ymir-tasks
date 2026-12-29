@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "peach-into-enamel-bowl",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "peach",
+        "positionM": [
+          0.49,
+          -0.16,
+          0.53395
+        ],
+        "yawRad": 0.0,
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "enamel_bowl",
+        "positionM": [
+          0.5,
+          0.14,
+          0.50015
+        ],
+        "yawRad": 0.0,
+        "jitterXYM": 0.015
+      }
+    ]
+  },
+  "prompt": "Pick up the peach and place it into the red enamel bowl. Release your hand once it rests inside.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "peach"
+    ],
+    "container": "enamel_bowl",
+    "restSpeedMS": 0.04,
+    "restTurnRadS": 0.5
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 9600
+}

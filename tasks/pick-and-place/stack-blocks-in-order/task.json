@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "stack-blocks-in-order",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "blue_block",
+        "positionM": [
+          0.52,
+          0.16,
+          0.525
+        ]
+      },
+      {
+        "name": "red_block",
+        "positionM": [
+          0.52,
+          -0.16,
+          0.525
+        ]
+      },
+      {
+        "name": "green_block",
+        "positionM": [
+          0.52,
+          0,
+          0.525
+        ]
+      }
+    ]
+  },
+  "prompt": "Use the green block as the base of the tower. Pick up the red block, center it on the green one and release it. Place the blue block squarely on the red one, then withdraw your hands and leave the tower standing.",
+  "success": {
+    "type": "stack@1",
+    "anytime": true,
+    "objects": [
+      "green_block",
+      "red_block",
+      "blue_block"
+    ],
+    "ordered": true
+  },
+  "episodes": {
+    "seeds": [
+      42
+    ]
+  },
+  "horizonTicks": 18000
+}

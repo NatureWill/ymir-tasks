@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "w4-clut-kitchen-shaker-to-bowl",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "red_bowl",
+        "positionM": [
+          0.64,
+          -0.22,
+          0.5276
+        ],
+        "jitterXYM": 0.015
+      },
+      {
+        "name": "wooden_box",
+        "positionM": [
+          0.65,
+          0.2,
+          0.535
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.3
+      },
+      {
+        "name": "mustard_bottle",
+        "positionM": [
+          0.56,
+          0.46,
+          0.597
+        ],
+        "jitterXYM": 0.01,
+        "jitterYawRad": 0.6
+      },
+      {
+        "name": "seasoning_shaker",
+        "positionM": [
+          0.41,
+          -0.22,
+          0.545
+        ],
+        "jitterXYM": 0.015,
+        "jitterYawRad": 1.5
+      },
+      {
+        "name": "peach",
+        "positionM": [
+          0.41,
+          -0.02,
+          0.5339
+        ],
+        "jitterXYM": 0.015,
+        "jitterYawRad": 1.5
+      },
+      {
+        "name": "blue_cube",
+        "positionM": [
+          0.41,
+          0.16,
+          0.5155
+        ],
+        "jitterXYM": 0.015,
+        "jitterYawRad": 1.5
+      },
+      {
+        "name": "dots_5",
+        "positionM": [
+          0.41,
+          0.34,
+          0.513
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.5
+      }
+    ]
+  },
+  "prompt": "Pick only the seasoning shaker from the cluttered table and place it into the red bowl on the right. Leave the peach, blue cube, bottle, and tile untouched.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "seasoning_shaker"
+    ],
+    "container": "red_bowl",
+    "leave": [
+      "peach",
+      "blue_cube",
+      "dots_5"
+    ],
+    "restSpeedMS": 0.025,
+    "restTurnRadS": 0.35
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

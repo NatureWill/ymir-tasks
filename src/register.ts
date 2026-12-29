@@ -2,6 +2,8 @@
 // sets up, and in the workbench's page and worker, which src/workbench/index.ts extends.
 import { addRule } from 'ymir/src/sim/rules';
 import { addTaskTeacher } from 'ymir/src/task/teachers';
+import { align } from '../rules/align';
+import alignGoal from '../rules/align.schema.json';
 import { carry } from '../rules/carry';
 import carryGoal from '../rules/carry.schema.json';
 import { contain } from '../rules/contain';
@@ -22,7 +24,7 @@ import { upright } from '../rules/upright';
 import uprightGoal from '../rules/upright.schema.json';
 import { registerTaskTeachers } from './register.generated';
 
-// The 9 shared rules beyond Ymir's built-in stack@1, covering all 10 rule types used by the 50 curated tasks.
+// The 10 shared rules beyond Ymir's built-in stack@1. The 52 curated tasks use 9 rule types: stack@1 and 8 of these.
 const shared = {
   'lift@1': [lift, liftGoal],
   'contain@1': [contain, containGoal],
@@ -33,6 +35,7 @@ const shared = {
   'handover@1': [handover, handoverGoal],
   'sequence@1': [sequence, sequenceGoal],
   'carry@1': [carry, carryGoal],
+  'align@1': [align, alignGoal],
 } as const;
 
 declare module 'ymir/src/sim/rules' {
@@ -46,6 +49,7 @@ declare module 'ymir/src/sim/rules' {
     'handover@1': typeof handover;
     'sequence@1': typeof sequence;
     'carry@1': typeof carry;
+    'align@1': typeof align;
   }
 }
 

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "pick-named-into-bowl",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "bowl",
+        "positionM": [
+          0.6,
+          0.0,
+          0.5001
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "peach",
+        "positionM": [
+          0.48,
+          -0.18,
+          0.5335
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "lime",
+        "positionM": [
+          0.44,
+          0.03,
+          0.5255
+        ],
+        "jitterXYM": 0.02
+      },
+      {
+        "name": "golf_ball",
+        "positionM": [
+          0.48,
+          0.18,
+          0.5225
+        ],
+        "jitterXYM": 0.02
+      }
+    ]
+  },
+  "prompt": "Put the peach into the bowl. Leave the other things where they are.",
+  "success": {
+    "type": "contain@1",
+    "objects": [
+      "peach"
+    ],
+    "container": "bowl",
+    "leave": [
+      "lime",
+      "golf_ball"
+    ]
+  },
+  "episodes": [
+    {
+      "seed": 42
+    },
+    {
+      "seed": 43,
+      "prompt": "Put the lime into the bowl. Leave the other things where they are.",
+      "success": {
+        "objects": [
+          "lime"
+        ],
+        "leave": [
+          "peach",
+          "golf_ball"
+        ]
+      }
+    },
+    {
+      "seed": 44,
+      "prompt": "Put the golf ball into the bowl. Leave the other things where they are.",
+      "success": {
+        "objects": [
+          "golf_ball"
+        ],
+        "leave": [
+          "peach",
+          "lime"
+        ]
+      }
+    },
+    {
+      "seed": 45
+    },
+    {
+      "seed": 46,
+      "prompt": "Put the lime into the bowl. Leave the other things where they are.",
+      "success": {
+        "objects": [
+          "lime"
+        ],
+        "leave": [
+          "peach",
+          "golf_ball"
+        ]
+      }
+    },
+    {
+      "seed": 47,
+      "prompt": "Put the golf ball into the bowl. Leave the other things where they are.",
+      "success": {
+        "objects": [
+          "golf_ball"
+        ],
+        "leave": [
+          "peach",
+          "lime"
+        ]
+      }
+    }
+  ],
+  "horizonTicks": 18000
+}

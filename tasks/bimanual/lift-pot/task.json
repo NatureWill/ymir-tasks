@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "lift-pot",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "pot",
+        "positionM": [
+          0.36,
+          0,
+          0.5002
+        ],
+        "jitterXYM": 0.015,
+        "jitterYawRad": 0.1
+      }
+    ]
+  },
+  "prompt": "Lift the beige pot off the table with both hands. Take the loop handle on each side from below, with your fingers curled up through the loop, raise the pot at least ten centimeters and keep it level while you hold it up.",
+  "success": {
+    "type": "lift@1",
+    "anytime": true,
+    "object": "pot",
+    "bothHands": true,
+    "maxTiltRad": 0.2617993877991494
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

@@ -1,21 +1,21 @@
 # ymir-tasks
 
-Curated open-source benchmark suite for the [Ymir](https://github.com/NatureWill/Ymir) simulator: **50 diverse
-manipulation tasks** and **73 placeable logical assets** (95 raw Ymir catalog objects) verified against Ymir's
+Curated open-source benchmark suite for the [Ymir](https://github.com/NatureWill/Ymir) simulator: **52 diverse
+manipulation tasks** and **90 placeable logical assets** (112 raw Ymir catalog objects) verified against Ymir's
 MuJoCo **4.2.0** + Three.js workcell and ready to evaluate with **Natura-1** physical foundation model policies,
-VLM-orchestrated execution, and MCP agents.
+VLM-orchestrated execution, and MCP agents. [中文说明](README.zh-CN.md)
 
 ## Repository layout
 
 | Directory | Holds |
 | --- | --- |
-| `tasks/` | The 50 curated tasks grouped by manipulation skill (`tasks/<category>/<id>/task.json`). |
-| `objects/` | 70 non-core logical assets (92 raw catalog JSON files) grouped by scene (`objects/<scene>/<name>.json`); combined with Ymir's built-in `objects` library (`red_block`, `green_block`, `blue_block`), this provides all 73 logical assets (95 raw objects). |
+| `tasks/` | The 52 curated tasks grouped by manipulation skill (`tasks/<category>/<id>/task.json`). |
+| `objects/` | 87 non-core logical assets (109 raw catalog JSON files) grouped by scene (`objects/<scene>/<name>.json`); combined with Ymir's built-in `objects` library (`red_block`, `green_block`, `blue_block`), this provides all 90 logical assets (112 raw objects). |
 | `assets/local/` | Tracked local `.glb` meshes for original parametric models (`amber_wash`, `oat_mug`, CC-BY-4.0), automatically seeded into `ymir/artifacts/object-cache/` by `bun run prepare:objects`. |
-| `rules/` | The 9 shared success rules beyond Ymir's built-in `stack@1` (`carry@1`, `contain@1`, `fifo@1`, `handover@1`, `joint@1`, `lift@1`, `place@1`, `sequence@1`, `upright@1`) with their JSON Schemas. |
-| `catalog/` | Ready-to-use manifests (`placeable_assets_73.json`/`.csv`, `tasks_50_manifest.json`/`.csv`, `task_bank.json`) and 50 preview thumbnails (`catalog/thumbs/`). |
+| `rules/` | The 10 shared success rules beyond Ymir's built-in `stack@1` (`align@1`, `carry@1`, `contain@1`, `fifo@1`, `handover@1`, `joint@1`, `lift@1`, `place@1`, `sequence@1`, `upright@1`) with their JSON Schemas. |
+| `catalog/` | Ready-to-use manifests (`placeable_assets_90.json`/`.csv`, `tasks_52_manifest.json`/`.csv`, `task_bank.json`) and 52 start-scene thumbnails (`catalog/thumbs/<id>.jpg`). |
 | `src/` | Host and workbench integration (`host.ts`, `register.ts`, `sim.ts`, `workbench/`). |
-| `tests/` | Automated verification of all 73 assets, all 50 tasks, rule/locale completeness, and the live browser workbench. |
+| `tests/` | Automated verification of all 90 assets, all 52 tasks, rule/locale completeness, and the live browser workbench. |
 | `ymir/` | Pinned [Ymir](https://github.com/NatureWill/Ymir) submodule (MuJoCo 4.2.0 + Three.js + Natura-1 T-Canvas integration). |
 
 ## Setup
@@ -39,34 +39,36 @@ that directory and run `bun run prepare:objects --output "$YMIR_WORKCELL_DIR"`.
 
 ## Running tasks and evaluating Natura-1
 
-`bun run sim` wraps Ymir's CLI with the `ymir-tasks` object library, the 9 shared rules, and the workbench task
+`bun run sim` wraps Ymir's CLI with the `ymir-tasks` object library, the 10 shared rules, and the workbench task
 catalog pre-loaded:
 
 ```sh
-# Launch the interactive browser workbench with all 50 tasks
-bun run sim serve --station nominal --glove-grip high
+# Launch the interactive browser workbench with all 52 tasks
+bun run sim serve --station nominal
 
 # Validate a task scene
-bun run sim scene check tasks/bimanual/dv-blift-lunchbox/task.json
+bun run sim scene check tasks/bimanual/cx-bimanual-lift-dustbin/task.json
 
 # List available Natura-1 gateway models
 bun run sim models
 
 # Run a task with Natura-1
-bun run sim run tasks/bimanual/dv-blift-lunchbox/task.json \
+bun run sim run tasks/bimanual/cx-bimanual-lift-dustbin/task.json \
   --policy natura-1 \
   --model natura-1-tcanvas \
-  --glove-grip high \
   --seed 42
 
 # Run a multi-stage task with the Pi VLM orchestrator driving Natura-1
-bun run sim run tasks/articulated/dv-cook4-soup-in-hob-pot/task.json \
+bun run sim run tasks/articulated/cooker/task.json \
   --policy natura-1 \
   --model natura-1-tcanvas \
   --orchestrate \
-  --glove-grip high \
   --seed 42
 ```
+
+The `high` glove grip is on by default on the `mujoco-wasm` engine, for `serve`, `run`, batches, captures, and the
+workbench page, so there is no need to pass `--glove-grip high`. Pass `--glove-grip off` to keep the package friction.
+The workbench draws the Wood095 wooden work surface by default.
 
 ## Verification
 
@@ -79,12 +81,15 @@ bun run test:browser
 
 ## Curated coverage
 
-- **50 tasks** spanning 6 manipulation skill directories (`bimanual`: 9, `articulated`: 12, `insertion-and-assembly`: 2,
-  `tool-use`: 3, `push-and-reorient`: 3, `pick-and-place`: 21) and 10 Ymir success rules (`sequence@1`: 10, `contain@1`: 10,
-  `joint@1`: 7, `stack@1`: 7, `lift@1`: 6, `handover@1`: 3, `upright@1`: 3, `place@1`: 2, `carry@1`: 1, `fifo@1`: 1).
-- **73 logical placeable assets / 95 raw objects**: 100% referenced across the 50 tasks and ready for open-ended Scene Builder composition.
-- See [catalog/tasks_50_manifest.json](catalog/tasks_50_manifest.json) and
-  [catalog/placeable_assets_73.json](catalog/placeable_assets_73.json) for full machine-readable metadata.
+- **52 tasks** spanning 5 manipulation skill directories (`pick-and-place`: 28, `articulated`: 9, `tool-use`: 6,
+  `bimanual`: 5, `push-and-reorient`: 4) and 9 Ymir success rules (`contain@1`: 16, `stack@1`: 8, `joint@1`: 7,
+  `sequence@1`: 6, `lift@1`: 5, `place@1`: 5, `upright@1`: 3, `handover@1`: 1, `align@1`: 1). The workbench lists them
+  in delivery order: #1 is `cx-tower-rgb-red-green-blue` and #10 is `cx-bimanual-lift-dustbin`.
+- **90 logical placeable assets / 112 raw objects**: the 52 tasks reference 73 of them (88 raw objects), and all 90 are
+  ready for open-ended Scene Builder composition. Every asset is procedural or under Apache-2.0, MIT, CC0-1.0, or
+  CC-BY-4.0; none carries a non-commercial license.
+- See [catalog/tasks_52_manifest.json](catalog/tasks_52_manifest.json) and
+  [catalog/placeable_assets_90.json](catalog/placeable_assets_90.json) for full machine-readable metadata.
 
 ## License
 

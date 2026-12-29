@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "lift-tool-spatula",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "ycb_spatula",
+        "positionM": [
+          0.48,
+          0.08,
+          0.5005
+        ],
+        "jitterXYM": 0.015,
+        "jitterYawRad": 0.25
+      }
+    ]
+  },
+  "prompt": "Grasp the cooking spatula firmly and lift it at least eight centimeters above the table, holding it steady.",
+  "success": {
+    "type": "lift@1",
+    "object": "ycb_spatula",
+    "minRiseM": 0.08,
+    "anytime": true
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 9600
+}

@@ -1,0 +1,1295 @@
+{
+  "generatedAt": "2026-12-29T14:59:46+08:00",
+  "model": "natura-1",
+  "totalTasks": 52,
+  "totalLogicalAssets": 90,
+  "totalRawObjects": 112,
+  "usedLogicalAssets": 73,
+  "usedRawObjects": 88,
+  "tasks": [
+    {
+      "rank": 1,
+      "code": "T01",
+      "id": "cx-tower-rgb-red-green-blue",
+      "taskFile": "tasks/pick-and-place/cx-tower-rgb-red-green-blue/task.json",
+      "thumbFile": "catalog/thumbs/cx-tower-rgb-red-green-blue.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "按序搭三块积木塔（红底→绿中→蓝顶）",
+      "titleEn": "Ordered 3-Block Tower (Red → Green → Blue)",
+      "ruleType": "stack@1",
+      "assetsLogical": [
+        "blue_block",
+        "green_block",
+        "red_block"
+      ],
+      "assetsRaw": [
+        "red_block",
+        "green_block",
+        "blue_block"
+      ],
+      "prompt": "Leave the red block on the table as the base. First stack the green block centered on the red block, then stack the blue block on top of the green block to build a three-block tower. Move both hands clear.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 2,
+      "code": "T02",
+      "id": "cx-zone-dual-soup-cup-keepoff-lime",
+      "taskFile": "tasks/pick-and-place/cx-zone-dual-soup-cup-keepoff-lime/task.json",
+      "thumbFile": "catalog/thumbs/cx-zone-dual-soup-cup-keepoff-lime.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "绿棕双垫分拣：罐头+紫杯（青柠禁放）",
+      "titleEn": "Dual Mats: Soup Can & Cup (Keep Off Lime)",
+      "ruleType": "place@1",
+      "assetsLogical": [
+        "discard_mat",
+        "lime",
+        "purple_cup",
+        "square_area",
+        "tomato_soup_can"
+      ],
+      "assetsRaw": [
+        "square_area",
+        "discard_mat",
+        "tomato_soup_can",
+        "purple_cup",
+        "lime"
+      ],
+      "prompt": "Place the silver and red tomato soup can onto the green square mat on the left, and place the purple plastic cup onto the brown square mat on the right. Keep the small green lime off both mats and move both hands clear.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 3,
+      "code": "T03",
+      "id": "hand-over-block",
+      "taskFile": "tasks/bimanual/hand-over-block/task.json",
+      "thumbFile": "catalog/thumbs/hand-over-block.jpg",
+      "category": "bimanual",
+      "categoryZh": "双臂协作",
+      "titleZh": "双臂交接长木条（左→右）",
+      "titleEn": "Hand Over Long Block (L→R)",
+      "ruleType": "handover@1",
+      "assetsLogical": [
+        "long_block",
+        "long_pad"
+      ],
+      "assetsRaw": [
+        "long_block",
+        "long_pad"
+      ],
+      "prompt": "Pick up the long yellow block with your left hand by its left end and lift it to the middle of the table. Take its free right end with your right hand, then let go with the left. Carry it with the right hand to the gray pad on the right, set it down on the pad without dropping it, release it and move both hands clear.",
+      "skillCategory": "bimanual"
+    },
+    {
+      "rank": 4,
+      "code": "T04",
+      "id": "handson-t27-largest-fitting-ball",
+      "taskFile": "tasks/pick-and-place/handson-t27-largest-fitting-ball/task.json",
+      "thumbFile": "catalog/thumbs/handson-t27-largest-fitting-ball.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "尺寸推理：选能放进紫杯的最大球",
+      "titleEn": "Largest Ball That Fits into Purple Cup",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "golf_ball",
+        "mini_soccer_ball",
+        "purple_cup",
+        "tennis_ball"
+      ],
+      "assetsRaw": [
+        "purple_cup",
+        "golf_ball",
+        "tennis_ball",
+        "mini_soccer_ball"
+      ],
+      "prompt": "Choose the largest ball that fits inside the cup, place it in the cup, and release both hands.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 5,
+      "code": "T05",
+      "id": "lift-pot",
+      "taskFile": "tasks/bimanual/lift-pot/task.json",
+      "thumbFile": "catalog/thumbs/lift-pot.jpg",
+      "category": "bimanual",
+      "categoryZh": "双臂协作",
+      "titleZh": "双手提双耳水平抬起大锅",
+      "titleEn": "Two-Hand Lift Pot by Loop Handles",
+      "ruleType": "lift@1",
+      "assetsLogical": [
+        "pot"
+      ],
+      "assetsRaw": [
+        "pot"
+      ],
+      "prompt": "Lift the beige pot off the table with both hands. Take the loop handle on each side from below, with your fingers curled up through the loop, raise the pot at least ten centimeters and keep it level while you hold it up.",
+      "skillCategory": "bimanual"
+    },
+    {
+      "rank": 6,
+      "code": "T06",
+      "id": "rand-bimanual-relay-to-bowl",
+      "taskFile": "tasks/bimanual/rand-bimanual-relay-to-bowl/task.json",
+      "thumbFile": "catalog/thumbs/rand-bimanual-relay-to-bowl.jpg",
+      "category": "bimanual",
+      "categoryZh": "双臂协作",
+      "titleZh": "双臂接力：粉色方块经中央垫入碗",
+      "titleEn": "Bimanual Relay: Pink Cube via Center Mat into Bowl",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "bowl",
+        "pass_mat",
+        "pink_cube"
+      ],
+      "assetsRaw": [
+        "pass_mat",
+        "pink_cube",
+        "bowl"
+      ],
+      "prompt": "Use the left hand to carry the pink cube onto the center mat, then use the right hand to pick it up and place it into the right bowl.",
+      "skillCategory": "bimanual"
+    },
+    {
+      "rank": 7,
+      "code": "T07",
+      "id": "scene-three-fruits-into-basket",
+      "taskFile": "tasks/pick-and-place/scene-three-fruits-into-basket/task.json",
+      "thumbFile": "catalog/thumbs/scene-three-fruits-into-basket.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "三种水果全部收入藤编篮",
+      "titleEn": "Gather All 3 Fruits into Basket",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "apple",
+        "basket",
+        "peach",
+        "pear"
+      ],
+      "assetsRaw": [
+        "basket",
+        "apple",
+        "peach",
+        "pear"
+      ],
+      "prompt": "Gather all three fruits — the red apple, the peach, and the yellow pear — and put all of them into the wicker basket. Withdraw both hands.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 8,
+      "code": "T08",
+      "id": "cooker",
+      "taskFile": "tasks/articulated/cooker/task.json",
+      "thumbFile": "catalog/thumbs/cooker.jpg",
+      "category": "articulated",
+      "categoryZh": "铰接机构操作",
+      "titleZh": "4步烹饪：掀盖→放苹果→盖回→按启动键",
+      "titleEn": "4-Step Cooker: Uncover, Load Apple, Cover & Start Hob",
+      "ruleType": "sequence@1",
+      "assetsLogical": [
+        "apple",
+        "hob_pot",
+        "pot_lid"
+      ],
+      "assetsRaw": [
+        "hob_pot",
+        "pot_lid",
+        "apple"
+      ],
+      "prompt": "Cook the dark red apple in the pot on the hob. Lift the lid off the pot by its handle and keep it aside, put the apple into the pot and let go of it, put the lid back on the pot, and then press the green start button at the front of the hob once. Leave the apple in the pot, the lid on it and both hands off everything.",
+      "skillCategory": "articulated"
+    },
+    {
+      "rank": 9,
+      "code": "T09",
+      "id": "cx-artic-close-drawer-cabinet",
+      "taskFile": "tasks/articulated/cx-artic-close-drawer-cabinet/task.json",
+      "thumbFile": "catalog/thumbs/cx-artic-close-drawer-cabinet.jpg",
+      "category": "articulated",
+      "categoryZh": "铰接机构操作",
+      "titleZh": "推关白柜抽屉至完全闭合",
+      "titleEn": "Push Open Cabinet Drawer Fully Shut",
+      "ruleType": "joint@1",
+      "assetsLogical": [
+        "drawer_cabinet"
+      ],
+      "assetsRaw": [
+        "drawer_cabinet"
+      ],
+      "prompt": "Push the open drawer of the white cabinet all the way shut, then take your hand away.",
+      "skillCategory": "articulated"
+    },
+    {
+      "rank": 10,
+      "code": "T10",
+      "id": "cx-bimanual-lift-dustbin",
+      "taskFile": "tasks/bimanual/cx-bimanual-lift-dustbin/task.json",
+      "thumbFile": "catalog/thumbs/cx-bimanual-lift-dustbin.jpg",
+      "category": "bimanual",
+      "categoryZh": "双臂协作",
+      "titleZh": "双臂抬起圆柱垃圾桶",
+      "titleEn": "Two-Hand Lift Dustbin",
+      "ruleType": "lift@1",
+      "assetsLogical": [
+        "dustbin"
+      ],
+      "assetsRaw": [
+        "dustbin"
+      ],
+      "prompt": "Lift the green dustbin off the table with both hands, one hand on each side, raise it at least eight centimeters above the table, and hold it steady in the air.",
+      "skillCategory": "bimanual"
+    },
+    {
+      "rank": 11,
+      "code": "T11",
+      "id": "dv-mech-close-storage-box",
+      "taskFile": "tasks/articulated/dv-mech-close-storage-box/task.json",
+      "thumbFile": "catalog/thumbs/dv-mech-close-storage-box.jpg",
+      "category": "articulated",
+      "categoryZh": "铰接机构操作",
+      "titleZh": "合上木质翻盖储物箱盖",
+      "titleEn": "Close Hinged Wooden Storage Box Lid",
+      "ruleType": "joint@1",
+      "assetsLogical": [
+        "storage_box"
+      ],
+      "assetsRaw": [
+        "storage_box"
+      ],
+      "prompt": "Gently lower and close the open hinged lid of the small tan wooden storage box until it lies shut on the box, then take your hand away.",
+      "skillCategory": "articulated"
+    },
+    {
+      "rank": 12,
+      "code": "T12",
+      "id": "p2-scene-pack-soup-then-push-button",
+      "taskFile": "tasks/articulated/p2-scene-pack-soup-then-push-button/task.json",
+      "thumbFile": "catalog/thumbs/p2-scene-pack-soup-then-push-button.jpg",
+      "category": "articulated",
+      "categoryZh": "铰接机构操作",
+      "titleZh": "罐头入篮后按下红色按钮",
+      "titleEn": "Soup Can into Basket, Then Press Push Button",
+      "ruleType": "sequence@1",
+      "assetsLogical": [
+        "basket",
+        "push_button",
+        "tomato_soup_can"
+      ],
+      "assetsRaw": [
+        "basket",
+        "tomato_soup_can",
+        "push_button"
+      ],
+      "prompt": "Log the pantry item: put the tomato soup can into the wicker basket, then press the push button on the right to confirm.",
+      "skillCategory": "articulated"
+    },
+    {
+      "rank": 13,
+      "code": "T13",
+      "id": "artic-turn-v5-stove-right-knob",
+      "taskFile": "tasks/articulated/artic-turn-v5-stove-right-knob/task.json",
+      "thumbFile": "catalog/thumbs/artic-turn-v5-stove-right-knob.jpg",
+      "category": "articulated",
+      "categoryZh": "铰接机构操作",
+      "titleZh": "顺时针拧转双灶台右旋钮",
+      "titleEn": "Turn Right Knob of Dual Stove Clockwise",
+      "ruleType": "joint@1",
+      "assetsLogical": [
+        "v5_dual_stove"
+      ],
+      "assetsRaw": [
+        "v5_dual_stove"
+      ],
+      "prompt": "Turn the right rotary knob on the black dual stove clockwise past halfway, then let go.",
+      "skillCategory": "articulated"
+    },
+    {
+      "rank": 14,
+      "code": "T14",
+      "id": "place-large-clamp-on-square-area",
+      "taskFile": "tasks/pick-and-place/place-large-clamp-on-square-area/task.json",
+      "thumbFile": "catalog/thumbs/place-large-clamp-on-square-area.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "黑色大夹钳放到绿色方形区域",
+      "titleEn": "Place Large Black Clamp on Green Square Area",
+      "ruleType": "place@1",
+      "assetsLogical": [
+        "square_area",
+        "ycb_large_clamp"
+      ],
+      "assetsRaw": [
+        "ycb_large_clamp",
+        "square_area"
+      ],
+      "prompt": "Pick up the large black clamp and place it onto the green square zone. Release your hand once it rests inside the zone.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 15,
+      "code": "T15",
+      "id": "press-button",
+      "taskFile": "tasks/articulated/press-button/task.json",
+      "thumbFile": "catalog/thumbs/press-button.jpg",
+      "category": "articulated",
+      "categoryZh": "铰接机构操作",
+      "titleZh": "按压桌面按钮",
+      "titleEn": "Press Tabletop Push Button",
+      "ruleType": "joint@1",
+      "assetsLogical": [
+        "push_button"
+      ],
+      "assetsRaw": [
+        "push_button"
+      ],
+      "prompt": "Press the red button on top of the small dark box all the way down with one fingertip, then lift your finger off and let the button spring back.",
+      "skillCategory": "articulated"
+    },
+    {
+      "rank": 16,
+      "code": "T16",
+      "id": "w3-drawer-store-golf-ball",
+      "taskFile": "tasks/articulated/w3-drawer-store-golf-ball/task.json",
+      "thumbFile": "catalog/thumbs/w3-drawer-store-golf-ball.jpg",
+      "category": "articulated",
+      "categoryZh": "铰接机构操作",
+      "titleZh": "拉开抽屉存入高尔夫球再推关",
+      "titleEn": "Open Drawer, Store Golf Ball & Close",
+      "ruleType": "sequence@1",
+      "assetsLogical": [
+        "drawer_cabinet",
+        "golf_ball"
+      ],
+      "assetsRaw": [
+        "drawer_cabinet",
+        "golf_ball"
+      ],
+      "prompt": "Pull the drawer open, store the golf ball inside the drawer, and close the drawer completely.",
+      "skillCategory": "articulated"
+    },
+    {
+      "rank": 17,
+      "code": "T17",
+      "id": "dv-mech-open-door-box",
+      "taskFile": "tasks/articulated/dv-mech-open-door-box/task.json",
+      "thumbFile": "catalog/thumbs/dv-mech-open-door-box.jpg",
+      "category": "articulated",
+      "categoryZh": "铰接机构操作",
+      "titleZh": "拉手柄打开灰色机柜门 (>50°)",
+      "titleEn": "Pull Handle to Open Gray Cabinet Door (>50°)",
+      "ruleType": "joint@1",
+      "assetsLogical": [
+        "door_box"
+      ],
+      "assetsRaw": [
+        "door_box"
+      ],
+      "prompt": "Open the front door of the gray cabinet box past 50 degrees: grasp the dark handle on the left edge of the door, pull it toward you and swing the door open, then let go.",
+      "skillCategory": "articulated"
+    },
+    {
+      "rank": 18,
+      "code": "T18",
+      "id": "builtin-stack-blocks",
+      "taskFile": "tasks/pick-and-place/builtin-stack-blocks/task.json",
+      "thumbFile": "catalog/thumbs/builtin-stack-blocks.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "蓝色方块叠到红色方块上",
+      "titleEn": "Stack Blue Block on Red Block",
+      "ruleType": "stack@1",
+      "assetsLogical": [
+        "blue_block",
+        "red_block"
+      ],
+      "assetsRaw": [
+        "blue_block",
+        "red_block"
+      ],
+      "prompt": "Leave the red block on the table as the base. Grasp the blue block by its sides, lift it above the red block and lower it onto the center. Release it and move your hand clear so the stack stands on its own.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 19,
+      "code": "T19",
+      "id": "cx-upright-shaker-inverted",
+      "taskFile": "tasks/push-and-reorient/cx-upright-shaker-inverted/task.json",
+      "thumbFile": "catalog/thumbs/cx-upright-shaker-inverted.jpg",
+      "category": "push-and-reorient",
+      "categoryZh": "推移与姿态调整",
+      "titleZh": "倒扣调味罐 180° 翻正",
+      "titleEn": "Flip Inverted Seasoning Shaker Upright",
+      "ruleType": "upright@1",
+      "assetsLogical": [
+        "seasoning_shaker"
+      ],
+      "assetsRaw": [
+        "seasoning_shaker"
+      ],
+      "prompt": "The small silver seasoning shaker stands upside down on the table. Pick it up, turn it over and stand it right side up on its base with its top facing up, then let go of it.",
+      "skillCategory": "push-and-reorient"
+    },
+    {
+      "rank": 20,
+      "code": "T20",
+      "id": "rand-stack-three-packages",
+      "taskFile": "tasks/pick-and-place/rand-stack-three-packages/task.json",
+      "thumbFile": "catalog/thumbs/rand-stack-three-packages.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "三个小包装纸盒叠成三层塔",
+      "titleEn": "Stack Three Small Package Boxes into Tower",
+      "ruleType": "stack@1",
+      "assetsLogical": [
+        "apple",
+        "small_package_box_1",
+        "small_package_box_2",
+        "small_package_box_3"
+      ],
+      "assetsRaw": [
+        "small_package_box_1",
+        "small_package_box_2",
+        "small_package_box_3",
+        "apple"
+      ],
+      "prompt": "Stack the three small package boxes into a single three-layer vertical tower with the center box at the bottom.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 21,
+      "code": "T21",
+      "id": "stand-cup-upright",
+      "taskFile": "tasks/push-and-reorient/stand-cup-upright/task.json",
+      "thumbFile": "catalog/thumbs/stand-cup-upright.jpg",
+      "category": "push-and-reorient",
+      "categoryZh": "推移与姿态调整",
+      "titleZh": "把倾倒的橙色杯子扶正",
+      "titleEn": "Stand Orange Cup Upright",
+      "ruleType": "upright@1",
+      "assetsLogical": [
+        "cup"
+      ],
+      "assetsRaw": [
+        "cup"
+      ],
+      "prompt": "The orange cup lies on its side on the table. Pick it up, turn it so that its opening points up, stand it on its base on the table, then let go of it.",
+      "skillCategory": "push-and-reorient"
+    },
+    {
+      "rank": 22,
+      "code": "T22",
+      "id": "turn-cup-right-way-up",
+      "taskFile": "tasks/push-and-reorient/turn-cup-right-way-up/task.json",
+      "thumbFile": "catalog/thumbs/turn-cup-right-way-up.jpg",
+      "category": "push-and-reorient",
+      "categoryZh": "推移与姿态调整",
+      "titleZh": "倒扣橙色杯子翻转立正",
+      "titleEn": "Turn Upside-Down Orange Cup Right Way Up",
+      "ruleType": "upright@1",
+      "assetsLogical": [
+        "cup"
+      ],
+      "assetsRaw": [
+        "cup"
+      ],
+      "prompt": "The orange cup stands upside down on the table. Pick it up, turn it over and stand it on its base with its opening up, then let go of it.",
+      "skillCategory": "push-and-reorient"
+    },
+    {
+      "rank": 23,
+      "code": "T23",
+      "id": "w4-stack-dual-towers-cubes",
+      "taskFile": "tasks/bimanual/w4-stack-dual-towers-cubes/task.json",
+      "thumbFile": "catalog/thumbs/w4-stack-dual-towers-cubes.jpg",
+      "category": "bimanual",
+      "categoryZh": "双臂协作",
+      "titleZh": "左右并排搭两座两层塔",
+      "titleEn": "Build Two 2-Block Towers Side by Side",
+      "ruleType": "stack@1",
+      "assetsLogical": [
+        "blue_cube",
+        "building_block_19",
+        "pink_cube",
+        "red_cube"
+      ],
+      "assetsRaw": [
+        "red_cube",
+        "blue_cube",
+        "pink_cube",
+        "building_block_19"
+      ],
+      "prompt": "Build two separate two-block towers: stack the blue cube on the red cube on the left, and the wooden block on the pink cube on the right.",
+      "skillCategory": "bimanual"
+    },
+    {
+      "rank": 24,
+      "code": "T24",
+      "id": "w4-stack-three-on-color-cube",
+      "taskFile": "tasks/pick-and-place/w4-stack-three-on-color-cube/task.json",
+      "thumbFile": "catalog/thumbs/w4-stack-three-on-color-cube.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "彩色方块上搭三层小方块塔",
+      "titleEn": "3-Cube Tower on Multicolored Cube",
+      "ruleType": "stack@1",
+      "assetsLogical": [
+        "blue_cube",
+        "color_cube",
+        "red_cube"
+      ],
+      "assetsRaw": [
+        "color_cube",
+        "red_cube",
+        "blue_cube"
+      ],
+      "prompt": "Build a three-cube tower in the center by stacking the red cube and blue cube onto the multicolored cube.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 25,
+      "code": "T25",
+      "id": "dv-pour-candies-cup-to-lunchbox",
+      "taskFile": "tasks/tool-use/dv-pour-candies-cup-to-lunchbox/task.json",
+      "thumbFile": "catalog/thumbs/dv-pour-candies-cup-to-lunchbox.jpg",
+      "category": "tool-use",
+      "categoryZh": "工具使用",
+      "titleZh": "紫杯倾倒糖果入浅蓝饭盒",
+      "titleEn": "Pour Candies from Purple Cup into Lunchbox",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "candy_1..16",
+        "ho_lunchbox",
+        "purple_cup"
+      ],
+      "assetsRaw": [
+        "purple_cup",
+        "ho_lunchbox",
+        "candy_4",
+        "candy_5",
+        "candy_6",
+        "candy_7"
+      ],
+      "prompt": "Pour the small round sweets from the purple plastic cup into the light blue lunchbox. Lift the cup, hold it above the light blue lunchbox, and tip it until at least two sweets roll inside. Then stand the cup upright on the table and let go.",
+      "skillCategory": "tool-use"
+    },
+    {
+      "rank": 26,
+      "code": "T26",
+      "id": "lift-tool-spatula",
+      "taskFile": "tasks/tool-use/lift-tool-spatula/task.json",
+      "thumbFile": "catalog/thumbs/lift-tool-spatula.jpg",
+      "category": "tool-use",
+      "categoryZh": "工具使用",
+      "titleZh": "抓起锅铲抬离桌面",
+      "titleEn": "Grasp and Lift Spatula",
+      "ruleType": "lift@1",
+      "assetsLogical": [
+        "ycb_spatula"
+      ],
+      "assetsRaw": [
+        "ycb_spatula"
+      ],
+      "prompt": "Grasp the cooking spatula firmly and lift it at least eight centimeters above the table, holding it steady.",
+      "skillCategory": "tool-use"
+    },
+    {
+      "rank": 27,
+      "code": "T27",
+      "id": "scoop-beans-into-bowl",
+      "taskFile": "tasks/tool-use/scoop-beans-into-bowl/task.json",
+      "thumbFile": "catalog/thumbs/scoop-beans-into-bowl.jpg",
+      "category": "tool-use",
+      "categoryZh": "工具使用",
+      "titleZh": "长勺舀糖果入搪瓷碗",
+      "titleEn": "Scoop Candies into Enamel Bowl",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "candy_1..16",
+        "enamel_bowl",
+        "glass_jar",
+        "long_spoon"
+      ],
+      "assetsRaw": [
+        "glass_jar",
+        "enamel_bowl",
+        "long_spoon",
+        "candy_1",
+        "candy_2",
+        "candy_3",
+        "candy_4",
+        "candy_5",
+        "candy_6",
+        "candy_7",
+        "candy_8",
+        "candy_9",
+        "candy_10",
+        "candy_11",
+        "candy_12",
+        "candy_13",
+        "candy_14",
+        "candy_15",
+        "candy_16"
+      ],
+      "prompt": "Scoop some of the small round sweets out of the glass jar with the long spoon that stands in it, and tip them into the red enamel bowl. Hold the spoon by its red handle, lift its bowl out of the sweets, carry it over the red bowl and tip it until at least three sweets have rolled in. Then put the spoon down and let go of it. Leave the red bowl where it is, and do not touch the sweets with your fingers.",
+      "skillCategory": "tool-use"
+    },
+    {
+      "rank": 28,
+      "code": "T28",
+      "id": "w4-clut-kitchen-shaker-to-bowl",
+      "taskFile": "tasks/pick-and-place/w4-clut-kitchen-shaker-to-bowl/task.json",
+      "thumbFile": "catalog/thumbs/w4-clut-kitchen-shaker-to-bowl.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "从厨房杂物中挑出调味罐入红碗",
+      "titleEn": "Pick Seasoning Shaker from Kitchen Clutter into Red Bowl",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "blue_cube",
+        "dots_5",
+        "mustard_bottle",
+        "peach",
+        "red_bowl",
+        "seasoning_shaker",
+        "wooden_box"
+      ],
+      "assetsRaw": [
+        "red_bowl",
+        "wooden_box",
+        "mustard_bottle",
+        "seasoning_shaker",
+        "peach",
+        "blue_cube",
+        "dots_5"
+      ],
+      "prompt": "Pick only the seasoning shaker from the cluttered table and place it into the red bowl on the right. Leave the peach, blue cube, bottle, and tile untouched.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 29,
+      "code": "T29",
+      "id": "w7-nonpnp-hammer-shifted-left",
+      "taskFile": "tasks/tool-use/w7-nonpnp-hammer-shifted-left/task.json",
+      "thumbFile": "catalog/thumbs/w7-nonpnp-hammer-shifted-left.jpg",
+      "category": "tool-use",
+      "categoryZh": "工具使用",
+      "titleZh": "用橡胶锤把钉子敲入左移的钉板",
+      "titleEn": "Hammer Nail into Left-Shifted Board with Rubber Mallet",
+      "ruleType": "joint@1",
+      "assetsLogical": [
+        "blue_cube",
+        "nail_board",
+        "rubber_mallet"
+      ],
+      "assetsRaw": [
+        "nail_board",
+        "rubber_mallet",
+        "blue_cube"
+      ],
+      "prompt": "Pick up the rubber mallet by its handle and strike the nail into the nail board positioned slightly to the left.",
+      "skillCategory": "tool-use"
+    },
+    {
+      "rank": 30,
+      "code": "T30",
+      "id": "boost-asset-blocks-sort-three",
+      "taskFile": "tasks/pick-and-place/boost-asset-blocks-sort-three/task.json",
+      "thumbFile": "catalog/thumbs/boost-asset-blocks-sort-three.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "三积木分拣：两块入木盒，一块入粉盘",
+      "titleEn": "Sort 3 Building Blocks: Two → Box, One → Dish",
+      "ruleType": "sequence@1",
+      "assetsLogical": [
+        "building_block_17",
+        "building_block_18",
+        "building_block_19",
+        "pink_dish",
+        "wooden_box"
+      ],
+      "assetsRaw": [
+        "wooden_box",
+        "pink_dish",
+        "building_block_17",
+        "building_block_18",
+        "building_block_19"
+      ],
+      "prompt": "Place the two left building blocks into the wooden box and the right building block onto the pink dish.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 31,
+      "code": "T31",
+      "id": "boost-lang-cube-blue-dish",
+      "taskFile": "tasks/pick-and-place/boost-lang-cube-blue-dish/task.json",
+      "thumbFile": "catalog/thumbs/boost-lang-cube-blue-dish.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "只挑蓝色方块放入粉盘",
+      "titleEn": "Pick Only Blue Cube onto Pink Dish",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "blue_cube",
+        "color_cube",
+        "pink_cube",
+        "pink_dish",
+        "red_cube",
+        "wooden_box"
+      ],
+      "assetsRaw": [
+        "wooden_box",
+        "pink_dish",
+        "red_cube",
+        "pink_cube",
+        "blue_cube",
+        "color_cube"
+      ],
+      "prompt": "Pick only the blue cube and place it onto the right pink dish. Leave the red, pink, and color cubes untouched.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 32,
+      "code": "T32",
+      "id": "boost-lang-fruit-pair-both",
+      "taskFile": "tasks/pick-and-place/boost-lang-fruit-pair-both/task.json",
+      "thumbFile": "catalog/thumbs/boost-lang-fruit-pair-both.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "苹果入碗、桃子入篮（其余水果不动）",
+      "titleEn": "Apple → Bowl, Peach → Basket (Leave Other Fruits)",
+      "ruleType": "sequence@1",
+      "assetsLogical": [
+        "apple",
+        "basket",
+        "bowl",
+        "lime",
+        "orange",
+        "peach",
+        "pear"
+      ],
+      "assetsRaw": [
+        "bowl",
+        "basket",
+        "apple",
+        "pear",
+        "peach",
+        "lime",
+        "orange"
+      ],
+      "prompt": "Put the apple into the left bowl and the peach into the right basket. Leave the other fruits where they are.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 33,
+      "code": "T33",
+      "id": "boost-lang-groc-can-box",
+      "taskFile": "tasks/pick-and-place/boost-lang-groc-can-box/task.json",
+      "thumbFile": "catalog/thumbs/boost-lang-groc-can-box.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "只挑番茄汤罐头放入木盒",
+      "titleEn": "Pick Only Soup Can into Wooden Box",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "golf_ball",
+        "red_bowl",
+        "seasoning_shaker",
+        "tennis_ball",
+        "tomato_soup_can",
+        "wooden_box"
+      ],
+      "assetsRaw": [
+        "wooden_box",
+        "red_bowl",
+        "tomato_soup_can",
+        "golf_ball",
+        "seasoning_shaker",
+        "tennis_ball"
+      ],
+      "prompt": "Pick only the tomato soup can and place it into the left wooden box. Leave all other items untouched.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 34,
+      "code": "T34",
+      "id": "cx-sort-apple-basket-soup-box",
+      "taskFile": "tasks/pick-and-place/cx-sort-apple-basket-soup-box/task.json",
+      "thumbFile": "catalog/thumbs/cx-sort-apple-basket-soup-box.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "双容器分拣：红苹果入篮 + 罐头入木箱",
+      "titleEn": "Dual Sort: Apple → Basket, Soup Can → Box",
+      "ruleType": "sequence@1",
+      "assetsLogical": [
+        "apple",
+        "basket",
+        "tomato_soup_can",
+        "wooden_box"
+      ],
+      "assetsRaw": [
+        "basket",
+        "wooden_box",
+        "apple",
+        "tomato_soup_can"
+      ],
+      "prompt": "Sort the two items into separate containers: first pick up the dark red apple and put it into the brown wicker basket on the left; then pick up the silver and red tomato soup can and put it into the wooden box on the right. Release both hands and leave both items inside.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 35,
+      "code": "T35",
+      "id": "w3-kitchen-mug-clutter-right",
+      "taskFile": "tasks/pick-and-place/w3-kitchen-mug-clutter-right/task.json",
+      "thumbFile": "catalog/thumbs/w3-kitchen-mug-clutter-right.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "马克杯正立摆到盘子中央（其余不动）",
+      "titleEn": "Place Mug Upright on Plate Center (Leave Clutter)",
+      "ruleType": "stack@1",
+      "assetsLogical": [
+        "apple",
+        "mug",
+        "pear",
+        "plate",
+        "red_cube"
+      ],
+      "assetsRaw": [
+        "plate",
+        "mug",
+        "apple",
+        "pear",
+        "red_cube"
+      ],
+      "prompt": "Pick up the mug on the right and place it upright in the center of the plate. Leave the apple, pear, and red cube untouched.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 36,
+      "code": "T36",
+      "id": "w5-contrast-desk-tile-dish",
+      "taskFile": "tasks/pick-and-place/w5-contrast-desk-tile-dish/task.json",
+      "thumbFile": "catalog/thumbs/w5-contrast-desk-tile-dish.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "办公桌场景：挑一筒麻将牌放入粉盘",
+      "titleEn": "Office Desk: Pick One-Dot Tile onto Pink Dish",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "blue_cube",
+        "desk_lamp",
+        "dots_1",
+        "foam_block",
+        "golf_ball",
+        "pink_dish",
+        "wooden_box"
+      ],
+      "assetsRaw": [
+        "wooden_box",
+        "pink_dish",
+        "desk_lamp",
+        "foam_block",
+        "blue_cube",
+        "dots_1",
+        "golf_ball"
+      ],
+      "prompt": "On the office desk, pinch only the one-dot mahjong tile and place it onto the right pink dish. Leave all other items untouched.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 37,
+      "code": "T37",
+      "id": "w5-contrast-shop-block-box",
+      "taskFile": "tasks/articulated/w5-contrast-shop-block-box/task.json",
+      "thumbFile": "catalog/thumbs/w5-contrast-shop-block-box.jpg",
+      "category": "articulated",
+      "categoryZh": "铰接机构操作",
+      "titleZh": "工作台场景：挑木积木放入木盒",
+      "titleEn": "Workshop: Pick Wooden Block into Wooden Box",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "bowl",
+        "building_block_18",
+        "drawer_cabinet",
+        "lime",
+        "red_cube",
+        "tennis_ball",
+        "wooden_box"
+      ],
+      "assetsRaw": [
+        "drawer_cabinet",
+        "wooden_box",
+        "bowl",
+        "red_cube",
+        "building_block_18",
+        "tennis_ball",
+        "lime"
+      ],
+      "prompt": "In the workshop scene, pick only the wooden building block and place it into the left wooden box. Leave the drawer, red cube, tennis ball, and lime untouched.",
+      "skillCategory": "articulated"
+    },
+    {
+      "rank": 38,
+      "code": "T38",
+      "id": "apple-into-bucket",
+      "taskFile": "tasks/pick-and-place/apple-into-bucket/task.json",
+      "thumbFile": "catalog/thumbs/apple-into-bucket.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "把苹果放入桶中",
+      "titleEn": "Pick Apple into Red Bucket",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "apple",
+        "banana",
+        "bucket",
+        "orange",
+        "pear"
+      ],
+      "assetsRaw": [
+        "bucket",
+        "apple",
+        "banana",
+        "orange",
+        "pear"
+      ],
+      "prompt": "Pick the apple and place it into the bucket.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 39,
+      "code": "T39",
+      "id": "ball-into-bowl",
+      "taskFile": "tasks/pick-and-place/ball-into-bowl/task.json",
+      "thumbFile": "catalog/thumbs/ball-into-bowl.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "把网球放入碗中",
+      "titleEn": "Pick Tennis Ball into Bowl",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "bowl",
+        "golf_ball",
+        "mini_soccer_ball",
+        "tennis_ball"
+      ],
+      "assetsRaw": [
+        "bowl",
+        "tennis_ball",
+        "golf_ball",
+        "mini_soccer_ball"
+      ],
+      "prompt": "Pick the tennis ball and place it into the bowl.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 40,
+      "code": "T40",
+      "id": "cx-scene-two-blocks-into-wooden-box",
+      "taskFile": "tasks/pick-and-place/cx-scene-two-blocks-into-wooden-box/task.json",
+      "thumbFile": "catalog/thumbs/cx-scene-two-blocks-into-wooden-box.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "蓝红双积木入木箱（留绿块不动）",
+      "titleEn": "Blue & Red Blocks into Box (Leave Green)",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "blue_block",
+        "green_block",
+        "red_block",
+        "wooden_box"
+      ],
+      "assetsRaw": [
+        "wooden_box",
+        "blue_block",
+        "red_block",
+        "green_block"
+      ],
+      "prompt": "Put both the blue block and the red block into the wooden box, leaving the green block untouched on the table.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 41,
+      "code": "T41",
+      "id": "handson-t28-place-tableware",
+      "taskFile": "tasks/pick-and-place/handson-t28-place-tableware/task.json",
+      "thumbFile": "catalog/thumbs/handson-t28-place-tableware.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "马克杯正立摆到盘子右上方",
+      "titleEn": "Place Mug Upright Above-Right of Plate",
+      "ruleType": "place@1",
+      "assetsLogical": [
+        "mug",
+        "plate",
+        "square_area"
+      ],
+      "assetsRaw": [
+        "plate",
+        "square_area",
+        "mug"
+      ],
+      "prompt": "Pick up the mug and place it above and to the right of the plate, upright with its opening facing up.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 42,
+      "code": "T42",
+      "id": "lift-large-marker",
+      "taskFile": "tasks/pick-and-place/lift-large-marker/task.json",
+      "thumbFile": "catalog/thumbs/lift-large-marker.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "捏起黑色记号笔抬离桌面",
+      "titleEn": "Grasp and Lift Black Marker Pen",
+      "ruleType": "lift@1",
+      "assetsLogical": [
+        "ycb_large_marker"
+      ],
+      "assetsRaw": [
+        "ycb_large_marker"
+      ],
+      "prompt": "Grasp the black marker pen and lift it clearly off the table, holding it steady in the air.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 43,
+      "code": "T43",
+      "id": "peach-into-enamel-bowl",
+      "taskFile": "tasks/pick-and-place/peach-into-enamel-bowl/task.json",
+      "thumbFile": "catalog/thumbs/peach-into-enamel-bowl.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "把桃子放入红色搪瓷碗",
+      "titleEn": "Pick Peach into Red Enamel Bowl",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "enamel_bowl",
+        "peach"
+      ],
+      "assetsRaw": [
+        "peach",
+        "enamel_bowl"
+      ],
+      "prompt": "Pick up the peach and place it into the red enamel bowl. Release your hand once it rests inside.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 44,
+      "code": "T44",
+      "id": "pick-named-into-bowl",
+      "taskFile": "tasks/pick-and-place/pick-named-into-bowl/task.json",
+      "thumbFile": "catalog/thumbs/pick-named-into-bowl.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "按名挑出指定物体放入碗中（其余不动）",
+      "titleEn": "Pick Named Object into Bowl (Leave Others)",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "bowl",
+        "golf_ball",
+        "lime",
+        "peach"
+      ],
+      "assetsRaw": [
+        "bowl",
+        "peach",
+        "lime",
+        "golf_ball"
+      ],
+      "prompt": "Put the peach into the bowl. Leave the other things where they are.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 45,
+      "code": "T45",
+      "id": "pick-up-object",
+      "taskFile": "tasks/pick-and-place/pick-up-object/task.json",
+      "thumbFile": "catalog/thumbs/pick-up-object.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "拿起桌面指定物体",
+      "titleEn": "Pick Up Specified Object from Cluttered Table",
+      "ruleType": "lift@1",
+      "assetsLogical": [
+        "apple",
+        "hammer",
+        "mug",
+        "sugar_box",
+        "tomato_soup_can"
+      ],
+      "assetsRaw": [
+        "tomato_soup_can",
+        "apple",
+        "sugar_box",
+        "mug",
+        "hammer"
+      ],
+      "prompt": "Find the silver cylindrical tomato soup can among the objects on the table. Close your fingers around its sides and lift it at least ten centimeters above its starting height. Keep it raised in your grasp until the task ends.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 46,
+      "code": "T46",
+      "id": "place-flat-driver-on-long-pad",
+      "taskFile": "tasks/tool-use/place-flat-driver-on-long-pad/task.json",
+      "thumbFile": "catalog/thumbs/place-flat-driver-on-long-pad.jpg",
+      "category": "tool-use",
+      "categoryZh": "工具使用",
+      "titleZh": "螺丝刀放到灰色长垫上",
+      "titleEn": "Place Flathead Screwdriver on Gray Long Pad",
+      "ruleType": "place@1",
+      "assetsLogical": [
+        "long_pad",
+        "ycb_flat_driver"
+      ],
+      "assetsRaw": [
+        "ycb_flat_driver",
+        "long_pad"
+      ],
+      "prompt": "Pick up the flathead screwdriver and place it onto the gray long pad. Release your hand once it rests inside the zone.",
+      "skillCategory": "tool-use"
+    },
+    {
+      "rank": 47,
+      "code": "T47",
+      "id": "place-cracker-box-on-square-area",
+      "taskFile": "tasks/pick-and-place/place-cracker-box-on-square-area/task.json",
+      "thumbFile": "catalog/thumbs/place-cracker-box-on-square-area.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "红色饼干盒放到绿色方形区域",
+      "titleEn": "Place Red Cracker Box on Green Square Area",
+      "ruleType": "place@1",
+      "assetsLogical": [
+        "square_area",
+        "ycb_cracker_box"
+      ],
+      "assetsRaw": [
+        "ycb_cracker_box",
+        "square_area"
+      ],
+      "prompt": "Pick up the red cracker box and place it onto the green square zone. Release your hand once it rests inside the zone.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 48,
+      "code": "T48",
+      "id": "put-bottles-into-bin",
+      "taskFile": "tasks/pick-and-place/put-bottles-into-bin/task.json",
+      "thumbFile": "catalog/thumbs/put-bottles-into-bin.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "把三个瓶罐放进垃圾桶",
+      "titleEn": "Put Two Bottles and a Soup Can into Dustbin",
+      "ruleType": "contain@1",
+      "assetsLogical": [
+        "dustbin",
+        "mustard_bottle",
+        "tomato_soup_can",
+        "water_bottle"
+      ],
+      "assetsRaw": [
+        "mustard_bottle",
+        "water_bottle",
+        "tomato_soup_can",
+        "dustbin"
+      ],
+      "prompt": "Put the yellow mustard bottle, the cream water bottle with the dark red cap and the red-and-silver tomato soup can into the green dustbin. Pick up one at a time, pass it to your other hand if needed, then lower it past the rim and release it inside. Leave the bin upright with all three objects inside and both hands clear.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 49,
+      "code": "T49",
+      "id": "stack-blocks-in-order",
+      "taskFile": "tasks/pick-and-place/stack-blocks-in-order/task.json",
+      "thumbFile": "catalog/thumbs/stack-blocks-in-order.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "按顺序叠方块（绿→红→蓝）",
+      "titleEn": "Stack Blocks in Order (Green → Red → Blue)",
+      "ruleType": "stack@1",
+      "assetsLogical": [
+        "blue_block",
+        "green_block",
+        "red_block"
+      ],
+      "assetsRaw": [
+        "blue_block",
+        "red_block",
+        "green_block"
+      ],
+      "prompt": "Use the green block as the base of the tower. Pick up the red block, center it on the green one and release it. Place the blue block squarely on the red one, then withdraw your hands and leave the tower standing.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 50,
+      "code": "T50",
+      "id": "cx-tower-three-colored-discs",
+      "taskFile": "tasks/pick-and-place/cx-tower-three-colored-discs/task.json",
+      "thumbFile": "catalog/thumbs/cx-tower-three-colored-discs.jpg",
+      "category": "pick-and-place",
+      "categoryZh": "抓取与放置",
+      "titleZh": "三色圆盘搭三层塔（大红→中黄→小蓝）",
+      "titleEn": "Stack Three Graduated Colored Discs",
+      "ruleType": "stack@1",
+      "assetsLogical": [
+        "disc_large",
+        "disc_medium",
+        "disc_small"
+      ],
+      "assetsRaw": [
+        "disc_large",
+        "disc_medium",
+        "disc_small"
+      ],
+      "prompt": "Leave the large red disc on the table as the base. Stack the medium yellow disc centered on top of the large red disc, then stack the small blue disc on top of the yellow disc to form a three-layer tower. Release and withdraw both hands.",
+      "skillCategory": "pick-and-place"
+    },
+    {
+      "rank": 51,
+      "code": "T51",
+      "id": "hammer-nail",
+      "taskFile": "tasks/tool-use/hammer-nail/task.json",
+      "thumbFile": "catalog/thumbs/hammer-nail.jpg",
+      "category": "tool-use",
+      "categoryZh": "工具使用",
+      "titleZh": "用橡胶锤敲钉子",
+      "titleEn": "Hammer Nail with Rubber Mallet",
+      "ruleType": "joint@1",
+      "assetsLogical": [
+        "nail_board",
+        "rubber_mallet"
+      ],
+      "assetsRaw": [
+        "nail_board",
+        "rubber_mallet"
+      ],
+      "prompt": "Drive the nail into the wooden board with the rubber mallet that stands beside it on one flat face of its black head, its orange handle sloping down to the table away from the board. Take the mallet by its handle near the head and lift it with that face still pointing down, hold the face over the nail and strike the nail's head with it until the nail has gone at least 12 millimeters deeper. Never push the nail with your fingers. Then set the mallet down on the table and let go of it.",
+      "skillCategory": "tool-use"
+    },
+    {
+      "rank": 52,
+      "code": "T52",
+      "id": "push-t",
+      "taskFile": "tasks/push-and-reorient/push-t/task.json",
+      "thumbFile": "catalog/thumbs/push-t.jpg",
+      "category": "push-and-reorient",
+      "categoryZh": "推移与姿态调整",
+      "titleZh": "推 T 形块精准对位",
+      "titleEn": "Push T-Block onto Target Pad",
+      "ruleType": "align@1",
+      "assetsLogical": [
+        "t_block",
+        "t_pad"
+      ],
+      "assetsRaw": [
+        "t_block",
+        "t_pad"
+      ],
+      "prompt": "Slide the red T-shaped block onto the gray T-shaped pad, keeping the block flat on the table. Push against the ends of the crossbar to turn it until the stem and both ends line up with the pad. Move your hand clear and leave the block in place.",
+      "skillCategory": "push-and-reorient"
+    }
+  ]
+}

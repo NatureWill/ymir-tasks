@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "turn-cup-right-way-up",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "cup",
+        "positionM": [
+          0.5,
+          0,
+          0.53
+        ],
+        "rollRad": 3.1416,
+        "jitterXYM": 0.06
+      }
+    ]
+  },
+  "prompt": "The orange cup stands upside down on the table. Pick it up, turn it over and stand it on its base with its opening up, then let go of it.",
+  "success": {
+    "type": "upright@1",
+    "object": "cup",
+    "liftM": 0.03
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 18000
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "place-cracker-box-on-square-area",
+  "robot": "rokae-wuji",
+  "scene": {
+    "extends": "workstation",
+    "objects": [
+      {
+        "name": "ycb_cracker_box",
+        "positionM": [
+          0.44,
+          -0.07,
+          0.50049
+        ],
+        "jitterXYM": 0.012,
+        "jitterYawRad": 0.2
+      },
+      {
+        "name": "square_area",
+        "positionM": [
+          0.56,
+          0.14,
+          0.501
+        ],
+        "jitterXYM": 0.008,
+        "jitterYawRad": 0.05
+      }
+    ]
+  },
+  "prompt": "Pick up the red cracker box and place it onto the green square zone. Release your hand once it rests inside the zone.",
+  "success": {
+    "type": "place@1",
+    "objects": [
+      "ycb_cracker_box"
+    ],
+    "zones": [
+      "square_area"
+    ]
+  },
+  "episodes": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "horizonTicks": 10800
+}
