@@ -140,6 +140,19 @@ const builderPage = inWorkbench(async (page) => {
     ['candy', 'candy_2', 'small_package_box', 'small_package_box_2']
   );
   assert(await page.locator('#message').isHidden());
+  await page.locator('#sb-save').click();
+  await page.locator('#scene-builder-pane').waitFor({ state: 'hidden' });
+  // Custom scenes built in Evaluate stay in Natura-1 and can enter and exit Script debug cleanly.
+  assert(await page.locator('#natura-1-settings').isVisible());
+  assert(await page.locator('#script-mode').isHidden());
+  await page.locator('#inspect').click();
+  await page.locator('#script-debug').check();
+  await page.locator('#script-mode').waitFor({ state: 'visible' });
+  await page.locator('#script-mode').click();
+  await page.locator('#script-mode').waitFor({ state: 'hidden' });
+  assert(await page.locator('#natura-1-settings').isVisible());
+  await page.locator('#script-debug').check();
+  await page.locator('#script-mode').waitFor({ state: 'visible' });
   await page.evaluate(() => window.ymir!.step(60));
   await page.screenshot({ path: join(out, 'scene-builder-instances.png') });
   assert.deepEqual(errors, []);
