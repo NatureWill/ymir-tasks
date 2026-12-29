@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { localManifest, localPhysics } from 'ymir/src/host/local';
 import type { Physics } from 'ymir/src/physics/mujoco';
-import type { Workcell } from 'ymir/src/sim/contract';
+import { assetOf, type Workcell } from 'ymir/src/sim/contract';
 import { openEpisode } from 'ymir/src/task/open';
 import { resolveTask } from 'ymir/src/task/task';
 import { generated, registration } from '../scripts/sync-register';
@@ -41,7 +41,7 @@ let tasksManifest: { tasks: TaskEntry[] };
 beforeAll(async () => {
   spec = await localManifest();
   world = await localPhysics(spec);
-  assetsCatalog = await Bun.file(join(root, 'catalog/placeable_assets_73.json')).json();
+  assetsCatalog = await Bun.file(join(root, 'catalog/placeable_assets_70.json')).json();
   tasksManifest = await Bun.file(join(root, 'catalog/tasks_52_manifest.json')).json();
 });
 
@@ -52,15 +52,15 @@ test('workcell and ymir-tasks object library are compiled on MuJoCo 4.2.0', () =
   expect(spec.libraries.map((l) => l.id)).toContain('ymir-tasks');
 });
 
-test('all 73 logical placeable assets (88 raw objects) are compiled cleanly and used by a curated task', () => {
-  expect(assetsCatalog.assets).toHaveLength(73);
+test('all 70 placeable assets are compiled cleanly and used by a curated task', () => {
+  expect(assetsCatalog.assets).toHaveLength(70);
   const byName = new Map(spec.objects.map((o) => [o.name, o]));
 
-  let rawCount = 0;
   for (const entry of assetsCatalog.assets) {
     expect(entry.usedInCurated52.length, `${entry.logicalId} is unused`).toBeGreaterThan(0);
+    // Each logical asset is one catalog object.
+    expect(entry.rawObjectNames).toEqual([entry.logicalId]);
     for (const rawName of entry.rawObjectNames) {
-      rawCount++;
       const obj = byName.get(rawName);
       expect(obj, `missing compiled object ${rawName}`).toBeDefined();
       expect(Math.abs((obj!.massKg ?? 0) - entry.massKg)).toBeLessThan(0.005);
@@ -69,9 +69,41 @@ test('all 73 logical placeable assets (88 raw objects) are compiled cleanly and 
       expect((obj!.joints ?? []).map((j) => j.name)).toEqual(entry.joints);
     }
   }
-  expect(rawCount).toBe(88);
   // The catalog lists every compiled object of the two libraries, and no other.
-  expect(rawCount).toBe(spec.objects.length);
+  expect(assetsCatalog.assets.map((a) => a.logicalId).sort()).toEqual(spec.objects.map((o) => o.name).sort());
+  expect(spec.objects.filter((o) => ['red_block', 'green_block', 'blue_block'].includes(o.name))).toHaveLength(3);
+});
+
+test('repeated objects are one catalog object, and the hammer is gone', () => {
+  const names = spec.objects.map((o) => o.name);
+  expect(names.filter((name) => /^(candy|small_package_box)(_|$)|^hammer$/.test(name)).sort()).toEqual([
+    'candy',
+    'small_package_box',
+  ]);
+});
+
+test('tasks place candies and package boxes as instances of one asset', async () => {
+  const cases = [
+    ['scoop-beans-into-bowl', 'candy', 16, 6],
+    ['dv-pour-candies-cup-to-lunchbox', 'candy', 4, 4],
+    ['rand-stack-three-packages', 'small_package_box', 3, 0],
+  ] as const;
+  for (const [id, asset, count, colors] of cases) {
+    const entry = tasksManifest.tasks.find((t) => t.id === id)!;
+    const task = resolveTask(await Bun.file(join(root, entry.taskFile)).json(), spec);
+    const instances = task.scene.objects.filter((o) => o.asset === asset);
+    expect(instances).toHaveLength(count);
+    expect(new Set(instances.map((o) => o.color).filter(Boolean)).size).toBe(colors);
+    // The goal scores the instances by their names in the scene.
+    expect((task.success as unknown as { objects: string[] }).objects).toEqual(instances.map((o) => o.name));
+    const run = openEpisode(world, task, 42);
+    run.advance(600);
+    task.scene.objects.forEach((o, i) => {
+      if (o.asset !== asset) return;
+      const { pose } = run.measured.objects[i];
+      expect(Math.hypot(...pose.slice(0, 3).map((v, k) => v - run.spec.scene.objects[i].positionM[k])), o.name).toBeLessThan(0.02);
+    });
+  }
 });
 
 test('all 52 curated tasks resolve cleanly and step without physics errors', async () => {
@@ -88,6 +120,7 @@ test('all 52 curated tasks resolve cleanly and step without physics errors', asy
     expect(raw.success?.type).toBe(entry.ruleType);
     expect(entry.taskFile).toBe(`tasks/${entry.skillCategory}/${entry.id}/task.json`);
     expect(existsSync(join(root, entry.thumbFile)), `missing thumbnail ${entry.thumbFile}`).toBe(true);
+    expect(entry.assetsRaw).toEqual([...new Set<string>(raw.scene.objects.map(assetOf))]);
     expect(ids.has(entry.id)).toBe(false);
     ids.add(entry.id);
 

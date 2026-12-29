@@ -6,9 +6,9 @@
   "nameEn": "Curated 52 Dexterous Manipulation Benchmark (52)",
   "shortZh": "精选 52 题",
   "shortEn": "Curated 52",
-  "generatedAt": "2026-12-29T14:59:46+08:00",
-  "descriptionZh": "精选的 52 道高多样性灵巧操作评测任务（覆盖 5 类技能目录 / 9 种判定规则，面向 Natura-1 评测），使用全部 73 个可自由摆放的开源逻辑资产。",
-  "descriptionEn": "52 curated diverse dexterous manipulation tasks for Natura-1 evaluation, covering 5 skill directories and 9 Ymir rules. They use all 73 open-source placeable logical assets.",
+  "generatedAt": "2026-12-29T18:04:09+08:00",
+  "descriptionZh": "精选的 52 道高多样性灵巧操作评测任务（覆盖 5 类技能目录 / 9 种判定规则，面向 Natura-1 评测），使用全部 70 个可自由摆放的开源逻辑资产。",
+  "descriptionEn": "52 curated diverse dexterous manipulation tasks for Natura-1 evaluation, covering 5 skill directories and 9 Ymir rules. They use all 70 open-source placeable logical assets.",
   "categories": [
     {
       "id": "pick-and-place",
@@ -1423,14 +1423,10 @@
       "ruleType": "stack@1",
       "assets": [
         "apple",
-        "small_package_box_1",
-        "small_package_box_2",
-        "small_package_box_3"
+        "small_package_box"
       ],
       "rawObjects": [
-        "small_package_box_1",
-        "small_package_box_2",
-        "small_package_box_3",
+        "small_package_box",
         "apple"
       ],
       "task": {
@@ -1442,6 +1438,7 @@
           "objects": [
             {
               "name": "small_package_box_1",
+              "asset": "small_package_box",
               "positionM": [
                 0.54,
                 0.0,
@@ -1451,6 +1448,7 @@
             },
             {
               "name": "small_package_box_2",
+              "asset": "small_package_box",
               "positionM": [
                 0.44,
                 0.18,
@@ -1460,6 +1458,7 @@
             },
             {
               "name": "small_package_box_3",
+              "asset": "small_package_box",
               "positionM": [
                 0.44,
                 -0.18,
@@ -1791,17 +1790,14 @@
       "titleEn": "Pour Candies from Purple Cup into Lunchbox",
       "ruleType": "contain@1",
       "assets": [
-        "candy_1..16",
+        "candy",
         "ho_lunchbox",
         "purple_cup"
       ],
       "rawObjects": [
         "purple_cup",
         "ho_lunchbox",
-        "candy_4",
-        "candy_5",
-        "candy_6",
-        "candy_7"
+        "candy"
       ],
       "task": {
         "schemaVersion": 1,
@@ -1832,6 +1828,8 @@
             },
             {
               "name": "candy_4",
+              "asset": "candy",
+              "color": "#f08a24",
               "positionM": [
                 0.493,
                 0.1632,
@@ -1841,6 +1839,8 @@
             },
             {
               "name": "candy_5",
+              "asset": "candy",
+              "color": "#e86aa6",
               "positionM": [
                 0.5074,
                 0.1765,
@@ -1850,6 +1850,8 @@
             },
             {
               "name": "candy_6",
+              "asset": "candy",
+              "color": "#3b7fd9",
               "positionM": [
                 0.4934,
                 0.1772,
@@ -1859,6 +1861,8 @@
             },
             {
               "name": "candy_7",
+              "asset": "candy",
+              "color": "#e23b3b",
               "positionM": [
                 0.507,
                 0.1625,
@@ -1959,7 +1963,7 @@
       "titleEn": "Scoop Candies into Enamel Bowl",
       "ruleType": "contain@1",
       "assets": [
-        "candy_1..16",
+        "candy",
         "enamel_bowl",
         "glass_jar",
         "long_spoon"
@@ -1968,22 +1972,7 @@
         "glass_jar",
         "enamel_bowl",
         "long_spoon",
-        "candy_1",
-        "candy_2",
-        "candy_3",
-        "candy_4",
-        "candy_5",
-        "candy_6",
-        "candy_7",
-        "candy_8",
-        "candy_9",
-        "candy_10",
-        "candy_11",
-        "candy_12",
-        "candy_13",
-        "candy_14",
-        "candy_15",
-        "candy_16"
+        "candy"
       ],
       "task": {
         "schemaVersion": 1,
@@ -2024,6 +2013,8 @@
             },
             {
               "name": "candy_1",
+              "asset": "candy",
+              "color": "#e23b3b",
               "positionM": [
                 0.52319,
                 0.08826,
@@ -2033,6 +2024,8 @@
             },
             {
               "name": "candy_2",
+              "asset": "candy",
+              "color": "#f2c230",
               "positionM": [
                 0.53272,
                 0.09837,
@@ -2042,6 +2035,8 @@
             },
             {
               "name": "candy_3",
+              "asset": "candy",
+              "color": "#3aa655",
               "positionM": [
                 0.54255,
                 0.10809,
@@ -2051,6 +2046,8 @@
             },
             {
               "name": "candy_4",
+              "asset": "candy",
+              "color": "#f08a24",
               "positionM": [
                 0.51891,
                 0.06712,
@@ -2060,6 +2057,8 @@
             },
             {
               "name": "candy_5",
+              "asset": "candy",
+              "color": "#e86aa6",
               "positionM": [
                 0.5296,
                 0.07585,
@@ -2069,6 +2068,8 @@
             },
             {
               "name": "candy_6",
+              "asset": "candy",
+              "color": "#3b7fd9",
               "positionM": [
                 0.53872,
                 0.08583,
@@ -2078,6 +2079,8 @@
             },
             {
               "name": "candy_7",
+              "asset": "candy",
+              "color": "#e23b3b",
               "positionM": [
                 0.55013,
                 0.09381,
@@ -2087,6 +2090,8 @@
             },
             {
               "name": "candy_8",
+              "asset": "candy",
+              "color": "#f2c230",
               "positionM": [
                 0.56907,
                 0.09469,
@@ -2096,6 +2101,8 @@
             },
             {
               "name": "candy_9",
+              "asset": "candy",
+              "color": "#3aa655",
               "positionM": [
                 0.5306,
                 0.06015,
@@ -2105,6 +2112,8 @@
             },
             {
               "name": "candy_10",
+              "asset": "candy",
+              "color": "#f08a24",
               "positionM": [
                 0.54124,
                 0.06891,
@@ -2114,6 +2123,8 @@
             },
             {
               "name": "candy_11",
+              "asset": "candy",
+              "color": "#e86aa6",
               "positionM": [
                 0.54994,
                 0.07977,
@@ -2123,6 +2134,8 @@
             },
             {
               "name": "candy_12",
+              "asset": "candy",
+              "color": "#3b7fd9",
               "positionM": [
                 0.56054,
                 0.08233,
@@ -2132,6 +2145,8 @@
             },
             {
               "name": "candy_13",
+              "asset": "candy",
+              "color": "#e23b3b",
               "positionM": [
                 0.52154,
                 0.05471,
@@ -2141,6 +2156,8 @@
             },
             {
               "name": "candy_14",
+              "asset": "candy",
+              "color": "#f2c230",
               "positionM": [
                 0.53794,
                 0.0487,
@@ -2150,6 +2167,8 @@
             },
             {
               "name": "candy_15",
+              "asset": "candy",
+              "color": "#3aa655",
               "positionM": [
                 0.54829,
                 0.05811,
@@ -2159,6 +2178,8 @@
             },
             {
               "name": "candy_16",
+              "asset": "candy",
+              "color": "#f08a24",
               "positionM": [
                 0.55665,
                 0.06915,
@@ -4003,7 +4024,6 @@
       "ruleType": "lift@1",
       "assets": [
         "apple",
-        "hammer",
         "mug",
         "sugar_box",
         "tomato_soup_can"
@@ -4012,8 +4032,7 @@
         "tomato_soup_can",
         "apple",
         "sugar_box",
-        "mug",
-        "hammer"
+        "mug"
       ],
       "task": {
         "schemaVersion": 1,
@@ -4059,17 +4078,6 @@
               ],
               "jitterXYM": 0.02,
               "jitterYawRad": 0.6
-            },
-            {
-              "name": "hammer",
-              "positionM": [
-                0.78,
-                0.05,
-                0.5171
-              ],
-              "yawRad": -1.5707963267948966,
-              "jitterXYM": 0.02,
-              "jitterYawRad": 0.15
             }
           ]
         },

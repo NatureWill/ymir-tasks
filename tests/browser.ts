@@ -11,7 +11,7 @@ await mkdir(artifacts, { recursive: true });
 const out = await mkdtemp(join(artifacts, 'workbench-'));
 const manifest: { tasks: { id: string }[] } = await Bun.file(join(repository, 'catalog/tasks_52_manifest.json')).json();
 
-const summary = await inWorkbench(async (page) => {
+const taskPage = inWorkbench(async (page) => {
   const errors: string[] = [];
   page.on('pageerror', (error) => errors.push(error.message));
 
@@ -71,8 +71,8 @@ const summary = await inWorkbench(async (page) => {
   assert(pushT(zh).includes('把红色 T 形块推到灰色 T 形目标垫上，位置相差不超过 7 毫米、朝向相差不超过 7°'), pushT(zh));
 
   // Select the first curated task via the picker UI, then load & step representative scenes covering stacking,
-  // bimanual lifting, articulated parts, the swapped-in tomato soup can, and the align@1 rule (red_block, dustbin,
-  // pot, v5_dual_stove, mustard_bottle, t_block).
+  // bimanual lifting, articulated parts, the swapped-in tomato soup can, the align@1 rule, and several instances of
+  // one asset (red_block, dustbin, pot, v5_dual_stove, mustard_bottle, t_block, candy, small_package_box).
   await page.locator('#task-card').click();
   await page.locator('#task-picker-list .tpk-row[data-task="cx-tower-rgb-red-green-blue"]').click();
   await page.waitForFunction(() => window.ymir?.state().result.task === 'cx-tower-rgb-red-green-blue');
@@ -84,6 +84,10 @@ const summary = await inWorkbench(async (page) => {
     ['artic-turn-v5-stove-right-knob', 'tasks/articulated/artic-turn-v5-stove-right-knob/task.json'],
     ['put-bottles-into-bin', 'tasks/pick-and-place/put-bottles-into-bin/task.json'],
     ['push-t', 'tasks/push-and-reorient/push-t/task.json'],
+    ['pick-up-object', 'tasks/pick-and-place/pick-up-object/task.json'],
+    ['rand-stack-three-packages', 'tasks/pick-and-place/rand-stack-three-packages/task.json'],
+    ['scoop-beans-into-bowl', 'tasks/tool-use/scoop-beans-into-bowl/task.json'],
+    ['dv-pour-candies-cup-to-lunchbox', 'tasks/tool-use/dv-pour-candies-cup-to-lunchbox/task.json'],
   ] as const;
   for (const [taskId, relPath] of samples) {
     const taskJson = await Bun.file(join(repository, relPath)).json();
@@ -97,4 +101,50 @@ const summary = await inWorkbench(async (page) => {
   return { listedTasks: en.length, curatedTasks: manifest.tasks.length };
 });
 
-console.log(JSON.stringify({ out, summary }));
+// Scene Builder shows each repeated object as one card, and each click of the card places one more instance. It has a
+// page of its own, because an episode that has started locks it.
+const builderPage = inWorkbench(async (page) => {
+  page.setDefaultTimeout(15000);
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  const holds = (n: number) => page.waitForFunction((n) => window.ymir!.state().sample.objectPoses.length === n, n);
+  await page.locator('#scene-builder-open').click();
+  await page.locator('#scene-builder-pane').waitFor();
+  await page.locator('#sb-clear').click();
+  await holds(0);
+  const cards = await page
+    .locator('#sb-grid .sb-card')
+    .evaluateAll((all) => all.map((card) => (card as HTMLElement).dataset.object!));
+  assert.equal(cards.length, 70);
+  assert.deepEqual(cards.filter((name) => /^(candy|small_package_box)(_|$)|^hammer$/.test(name)).sort(), [
+    'candy',
+    'small_package_box',
+  ]);
+  let placed = 0;
+  for (const [asset, label] of [
+    ['candy', 'candy'],
+    ['small_package_box', 'small package box'],
+  ]) {
+    const card = page.locator(`#sb-grid .sb-card[data-object="${asset}"]`);
+    assert.equal(await card.locator('.sb-card-name').innerText(), label);
+    for (const count of [1, 2]) {
+      await card.click();
+      await holds(++placed);
+      assert.equal(await card.locator('.sb-card-count').innerText(), `×${count}`);
+    }
+  }
+  assert.deepEqual(
+    await page
+      .locator('#sb-placed-list [data-select-obj]')
+      .evaluateAll((chips) => chips.map((chip) => (chip as HTMLElement).dataset.selectObj)),
+    ['candy', 'candy_2', 'small_package_box', 'small_package_box_2']
+  );
+  assert(await page.locator('#message').isHidden());
+  await page.evaluate(() => window.ymir!.step(60));
+  await page.screenshot({ path: join(out, 'scene-builder-instances.png') });
+  assert.deepEqual(errors, []);
+  return { cards: cards.length, placed };
+});
+
+const [summary, sceneBuilder] = await Promise.all([taskPage, builderPage]);
+console.log(JSON.stringify({ out, summary, sceneBuilder }));

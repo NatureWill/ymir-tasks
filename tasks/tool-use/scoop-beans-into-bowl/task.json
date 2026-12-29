@@ -37,6 +37,8 @@
       },
       {
         "name": "candy_1",
+        "asset": "candy",
+        "color": "#e23b3b",
         "positionM": [
           0.52319,
           0.08826,
@@ -46,6 +48,8 @@
       },
       {
         "name": "candy_2",
+        "asset": "candy",
+        "color": "#f2c230",
         "positionM": [
           0.53272,
           0.09837,
@@ -55,6 +59,8 @@
       },
       {
         "name": "candy_3",
+        "asset": "candy",
+        "color": "#3aa655",
         "positionM": [
           0.54255,
           0.10809,
@@ -64,6 +70,8 @@
       },
       {
         "name": "candy_4",
+        "asset": "candy",
+        "color": "#f08a24",
         "positionM": [
           0.51891,
           0.06712,
@@ -73,6 +81,8 @@
       },
       {
         "name": "candy_5",
+        "asset": "candy",
+        "color": "#e86aa6",
         "positionM": [
           0.5296,
           0.07585,
@@ -82,6 +92,8 @@
       },
       {
         "name": "candy_6",
+        "asset": "candy",
+        "color": "#3b7fd9",
         "positionM": [
           0.53872,
           0.08583,
@@ -91,6 +103,8 @@
       },
       {
         "name": "candy_7",
+        "asset": "candy",
+        "color": "#e23b3b",
         "positionM": [
           0.55013,
           0.09381,
@@ -100,6 +114,8 @@
       },
       {
         "name": "candy_8",
+        "asset": "candy",
+        "color": "#f2c230",
         "positionM": [
           0.56907,
           0.09469,
@@ -109,6 +125,8 @@
       },
       {
         "name": "candy_9",
+        "asset": "candy",
+        "color": "#3aa655",
         "positionM": [
           0.5306,
           0.06015,
@@ -118,6 +136,8 @@
       },
       {
         "name": "candy_10",
+        "asset": "candy",
+        "color": "#f08a24",
         "positionM": [
           0.54124,
           0.06891,
@@ -127,6 +147,8 @@
       },
       {
         "name": "candy_11",
+        "asset": "candy",
+        "color": "#e86aa6",
         "positionM": [
           0.54994,
           0.07977,
@@ -136,6 +158,8 @@
       },
       {
         "name": "candy_12",
+        "asset": "candy",
+        "color": "#3b7fd9",
         "positionM": [
           0.56054,
           0.08233,
@@ -145,6 +169,8 @@
       },
       {
         "name": "candy_13",
+        "asset": "candy",
+        "color": "#e23b3b",
         "positionM": [
           0.52154,
           0.05471,
@@ -154,6 +180,8 @@
       },
       {
         "name": "candy_14",
+        "asset": "candy",
+        "color": "#f2c230",
         "positionM": [
           0.53794,
           0.0487,
@@ -163,6 +191,8 @@
       },
       {
         "name": "candy_15",
+        "asset": "candy",
+        "color": "#3aa655",
         "positionM": [
           0.54829,
           0.05811,
@@ -172,6 +202,8 @@
       },
       {
         "name": "candy_16",
+        "asset": "candy",
+        "color": "#f08a24",
         "positionM": [
           0.55665,
           0.06915,

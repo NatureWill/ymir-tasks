@@ -1,7 +1,7 @@
 # ymir-tasks
 
 面向 [Ymir](https://github.com/NatureWill/Ymir) 仿真器的精选开源评测任务集：**52 道多样化操作任务**与
-**73 个可自由摆放的逻辑资产**（88 个 Ymir 原始目录物体），已在 Ymir 的 MuJoCo **4.2.0** + Three.js 工位上验证，
+**70 个可自由摆放的资产**，已在 Ymir 的 MuJoCo **4.2.0** + Three.js 工位上验证，
 可直接用于评测 **Natura-1** 物理基础模型策略、VLM 编排执行与 MCP 智能体。[English README](README.md)
 
 ## 仓库结构
@@ -9,12 +9,12 @@
 | 目录 | 内容 |
 | --- | --- |
 | `tasks/` | 52 道精选任务，按操作技能分组（`tasks/<category>/<id>/task.json`）。 |
-| `objects/` | 70 个非内置逻辑资产（85 个原始目录 JSON 文件），按场景分组（`objects/<scene>/<name>.json`）；加上 Ymir 内置 `objects` 库（`red_block`、`green_block`、`blue_block`），共 73 个逻辑资产（88 个原始物体）。 |
+| `objects/` | 67 个资产，每个对应一个目录 JSON 文件，按场景分组（`objects/<scene>/<name>.json`）；加上 Ymir 内置 `objects` 库（`red_block`、`green_block`、`blue_block`），共 70 个资产。同一资产可在场景中摆放多个实例：各实例使用独立的 `name` 和相同的 `asset`，并可单独设置 `color`。 |
 | `assets/local/` | 无外部托管的原创模型本地网格清单（目前为空）；清单中的文件由 `bun run prepare:objects` 自动写入 `ymir/artifacts/object-cache/`。 |
 | `rules/` | Ymir 内置 `stack@1` 之外的 10 条共享成功判定规则（`align@1`、`carry@1`、`contain@1`、`fifo@1`、`handover@1`、`joint@1`、`lift@1`、`place@1`、`sequence@1`、`upright@1`）及其 JSON Schema。 |
-| `catalog/` | 可直接使用的清单（`placeable_assets_73.json`/`.csv`、`tasks_52_manifest.json`/`.csv`、`task_bank.json`）与 52 张初始场景缩略图（`catalog/thumbs/<id>.jpg`）。 |
+| `catalog/` | 可直接使用的清单（`placeable_assets_70.json`/`.csv`、`tasks_52_manifest.json`/`.csv`、`task_bank.json`）与 52 张初始场景缩略图（`catalog/thumbs/<id>.jpg`）。 |
 | `src/` | 主机端与 Workbench 集成（`host.ts`、`register.ts`、`sim.ts`、`workbench/`）。 |
-| `tests/` | 自动验证全部 73 个资产、52 道任务、规则与文案完整性，以及真实浏览器中的 Workbench。 |
+| `tests/` | 自动验证全部 70 个资产、52 道任务、规则与文案完整性，以及真实浏览器中的 Workbench。 |
 | `ymir/` | 固定版本的 [Ymir](https://github.com/NatureWill/Ymir) 子模块（MuJoCo 4.2.0 + Three.js + Natura-1 T-Canvas 集成）。 |
 
 ## 环境准备
@@ -82,10 +82,10 @@ bun run test:browser
   `push-and-reorient`：4）与 9 种 Ymir 成功判定规则（`contain@1`：16、`stack@1`：8、`joint@1`：7、`sequence@1`：6、
   `lift@1`：5、`place@1`：5、`upright@1`：3、`handover@1`：1、`align@1`：1）。Workbench 按交付顺序列出：第 1 题为
   `cx-tower-rgb-red-green-blue`，第 10 题为 `cx-bimanual-lift-dustbin`。
-- **73 个可摆放逻辑资产 / 88 个原始物体**：全部被 52 道任务引用，且均可用于开放式
+- **70 个可摆放资产**（3 个内置 + 67 个 `ymir-tasks` 物体）：全部被 52 道任务引用，且均可用于开放式
   Scene Builder 场景搭建。所有资产均为程序化生成，或采用 Apache-2.0、MIT、CC0-1.0、CC-BY-4.0 许可，不含任何非商用许可资产。
 - 完整的机器可读元数据见 [catalog/tasks_52_manifest.json](catalog/tasks_52_manifest.json) 与
-  [catalog/placeable_assets_73.json](catalog/placeable_assets_73.json)。
+  [catalog/placeable_assets_70.json](catalog/placeable_assets_70.json)。
 
 ## 许可
 
