@@ -7,6 +7,7 @@
     "objects": [
       {
         "name": "small_package_box_1",
+        "asset": "small_package_box",
         "positionM": [
           0.54,
           0.0,
@@ -16,6 +17,7 @@
       },
       {
         "name": "small_package_box_2",
+        "asset": "small_package_box",
         "positionM": [
           0.44,
           0.18,
@@ -25,6 +27,7 @@
       },
       {
         "name": "small_package_box_3",
+        "asset": "small_package_box",
         "positionM": [
           0.44,
           -0.18,

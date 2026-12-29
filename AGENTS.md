@@ -10,6 +10,7 @@ Ymir's [instructions](ymir/AGENTS.md) apply here too. This file adds what is spe
 - `objects/<scene>/<name>.json`: open-source object catalog organized by scene domain (`kitchen`, `home`, `office`,
   `lab`, `workshop`, `games`, `benchmarks`), compiled into the `ymir-tasks` library under Ymir's MuJoCo
   version. Object stems must remain globally unique across this repository and Ymir's built-in `objects` library.
+  Do not add numbered copies of one object: place instances with `asset` (and `color`) in the task's scene.
 - `assets/local/`: tracked binaries for original models without an external host, seeded into the object cache by
   `scripts/prepare_objects.py`. External assets must be pinned by public HTTPS URL, SHA-256, and license (do not add
   large object meshes/textures to Git LFS).
@@ -21,8 +22,8 @@ Ymir's [instructions](ymir/AGENTS.md) apply here too. This file adds what is spe
   `-- --only <names>` (with optional `--merge`) to prepare only the objects needed by a task.
 - `rules/`: shared success rules and JSON Schemas used by the curated tasks. Register each rule in `src/register.ts`,
   present it in `src/workbench/goals.ts`, and add its strings to `src/workbench/locale.ts`.
-- `catalog/`: machine-readable manifests of the 52 curated tasks and the 73 logical assets (88 raw objects)
-  (`tasks_52_manifest.json`, `placeable_assets_73.json`, `task_bank.json`) and one start-scene thumbnail for each task
+- `catalog/`: machine-readable manifests of the 52 curated tasks and the 70 placeable assets (3 built-in + 67 here)
+  (`tasks_52_manifest.json`, `placeable_assets_70.json`, `task_bank.json`) and one start-scene thumbnail for each task
   (`catalog/thumbs/<id>.jpg`). Keep the manifest ranks, `src/workbench/index.ts`, and the thumbnails in the same
   #1-#52 order.
 - `ymir/`: pinned Ymir submodule. Do not edit files inside `ymir/` from this repository.

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T14:59:46+08:00",
+  "generatedAt": "2026-12-29T18:04:09+08:00",
   "requiredYmirLibraries": [
     "ymir-tasks"
   ],
-  "totalLogicalAssets": 73,
-  "totalRawObjects": 88,
-  "usedLogicalAssets": 73,
-  "usedRawObjects": 88,
+  "totalLogicalAssets": 70,
+  "totalRawObjects": 70,
+  "usedLogicalAssets": 70,
+  "usedRawObjects": 70,
   "assets": [
     {
       "logicalId": "apple",
@@ -285,26 +285,11 @@
       ]
     },
     {
-      "logicalId": "candy_1..16",
+      "logicalId": "candy",
       "rawObjectNames": [
-        "candy_1",
-        "candy_2",
-        "candy_3",
-        "candy_4",
-        "candy_5",
-        "candy_6",
-        "candy_7",
-        "candy_8",
-        "candy_9",
-        "candy_10",
-        "candy_11",
-        "candy_12",
-        "candy_13",
-        "candy_14",
-        "candy_15",
-        "candy_16"
+        "candy"
       ],
-      "nameZh": "小圆糖果颗粒 (16粒一组)",
+      "nameZh": "小圆糖果颗粒",
       "role": "small_batch_item",
       "roleZh": "批量小颗粒",
       "library": "ymir-tasks",
@@ -767,31 +752,6 @@
         "cx-tower-rgb-red-green-blue",
         "cx-scene-two-blocks-into-wooden-box",
         "stack-blocks-in-order"
-      ]
-    },
-    {
-      "logicalId": "hammer",
-      "rawObjectNames": [
-        "hammer"
-      ],
-      "nameZh": "YCB 铁锤",
-      "role": "graspable_object",
-      "roleZh": "可抓取物体",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | 048_hammer from the YCB Object and Model Set (Calli et al., ycbbenchmarks.com), as post-processed for habitat-sim in the Hugging Face dataset ai-habitat/ycb",
-      "sizeM": [
-        0.1821,
-        0.3327,
-        0.0329
-      ],
-      "sizeCm": "18.2×33.3×3.3 cm",
-      "massKg": 0.665,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 1,
-      "usedInCurated52": [
-        "pick-up-object"
       ]
     },
     {
@@ -1487,65 +1447,15 @@
       ]
     },
     {
-      "logicalId": "small_package_box_1",
+      "logicalId": "small_package_box",
       "rawObjectNames": [
-        "small_package_box_1"
+        "small_package_box"
       ],
-      "nameZh": "小包装纸盒 1",
+      "nameZh": "小包装纸盒",
       "role": "graspable_object",
       "roleZh": "可抓取物体",
       "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | gen5_package_small_1 of the HandsOn benchmark's eval_gen07_stack_boxes scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7). This work is based on \"Cardboard Boxes\" (https://sketchfab.com/3d-models/cardboard-boxes-b0e935d3008b4c2f866e1a8fffe2bc1f) by Isaac Rivera (https://sketchfab.com/silverpirate) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Source page credit: JesterArts_. HandsOn centered and scaled the closed box and welded collision seams.",
-      "sizeM": [
-        0.036,
-        0.036,
-        0.0307
-      ],
-      "sizeCm": "3.6×3.6×3.1 cm",
-      "massKg": 0.03,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 1,
-      "usedInCurated52": [
-        "rand-stack-three-packages"
-      ]
-    },
-    {
-      "logicalId": "small_package_box_2",
-      "rawObjectNames": [
-        "small_package_box_2"
-      ],
-      "nameZh": "小包装纸盒 2",
-      "role": "graspable_object",
-      "roleZh": "可抓取物体",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | gen5_package_small_2 of the HandsOn benchmark's eval_gen07_stack_boxes scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7). This work is based on \"Cardboard Boxes\" (https://sketchfab.com/3d-models/cardboard-boxes-b0e935d3008b4c2f866e1a8fffe2bc1f) by Isaac Rivera (https://sketchfab.com/silverpirate) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Source page credit: JesterArts_. HandsOn centered and scaled the closed box and welded collision seams.",
-      "sizeM": [
-        0.036,
-        0.036,
-        0.0307
-      ],
-      "sizeCm": "3.6×3.6×3.1 cm",
-      "massKg": 0.03,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 1,
-      "usedInCurated52": [
-        "rand-stack-three-packages"
-      ]
-    },
-    {
-      "logicalId": "small_package_box_3",
-      "rawObjectNames": [
-        "small_package_box_3"
-      ],
-      "nameZh": "小包装纸盒 3",
-      "role": "graspable_object",
-      "roleZh": "可抓取物体",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | gen5_package_small_3 of the HandsOn benchmark's eval_gen07_stack_boxes scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7). This work is based on \"Cardboard Boxes\" (https://sketchfab.com/3d-models/cardboard-boxes-b0e935d3008b4c2f866e1a8fffe2bc1f) by Isaac Rivera (https://sketchfab.com/silverpirate) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Source page credit: JesterArts_. HandsOn centered and scaled the closed box and welded collision seams.",
+      "spdxAndCredit": "CC-BY-4.0 | gen5_package_small_1, gen5_package_small_2 and gen5_package_small_3 (one identical box) of the HandsOn benchmark's eval_gen07_stack_boxes scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7). This work is based on \"Cardboard Boxes\" (https://sketchfab.com/3d-models/cardboard-boxes-b0e935d3008b4c2f866e1a8fffe2bc1f) by Isaac Rivera (https://sketchfab.com/silverpirate) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Source page credit: JesterArts_. HandsOn centered and scaled the closed box and welded collision seams.",
       "sizeM": [
         0.036,
         0.036,

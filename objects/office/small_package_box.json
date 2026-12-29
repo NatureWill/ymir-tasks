@@ -21,7 +21,7 @@
     0.0001
   ],
   "color": "#72543a",
-  "credit": "gen5_package_small_1 of the HandsOn benchmark's eval_gen07_stack_boxes scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7)",
+  "credit": "gen5_package_small_1, gen5_package_small_2 and gen5_package_small_3 (one identical box) of the HandsOn benchmark's eval_gen07_stack_boxes scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7)",
   "linearDampingPerS": 0.25,
   "angularDampingPerS": 4.0,
   "angularSpeedLimitRadS": 0.523599,

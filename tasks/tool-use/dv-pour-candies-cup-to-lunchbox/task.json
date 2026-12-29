@@ -27,6 +27,8 @@
       },
       {
         "name": "candy_4",
+        "asset": "candy",
+        "color": "#f08a24",
         "positionM": [
           0.493,
           0.1632,
@@ -36,6 +38,8 @@
       },
       {
         "name": "candy_5",
+        "asset": "candy",
+        "color": "#e86aa6",
         "positionM": [
           0.5074,
           0.1765,
@@ -45,6 +49,8 @@
       },
       {
         "name": "candy_6",
+        "asset": "candy",
+        "color": "#3b7fd9",
         "positionM": [
           0.4934,
           0.1772,
@@ -54,6 +60,8 @@
       },
       {
         "name": "candy_7",
+        "asset": "candy",
+        "color": "#e23b3b",
         "positionM": [
           0.507,
           0.1625,

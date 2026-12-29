@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T14:59:46+08:00",
+  "generatedAt": "2026-12-29T18:04:09+08:00",
   "model": "natura-1",
   "totalTasks": 52,
-  "totalLogicalAssets": 90,
-  "totalRawObjects": 112,
-  "usedLogicalAssets": 73,
-  "usedRawObjects": 88,
+  "totalLogicalAssets": 70,
+  "totalRawObjects": 70,
+  "usedLogicalAssets": 70,
+  "usedRawObjects": 70,
   "tasks": [
     {
       "rank": 1,
@@ -444,14 +444,10 @@
       "ruleType": "stack@1",
       "assetsLogical": [
         "apple",
-        "small_package_box_1",
-        "small_package_box_2",
-        "small_package_box_3"
+        "small_package_box"
       ],
       "assetsRaw": [
-        "small_package_box_1",
-        "small_package_box_2",
-        "small_package_box_3",
+        "small_package_box",
         "apple"
       ],
       "prompt": "Stack the three small package boxes into a single three-layer vertical tower with the center box at the bottom.",
@@ -559,17 +555,14 @@
       "titleEn": "Pour Candies from Purple Cup into Lunchbox",
       "ruleType": "contain@1",
       "assetsLogical": [
-        "candy_1..16",
+        "candy",
         "ho_lunchbox",
         "purple_cup"
       ],
       "assetsRaw": [
         "purple_cup",
         "ho_lunchbox",
-        "candy_4",
-        "candy_5",
-        "candy_6",
-        "candy_7"
+        "candy"
       ],
       "prompt": "Pour the small round sweets from the purple plastic cup into the light blue lunchbox. Lift the cup, hold it above the light blue lunchbox, and tip it until at least two sweets roll inside. Then stand the cup upright on the table and let go.",
       "skillCategory": "tool-use"
@@ -606,7 +599,7 @@
       "titleEn": "Scoop Candies into Enamel Bowl",
       "ruleType": "contain@1",
       "assetsLogical": [
-        "candy_1..16",
+        "candy",
         "enamel_bowl",
         "glass_jar",
         "long_spoon"
@@ -615,22 +608,7 @@
         "glass_jar",
         "enamel_bowl",
         "long_spoon",
-        "candy_1",
-        "candy_2",
-        "candy_3",
-        "candy_4",
-        "candy_5",
-        "candy_6",
-        "candy_7",
-        "candy_8",
-        "candy_9",
-        "candy_10",
-        "candy_11",
-        "candy_12",
-        "candy_13",
-        "candy_14",
-        "candy_15",
-        "candy_16"
+        "candy"
       ],
       "prompt": "Scoop some of the small round sweets out of the glass jar with the long spoon that stands in it, and tip them into the red enamel bowl. Hold the spoon by its red handle, lift its bowl out of the sweets, carry it over the red bowl and tip it until at least three sweets have rolled in. Then put the spoon down and let go of it. Leave the red bowl where it is, and do not touch the sweets with your fingers.",
       "skillCategory": "tool-use"
@@ -1114,7 +1092,6 @@
       "ruleType": "lift@1",
       "assetsLogical": [
         "apple",
-        "hammer",
         "mug",
         "sugar_box",
         "tomato_soup_can"
@@ -1123,8 +1100,7 @@
         "tomato_soup_can",
         "apple",
         "sugar_box",
-        "mug",
-        "hammer"
+        "mug"
       ],
       "prompt": "Find the silver cylindrical tomato soup can among the objects on the table. Close your fingers around its sides and lift it at least ten centimeters above its starting height. Keep it raised in your grasp until the task ends.",
       "skillCategory": "pick-and-place"
