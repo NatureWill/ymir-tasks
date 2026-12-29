@@ -3,36 +3,11 @@
   "requiredYmirLibraries": [
     "ymir-tasks"
   ],
-  "totalLogicalAssets": 90,
-  "totalRawObjects": 112,
+  "totalLogicalAssets": 73,
+  "totalRawObjects": 88,
   "usedLogicalAssets": 73,
   "usedRawObjects": 88,
   "assets": [
-    {
-      "logicalId": "amber_wash",
-      "rawObjectNames": [
-        "amber_wash"
-      ],
-      "nameZh": "琥珀色皂液按压瓶",
-      "role": "articulated",
-      "roleZh": "铰接机构",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | Original parametric model and surface artwork by Nature Will (CC-BY-4.0).",
-      "sizeM": [
-        0.0846,
-        0.0702,
-        0.1665
-      ],
-      "sizeCm": "8.5×7.0×16.7 cm",
-      "massKg": 0.397,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [
-        "pump"
-      ],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
-    },
     {
       "logicalId": "apple",
       "rawObjectNames": [
@@ -688,29 +663,6 @@
       ]
     },
     {
-      "logicalId": "enamel_pot",
-      "rawObjectNames": [
-        "enamel_pot"
-      ],
-      "nameZh": "深红搪瓷炖锅",
-      "role": "container",
-      "roleZh": "容器与叠盘",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC0-1.0 | pot_enamel_01 by Poly Haven (polyhaven.com/a/pot_enamel_01), CC0, its 1k glTF with the 1k PNG diffuse map, turned from glTF Y-up to Z-up; the pot of hob_pot without its hob and button, standing free on the table",
-      "sizeM": [
-        0.1788,
-        0.2675,
-        0.1317
-      ],
-      "sizeCm": "17.9×26.8×13.2 cm",
-      "massKg": 1.2,
-      "fixed": false,
-      "hasInterior": true,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
-    },
-    {
       "logicalId": "foam_block",
       "rawObjectNames": [
         "foam_block"
@@ -895,36 +847,6 @@
       ]
     },
     {
-      "logicalId": "ice_1..8",
-      "rawObjectNames": [
-        "ice_1",
-        "ice_2",
-        "ice_3",
-        "ice_4",
-        "ice_5",
-        "ice_6",
-        "ice_7",
-        "ice_8"
-      ],
-      "nameZh": "冰块颗粒 (8块一组)",
-      "role": "small_batch_item",
-      "roleZh": "批量小颗粒",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | IceCube006 from the NVIDIA PhysicalAI-Robotics-Manipulation-Objects-Kitchen-MJCF dataset (objects_lightwheel/ice_cube.zip), made by Lightwheel",
-      "sizeM": [
-        0.02,
-        0.02,
-        0.02
-      ],
-      "sizeCm": "2.0×2.0×2.0 cm",
-      "massKg": 0.007,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
-    },
-    {
       "logicalId": "lime",
       "rawObjectNames": [
         "lime"
@@ -1027,29 +949,6 @@
       "usedInCurated52": [
         "scoop-beans-into-bowl"
       ]
-    },
-    {
-      "logicalId": "marked_box",
-      "rawObjectNames": [
-        "marked_box"
-      ],
-      "nameZh": "蓝身红端木盒",
-      "role": "graspable_object",
-      "roleZh": "可抓取物体",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "Apache-2.0 | Procedural primitive geometry defined in this repository.",
-      "sizeM": [
-        0.14,
-        0.06,
-        0.032
-      ],
-      "sizeCm": "14.0×6.0×3.2 cm",
-      "massKg": 0.1,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
     },
     {
       "logicalId": "mini_soccer_ball",
@@ -1157,29 +1056,6 @@
         "w7-nonpnp-hammer-shifted-left",
         "hammer-nail"
       ]
-    },
-    {
-      "logicalId": "oat_mug",
-      "rawObjectNames": [
-        "oat_mug"
-      ],
-      "nameZh": "奶油燕麦陶瓷杯",
-      "role": "container",
-      "roleZh": "容器与叠盘",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | Original parametric model and surface artwork by Nature Will (CC-BY-4.0).",
-      "sizeM": [
-        0.1141,
-        0.0795,
-        0.094
-      ],
-      "sizeCm": "11.4×8.0×9.4 cm",
-      "massKg": 0.297,
-      "fixed": false,
-      "hasInterior": true,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
     },
     {
       "logicalId": "orange",
@@ -1418,29 +1294,6 @@
       "usedInCurated52": [
         "cooker"
       ]
-    },
-    {
-      "logicalId": "pot_pad",
-      "rawObjectNames": [
-        "pot_pad"
-      ],
-      "nameZh": "灰色隔热垫",
-      "role": "marker_or_fixture",
-      "roleZh": "垫板与区域标记",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "Apache-2.0 | Procedural primitive geometry defined in this repository.",
-      "sizeM": [
-        0.14,
-        0.34,
-        0.001
-      ],
-      "sizeCm": "14.0×34.0×0.1 cm",
-      "massKg": 0,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
     },
     {
       "logicalId": "purple_cup",
@@ -1950,29 +1803,6 @@
       ]
     },
     {
-      "logicalId": "wood_block",
-      "rawObjectNames": [
-        "wood_block"
-      ],
-      "nameZh": "原生大木块底座",
-      "role": "graspable_object",
-      "roleZh": "可抓取物体",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "MIT | 036_wood_block of the HandsOn benchmark's t44_stack_blocks scene (https://github.com/TsinghuaC3I/HandsOn, revision 1ba76dd1a4a2f6d1da5dadd276bd398caf9864d7)",
-      "sizeM": [
-        0.0838,
-        0.1995,
-        0.083
-      ],
-      "sizeCm": "8.4×20.0×8.3 cm",
-      "massKg": 1.4866,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
-    },
-    {
       "logicalId": "wooden_box",
       "rawObjectNames": [
         "wooden_box"
@@ -2003,52 +1833,6 @@
         "w5-contrast-shop-block-box",
         "cx-scene-two-blocks-into-wooden-box"
       ]
-    },
-    {
-      "logicalId": "ycb_baseball",
-      "rawObjectNames": [
-        "ycb_baseball"
-      ],
-      "nameZh": "YCB 白色棒球",
-      "role": "graspable_object",
-      "roleZh": "可抓取物体",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | 055_baseball from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
-      "sizeM": [
-        0.073,
-        0.0737,
-        0.0725
-      ],
-      "sizeCm": "7.3×7.4×7.2 cm",
-      "massKg": 0.2,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
-    },
-    {
-      "logicalId": "ycb_coffee_can",
-      "rawObjectNames": [
-        "ycb_coffee_can"
-      ],
-      "nameZh": "YCB 蓝色咖啡大罐",
-      "role": "graspable_object",
-      "roleZh": "可抓取物体",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | 002_master_chef_can from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
-      "sizeM": [
-        0.1025,
-        0.1023,
-        0.1401
-      ],
-      "sizeCm": "10.2×10.2×14.0 cm",
-      "massKg": 0.41,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
     },
     {
       "logicalId": "ycb_cracker_box",
@@ -2101,98 +1885,6 @@
       ]
     },
     {
-      "logicalId": "ycb_foam_brick",
-      "rawObjectNames": [
-        "ycb_foam_brick"
-      ],
-      "nameZh": "YCB 红色泡沫砖",
-      "role": "graspable_object",
-      "roleZh": "可抓取物体",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | 061_foam_brick from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
-      "sizeM": [
-        0.0526,
-        0.0778,
-        0.0511
-      ],
-      "sizeCm": "5.3×7.8×5.1 cm",
-      "massKg": 0.032,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
-    },
-    {
-      "logicalId": "ycb_fork",
-      "rawObjectNames": [
-        "ycb_fork"
-      ],
-      "nameZh": "YCB 银色餐叉",
-      "role": "graspable_object",
-      "roleZh": "可抓取物体",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | 030_fork from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
-      "sizeM": [
-        0.1976,
-        0.0271,
-        0.0161
-      ],
-      "sizeCm": "19.8×2.7×1.6 cm",
-      "massKg": 0.045,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
-    },
-    {
-      "logicalId": "ycb_gelatin_box",
-      "rawObjectNames": [
-        "ycb_gelatin_box"
-      ],
-      "nameZh": "YCB 红色果冻盒",
-      "role": "graspable_object",
-      "roleZh": "可抓取物体",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | 009_gelatin_box from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
-      "sizeM": [
-        0.0894,
-        0.1011,
-        0.0301
-      ],
-      "sizeCm": "8.9×10.1×3.0 cm",
-      "massKg": 0.1,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
-    },
-    {
-      "logicalId": "ycb_knife",
-      "rawObjectNames": [
-        "ycb_knife"
-      ],
-      "nameZh": "YCB 银色餐刀",
-      "role": "graspable_object",
-      "roleZh": "可抓取物体",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | 032_knife from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
-      "sizeM": [
-        0.2148,
-        0.0205,
-        0.0226
-      ],
-      "sizeCm": "21.5×2.1×2.3 cm",
-      "massKg": 0.055,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
-    },
-    {
       "logicalId": "ycb_large_clamp",
       "rawObjectNames": [
         "ycb_large_clamp"
@@ -2243,52 +1935,6 @@
       ]
     },
     {
-      "logicalId": "ycb_rubiks_cube",
-      "rawObjectNames": [
-        "ycb_rubiks_cube"
-      ],
-      "nameZh": "YCB 魔方",
-      "role": "graspable_object",
-      "roleZh": "可抓取物体",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | 077_rubiks_cube from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
-      "sizeM": [
-        0.0758,
-        0.0761,
-        0.058
-      ],
-      "sizeCm": "7.6×7.6×5.8 cm",
-      "massKg": 0.095,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
-    },
-    {
-      "logicalId": "ycb_skillet",
-      "rawObjectNames": [
-        "ycb_skillet"
-      ],
-      "nameZh": "YCB 银色平底煎锅",
-      "role": "container",
-      "roleZh": "容器与叠盘",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | 027_skillet from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
-      "sizeM": [
-        0.2665,
-        0.4412,
-        0.1424
-      ],
-      "sizeCm": "26.7×44.1×14.2 cm",
-      "massKg": 0.65,
-      "fixed": false,
-      "hasInterior": true,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
-    },
-    {
       "logicalId": "ycb_spatula",
       "rawObjectNames": [
         "ycb_spatula"
@@ -2312,52 +1958,6 @@
       "usedInCurated52": [
         "lift-tool-spatula"
       ]
-    },
-    {
-      "logicalId": "ycb_spoon",
-      "rawObjectNames": [
-        "ycb_spoon"
-      ],
-      "nameZh": "YCB 银色餐勺",
-      "role": "graspable_object",
-      "roleZh": "可抓取物体",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | 031_spoon from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
-      "sizeM": [
-        0.186,
-        0.0829,
-        0.021
-      ],
-      "sizeCm": "18.6×8.3×2.1 cm",
-      "massKg": 0.045,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
-    },
-    {
-      "logicalId": "ycb_tuna_can",
-      "rawObjectNames": [
-        "ycb_tuna_can"
-      ],
-      "nameZh": "YCB 蓝色金枪鱼罐头",
-      "role": "graspable_object",
-      "roleZh": "可抓取物体",
-      "library": "ymir-tasks",
-      "spdxAndCredit": "CC-BY-4.0 | 007_tuna_fish_can from YCB Object and Model Set (ai-habitat/ycb), CC-BY-4.0",
-      "sizeM": [
-        0.0856,
-        0.0855,
-        0.0335
-      ],
-      "sizeCm": "8.6×8.6×3.4 cm",
-      "massKg": 0.17,
-      "fixed": false,
-      "hasInterior": false,
-      "joints": [],
-      "usedInCurated52Count": 0,
-      "usedInCurated52": []
     }
   ]
 }

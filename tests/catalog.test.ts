@@ -41,7 +41,7 @@ let tasksManifest: { tasks: TaskEntry[] };
 beforeAll(async () => {
   spec = await localManifest();
   world = await localPhysics(spec);
-  assetsCatalog = await Bun.file(join(root, 'catalog/placeable_assets_90.json')).json();
+  assetsCatalog = await Bun.file(join(root, 'catalog/placeable_assets_73.json')).json();
   tasksManifest = await Bun.file(join(root, 'catalog/tasks_52_manifest.json')).json();
 });
 
@@ -52,12 +52,13 @@ test('workcell and ymir-tasks object library are compiled on MuJoCo 4.2.0', () =
   expect(spec.libraries.map((l) => l.id)).toContain('ymir-tasks');
 });
 
-test('all 90 logical placeable assets (112 raw objects) are compiled cleanly', () => {
-  expect(assetsCatalog.assets).toHaveLength(90);
+test('all 73 logical placeable assets (88 raw objects) are compiled cleanly and used by a curated task', () => {
+  expect(assetsCatalog.assets).toHaveLength(73);
   const byName = new Map(spec.objects.map((o) => [o.name, o]));
 
   let rawCount = 0;
   for (const entry of assetsCatalog.assets) {
+    expect(entry.usedInCurated52.length, `${entry.logicalId} is unused`).toBeGreaterThan(0);
     for (const rawName of entry.rawObjectNames) {
       rawCount++;
       const obj = byName.get(rawName);
@@ -68,7 +69,7 @@ test('all 90 logical placeable assets (112 raw objects) are compiled cleanly', (
       expect((obj!.joints ?? []).map((j) => j.name)).toEqual(entry.joints);
     }
   }
-  expect(rawCount).toBe(112);
+  expect(rawCount).toBe(88);
   // The catalog lists every compiled object of the two libraries, and no other.
   expect(rawCount).toBe(spec.objects.length);
 });

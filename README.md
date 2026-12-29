@@ -1,7 +1,7 @@
 # ymir-tasks
 
 Curated open-source benchmark suite for the [Ymir](https://github.com/NatureWill/Ymir) simulator: **52 diverse
-manipulation tasks** and **90 placeable logical assets** (112 raw Ymir catalog objects) verified against Ymir's
+manipulation tasks** and **73 placeable logical assets** (88 raw Ymir catalog objects) verified against Ymir's
 MuJoCo **4.2.0** + Three.js workcell and ready to evaluate with **Natura-1** physical foundation model policies,
 VLM-orchestrated execution, and MCP agents. [中文说明](README.zh-CN.md)
 
@@ -10,12 +10,12 @@ VLM-orchestrated execution, and MCP agents. [中文说明](README.zh-CN.md)
 | Directory | Holds |
 | --- | --- |
 | `tasks/` | The 52 curated tasks grouped by manipulation skill (`tasks/<category>/<id>/task.json`). |
-| `objects/` | 87 non-core logical assets (109 raw catalog JSON files) grouped by scene (`objects/<scene>/<name>.json`); combined with Ymir's built-in `objects` library (`red_block`, `green_block`, `blue_block`), this provides all 90 logical assets (112 raw objects). |
-| `assets/local/` | Tracked local `.glb` meshes for original parametric models (`amber_wash`, `oat_mug`, CC-BY-4.0), automatically seeded into `ymir/artifacts/object-cache/` by `bun run prepare:objects`. |
+| `objects/` | 70 non-core logical assets (85 raw catalog JSON files) grouped by scene (`objects/<scene>/<name>.json`); combined with Ymir's built-in `objects` library (`red_block`, `green_block`, `blue_block`), this provides all 73 logical assets (88 raw objects). |
+| `assets/local/` | Manifest for tracked local meshes of original models without an external host (currently none); listed files are automatically seeded into `ymir/artifacts/object-cache/` by `bun run prepare:objects`. |
 | `rules/` | The 10 shared success rules beyond Ymir's built-in `stack@1` (`align@1`, `carry@1`, `contain@1`, `fifo@1`, `handover@1`, `joint@1`, `lift@1`, `place@1`, `sequence@1`, `upright@1`) with their JSON Schemas. |
-| `catalog/` | Ready-to-use manifests (`placeable_assets_90.json`/`.csv`, `tasks_52_manifest.json`/`.csv`, `task_bank.json`) and 52 start-scene thumbnails (`catalog/thumbs/<id>.jpg`). |
+| `catalog/` | Ready-to-use manifests (`placeable_assets_73.json`/`.csv`, `tasks_52_manifest.json`/`.csv`, `task_bank.json`) and 52 start-scene thumbnails (`catalog/thumbs/<id>.jpg`). |
 | `src/` | Host and workbench integration (`host.ts`, `register.ts`, `sim.ts`, `workbench/`). |
-| `tests/` | Automated verification of all 90 assets, all 52 tasks, rule/locale completeness, and the live browser workbench. |
+| `tests/` | Automated verification of all 73 assets, all 52 tasks, rule/locale completeness, and the live browser workbench. |
 | `ymir/` | Pinned [Ymir](https://github.com/NatureWill/Ymir) submodule (MuJoCo 4.2.0 + Three.js + Natura-1 T-Canvas integration). |
 
 ## Setup
@@ -85,11 +85,11 @@ bun run test:browser
   `bimanual`: 5, `push-and-reorient`: 4) and 9 Ymir success rules (`contain@1`: 16, `stack@1`: 8, `joint@1`: 7,
   `sequence@1`: 6, `lift@1`: 5, `place@1`: 5, `upright@1`: 3, `handover@1`: 1, `align@1`: 1). The workbench lists them
   in delivery order: #1 is `cx-tower-rgb-red-green-blue` and #10 is `cx-bimanual-lift-dustbin`.
-- **90 logical placeable assets / 112 raw objects**: the 52 tasks reference 73 of them (88 raw objects), and all 90 are
-  ready for open-ended Scene Builder composition. Every asset is procedural or under Apache-2.0, MIT, CC0-1.0, or
+- **73 logical placeable assets / 88 raw objects**: the 52 tasks use every one of them, and all 73 are ready for
+  open-ended Scene Builder composition. Every asset is procedural or under Apache-2.0, MIT, CC0-1.0, or
   CC-BY-4.0; none carries a non-commercial license.
 - See [catalog/tasks_52_manifest.json](catalog/tasks_52_manifest.json) and
-  [catalog/placeable_assets_90.json](catalog/placeable_assets_90.json) for full machine-readable metadata.
+  [catalog/placeable_assets_73.json](catalog/placeable_assets_73.json) for full machine-readable metadata.
 
 ## License
 
