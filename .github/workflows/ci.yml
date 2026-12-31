@@ -16,7 +16,7 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           submodules: true
           lfs: true
@@ -24,19 +24,19 @@ jobs:
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version: 1.5.0
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
       - name: Check public files
         env:
           YMIR_FORBIDDEN_IDENTIFIERS: ${{ secrets.YMIR_FORBIDDEN_IDENTIFIERS }}
         run: bun scripts/check-public.ts
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: |
             ~/.bun/install/cache
             ymir/artifacts/object-cache
-          key: ${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('ymir/bun.lock', 'ymir/uv.lock', 'objects/**/*.json') }}
+          key: ${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('ymir/bun.lock', 'ymir/uv.lock', 'ymir/scripts/prepare_workcell.py', 'ymir/scripts/assets/**/*.py', 'objects/**/*.json') }}
       - run: bun install --frozen-lockfile
         working-directory: ymir
       - run: uv sync --locked --project ymir
