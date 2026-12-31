@@ -1,9 +1,9 @@
 // The workbench with ymir-tasks in real Chromium: `bun run test:browser`.
 import '../src/host';
 import assert from 'node:assert/strict';
-import { mkdir, mkdtemp } from 'node:fs/promises';
+import { mkdir, mkdtemp, rm } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
-import { inWorkbench } from 'ymir/src/host/browser';
+import { openWorkbenchSession } from 'ymir/src/host/browser';
 
 const repository = resolve(import.meta.dir, '..');
 const artifacts = join(repository, 'artifacts');
@@ -11,7 +11,8 @@ await mkdir(artifacts, { recursive: true });
 const out = await mkdtemp(join(artifacts, 'workbench-'));
 const manifest: { tasks: { id: string }[] } = await Bun.file(join(repository, 'catalog/tasks_52_manifest.json')).json();
 
-const taskPage = inWorkbench(async (page) => {
+await using session = await openWorkbenchSession();
+const taskPage = session.inPage(async (page) => {
   const errors: string[] = [];
   page.on('pageerror', (error) => errors.push(error.message));
 
@@ -103,7 +104,7 @@ const taskPage = inWorkbench(async (page) => {
 
 // Scene Builder shows each repeated object as one card, and each click of the card places one more instance. It has a
 // page of its own, because an episode that has started locks it.
-const builderPage = inWorkbench(async (page) => {
+const builderPage = session.inPage(async (page) => {
   page.setDefaultTimeout(15000);
   const errors: string[] = [];
   page.on('pageerror', (error) => errors.push(error.message));
@@ -161,3 +162,4 @@ const builderPage = inWorkbench(async (page) => {
 
 const [summary, sceneBuilder] = await Promise.all([taskPage, builderPage]);
 console.log(JSON.stringify({ out, summary, sceneBuilder }));
+if (Bun.env.YMIR_KEEP_ARTIFACTS !== '1') await rm(out, { recursive: true, force: true });
